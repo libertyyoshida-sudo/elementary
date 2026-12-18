@@ -10,4 +10,6 @@ A study app for reviewing everything from Japanese elementary school (grades 1�
 - **Mistakes:** wrong answers are saved in the browser so you can practice them again.
 - **日本語ヒント:** shows or hides Japanese unit names.
 
-Open `index.html` in a browser. No build step. To add or change questions, edit `data.js`.
+Open `index.html` in a browser. No build step. To add or change questions, edit `data.js`, then run `npm run check`.
+
+Development rules for Claude Code are in `CLAUDE.md`; the plan is in `docs/ROADMAP.md`.
