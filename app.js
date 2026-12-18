@@ -182,6 +182,9 @@ function speak(t) {
 }
 
 // ───────── views ─────────
+const line = (k, i) => HOOT_LINES[k][i % HOOT_LINES[k].length];
+const hoot = (mood, text, burst = "") => `<div class="hootrow ${mood}">${mascot(mood)}<p class="bubble">${esc(text)}</p>${burst ? `<span class="burst">${esc(burst)}</span>` : ""}</div>`;
+
 const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%">${"★".repeat(p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0)}${"☆".repeat(3 - (p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0))}</span>`;
 
 function home() {
@@ -208,6 +211,7 @@ function home() {
       <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? `grade ${g}` : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
     </div>
     <div class="try" id="try">
+      <div id="tryhoot">${hoot("happy", line("hello", Math.floor(Date.now() / 60000)))}</div>
       <p class="lbl">Try one · ${esc(UNIT[sample.u].t)}</p>
       ${sample.svg ? `<div class="pic">${sample.svg}</div>` : ""}
       <p class="tq">${esc(sample.q)}</p>
@@ -226,6 +230,7 @@ function quiz() {
       <b>${z.i + 1} / ${z.qs.length}</b></div></div>
     <main class="wrap qwrap" style="--c:${s.color}">
       <p class="lbl">${esc(z.title)}${hints ? ` · ${esc(s.ja)}「${esc(u.ja)}」` : ""}</p>
+      ${answered ? (q.c[z.picked] === q.a ? hoot("cheer", line("cheer", z.i), "GREAT!") : hoot("oops", line("oops", z.i), "OOPS!")) : hoot("think", line("think", z.i))}
       ${q.svg ? `<div class="pic">${q.svg}</div>` : ""}
       <div class="qrow"><h1 class="q">${esc(q.q)}</h1><button class="say" data-say aria-label="Read aloud" title="Read aloud">🔊</button></div>
       <div class="opts">${q.c.map((c, i) => {
@@ -244,10 +249,10 @@ function result() {
   const msg = p === 100 ? "Perfect score!" : p >= 70 ? "Great job!" : p >= 40 ? "Good try. Keep practicing!" : "Let's review and try again.";
   return `<main class="wrap res">
     <p class="lbl">${esc(z.title)}</p>
-    <h1>${msg}</h1>
+    ${hoot(p >= 70 ? "cheer" : p >= 40 ? "happy" : "think", msg, p === 100 ? "PERFECT!" : p >= 70 ? "YAY!" : "")}
     <p class="big">${z.score} / ${z.qs.length} <span>${stars(p)}</span></p>
     <div class="ub"><button class="btn" data-retry>Try again</button>${z.wrong.length ? `<button class="btn ghost" data-redo>Practice my ${z.wrong.length} mistake${z.wrong.length > 1 ? "s" : ""}</button>` : ""}<button class="btn ghost" data-home>Back to units</button></div>
-    ${z.wrong.length ? `<h2>Check these</h2><ol class="wrongs">${z.wrong.map(q => `<li><p>${esc(q.q)}</p><p class="ans">Answer: <b>${esc(q.a)}</b></p><p class="ex">${esc(q.x || "")}</p></li>`).join("")}</ol>` : ""}
+    ${z.wrong.length ? `<h2>Check these</h2><ol class="wrongs">${z.wrong.map(q => `<li>${q.svg ? `<div class="pic sm">${q.svg}</div>` : ""}<p>${esc(q.q)}</p><p class="ans">Answer: <b>${esc(q.a)}</b></p><p class="ex">${esc(q.x || "")}</p></li>`).join("")}</ol>` : ""}
   </main>`;
 }
 
@@ -258,6 +263,7 @@ function cards() {
       <div class="prog"><span style="width:${(c.i + 1) / u.words.length * 100}%"></span></div>
       <b>${c.i + 1} / ${u.words.length}</b></div></div>
     <main class="wrap qwrap" style="--c:${s.color}">
+      ${hoot(c.flip ? "cheer" : "happy", line("cards", c.i))}
       <p class="lbl">Word cards · ${esc(u.t)}</p>
       <button class="card${c.flip ? " flip" : ""}" data-flip aria-label="Flip card">
         <span class="en">${esc(en)}</span>
@@ -308,6 +314,7 @@ document.addEventListener("click", e => {
   else if (d.try != null) {
     const s = S.sample, c = s.c[+d.try], ok = c === s.a;
     document.querySelectorAll("[data-try]").forEach((b, i) => { b.disabled = true; if (s.c[i] === s.a) b.classList.add("ok"); else if (i === +d.try) b.classList.add("bad"); });
+    $("#tryhoot").innerHTML = ok ? hoot("cheer", "Great job!", "GREAT!") : hoot("oops", "Nice try! Here's the answer.", "OOPS!");
     const tx = $("#tx"); tx.hidden = false; tx.innerHTML = `<b>${ok ? "Correct!" : "Not quite."}</b> ${esc(s.x || "")} <button class="link" data-another>Another one →</button>`;
   }
   else if (d.another != null) { S.sample = null; render(); }
