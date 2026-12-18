@@ -1,0 +1,344 @@
+{
+// ───────── helpers ─────────
+const $ = s => document.querySelector(s);
+const r = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const num = x => String(+x.toFixed(4));
+const frac = (n, d) => { const g = gcd(n, d); n /= g; d /= g; return d === 1 ? String(n) : `${n}/${d}`; };
+const pad = m => String(m).padStart(2, "0");
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+// Wrong numeric choices near the answer
+function near(ans, unit = "", extra = []) {
+  const set = new Set([ans]); const out = [];
+  const step = Number.isInteger(ans) ? 1 : 0.1;
+  const cands = [...extra, ans + step, ans - step, ans + 10 * step, ans - 10 * step, ans + 2 * step, ans * 2, ans + 5 * step, ans - 2 * step];
+  for (const c of cands) { const v = +(+c).toFixed(4); if (v >= 0 && !set.has(v) && out.length < 3) { set.add(v); out.push(v); } }
+  return { a: num(ans) + unit, w: out.map(v => num(v) + unit) };
+}
+const Q = (q, ans, x, unit = "", extra = [], svg) => ({ q, ...near(ans, unit, extra), x, svg });
+
+function clockSvg(h, m) {
+  const ha = ((h % 12) + m / 60) * 30, ma = m * 6;
+  const hand = (a, len, w) => `<line x1="60" y1="60" x2="${60 + len * Math.sin(a * Math.PI / 180)}" y2="${60 - len * Math.cos(a * Math.PI / 180)}" stroke="currentColor" stroke-width="${w}" stroke-linecap="round"/>`;
+  const nums = Array.from({ length: 12 }, (_, i) => { const a = (i + 1) * 30 * Math.PI / 180; return `<text x="${60 + 44 * Math.sin(a)}" y="${64 + -44 * Math.cos(a)}" text-anchor="middle" font-size="12" fill="currentColor">${i + 1}</text>`; }).join("");
+  return `<svg viewBox="0 0 120 120" width="160" height="160" role="img" aria-label="clock"><circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="3"/>${nums}${hand(ha, 22, 5)}${hand(ma, 33, 3)}<circle cx="60" cy="60" r="3" fill="currentColor"/></svg>`;
+}
+
+// ───────── math generators ─────────
+const GEN = {
+  add20() { const a = r(1, 10), b = r(1, 10); return Q(`What is ${a} + ${b}?`, a + b, `${a} + ${b} = ${a + b}`); },
+  sub20() { const a = r(10, 20), b = r(1, a); return Q(`What is ${a} − ${b}?`, a - b, `${a} − ${b} = ${a - b}`); },
+  clock() {
+    const h = r(1, 12), half = Math.random() < .5, m = half ? 30 : 0;
+    const say = (h, half) => half ? `half past ${h}` : `${h} o'clock`;
+    const a = say(h, half), w = new Set();
+    while (w.size < 3) { const c = say(pick([h, h % 12 + 1, (h + 10) % 12 + 1, r(1, 12)]), Math.random() < .5); if (c !== a) w.add(c); }
+    return { q: "What time is it?", a, w: [...w], x: half ? `The long hand points to 6, so it is half past ${h} (${h}:30).` : `The long hand points to 12, so it is ${h} o'clock.`, svg: clockSvg(h, m) };
+  },
+  addsub100() {
+    if (Math.random() < .5) { const a = r(10, 89), b = r(10, 99 - a); return Q(`What is ${a} + ${b}?`, a + b, `${a} + ${b} = ${a + b}`, "", [a + b - 10, a + b + 10]); }
+    const a = r(30, 99), b = r(10, a - 1); return Q(`What is ${a} − ${b}?`, a - b, `${a} − ${b} = ${a - b}`, "", [a - b + 10]);
+  },
+  times() { const a = r(1, 9), b = r(1, 9); return Q(`What is ${a} × ${b}?`, a * b, `${a} × ${b} = ${a * b}`, "", [a * (b + 1), a * (b - 1), (a + 1) * b]); },
+  length() {
+    const t = r(0, 2);
+    if (t === 0) { const c = r(2, 20); return Q(`How many millimeters are in ${c} cm?`, c * 10, `1 cm = 10 mm, so ${c} cm = ${c * 10} mm.`, " mm", [c * 100, c]); }
+    if (t === 1) { const c = r(1, 15), m = r(1, 9); return Q(`${c} cm ${m} mm = how many mm?`, c * 10 + m, `${c} cm = ${c * 10} mm, plus ${m} mm = ${c * 10 + m} mm.`, " mm", [c + m, c * 100 + m]); }
+    const m = r(1, 5), c = r(1, 99); return Q(`${m} m ${c} cm = how many cm?`, m * 100 + c, `1 m = 100 cm, so ${m} m ${c} cm = ${m * 100 + c} cm.`, " cm", [m * 10 + c, m + c]);
+  },
+  div() {
+    const b = r(2, 9), q = r(1, 9);
+    if (Math.random() < .6) { const a = b * q; return Q(`What is ${a} ÷ ${b}?`, q, `${b} × ${q} = ${a}, so ${a} ÷ ${b} = ${q}.`); }
+    const rem = r(1, b - 1), a = b * q + rem, ans = `${q} remainder ${rem}`;
+    const w = [`${q + 1} remainder ${rem}`, `${q} remainder ${rem + 1}`, `${q + 2} remainder ${rem}`];
+    return { q: `What is ${a} ÷ ${b}?`, a: ans, w, x: `${b} × ${q} = ${b * q}, and ${a} − ${b * q} = ${rem}. So ${q} remainder ${rem}.` };
+  },
+  mul2() { const a = r(11, 99), b = r(2, 9); return Q(`What is ${a} × ${b}?`, a * b, `${a} × ${b} = ${a * b}`, "", [a * b + 10, a * b - 10, a * b + b]); },
+  fracBasic() {
+    const n = r(3, 8), k = r(1, n - 1);
+    if (Math.random() < .5) { const a = `${k}/${n}`; return { q: `A cake is cut into ${n} equal pieces. You eat ${k}. What fraction did you eat?`, a, w: [`${n}/${k}`, `${k}/${n + 1}`, `${n - k}/${n}`].filter(s => s !== a).concat([`1/${k + n}`]).slice(0, 3), x: `${k} of ${n} equal pieces is ${k}/${n}.` }; }
+    const d1 = r(2, 9); let d2 = r(2, 9); while (d2 === d1) d2 = r(2, 9);
+    const a = `1/${Math.min(d1, d2)}`; return { q: `Which is bigger: 1/${d1} or 1/${d2}?`, a, w: [`1/${Math.max(d1, d2)}`, "They are the same.", "You can't tell."], x: `When the top number is 1, the smaller bottom number gives bigger pieces.` };
+  },
+  duration() {
+    const h = r(7, 15), m = pick([0, 10, 15, 20, 30, 40, 45]), add = pick([15, 20, 25, 30, 40, 45, 50]);
+    const tot = h * 60 + m + add, eh = Math.floor(tot / 60), em = tot % 60, a = `${eh}:${pad(em)}`;
+    const w = [`${eh + 1}:${pad(em)}`, `${h}:${pad((m + add) % 100 % 60)}`, `${eh}:${pad((em + 10) % 60)}`].filter(s => s !== a);
+    while (w.length < 3) w.push(`${eh - 1}:${pad(em)}`);
+    return { q: `A movie starts at ${h}:${pad(m)}. It is ${add} minutes long. When does it end?`, a, w: [...new Set(w)].slice(0, 3), x: `${h}:${pad(m)} + ${add} minutes = ${a}. Remember 60 minutes = 1 hour.` };
+  },
+  longdiv() { const b = r(11, 30), q = r(2, 30), a = b * q; return Q(`What is ${a} ÷ ${b}?`, q, `${b} × ${q} = ${a}, so ${a} ÷ ${b} = ${q}.`); },
+  decAdd() {
+    const a = r(1, 99), b = r(1, 99);
+    if (Math.random() < .5) return Q(`What is ${num(a / 10)} + ${num(b / 10)}?`, (a + b) / 10, `Line up the decimal points: ${num(a / 10)} + ${num(b / 10)} = ${num((a + b) / 10)}`, "", [(a + b) / 100 * 10 + 1]);
+    const [x, y] = a > b ? [a, b] : [b, a + 0]; return Q(`What is ${num(x / 10)} − ${num(y / 10)}?`, (x - y) / 10, `Line up the decimal points: ${num(x / 10)} − ${num(y / 10)} = ${num((x - y) / 10)}`);
+  },
+  areaRect() {
+    if (Math.random() < .3) { const s = r(2, 15); return Q(`A square has sides of ${s} cm. What is its area?`, s * s, `Area = side × side = ${s} × ${s} = ${s * s} cm².`, " cm²", [s * 4]); }
+    const l = r(3, 20), w = r(2, 12); return Q(`A rectangle is ${l} cm long and ${w} cm wide. What is its area?`, l * w, `Area = length × width = ${l} × ${w} = ${l * w} cm².`, " cm²", [2 * (l + w), l + w]);
+  },
+  angle() {
+    const t = r(0, 2);
+    if (t === 0) { const a = r(20, 90), b = r(20, 160 - a); return Q(`A triangle has angles of ${a}° and ${b}°. What is the third angle?`, 180 - a - b, `The angles of a triangle add up to 180°. 180 − ${a} − ${b} = ${180 - a - b}°.`, "°", [360 - a - b]); }
+    if (t === 1) { const a = r(10, 170); return Q(`Two angles make a straight line. One is ${a}°. What is the other?`, 180 - a, `A straight line is 180°. 180 − ${a} = ${180 - a}°.`, "°", [360 - a, 90 - a > 0 ? 90 - a : 200 - a]); }
+    return { q: "How many degrees is a right angle?", a: "90°", w: ["180°", "45°", "360°"], x: "A right angle (直角) is 90°." };
+  },
+  round() {
+    const n = r(1000, 9999);
+    if (Math.random() < .5) { const a = Math.round(n / 100) * 100; return Q(`Round ${n} to the nearest hundred.`, a, `Look at the tens digit. ${n} → ${a}.`, "", [a + 100 * (a > n ? -1 : 1), Math.round(n / 10) * 10, Math.round(n / 1000) * 1000]); }
+    const a = Math.round(n / 1000) * 1000; return Q(`Round ${n} to the nearest thousand.`, a, `Look at the hundreds digit. ${n} → ${a}.`, "", [a + 1000 * (a > n ? -1 : 1), Math.round(n / 100) * 100]);
+  },
+  decMul() {
+    if (Math.random() < .5) { const a = r(11, 99), b = r(2, 9); return Q(`What is ${num(a / 10)} × ${b}?`, a * b / 10, `${a} × ${b} = ${a * b}, then move the decimal point 1 place: ${num(a * b / 10)}.`, "", [a * b / 100, a * b]); }
+    const a = r(2, 9), b = r(2, 9); return Q(`What is ${num(a / 10)} × ${num(b / 10)}?`, a * b / 100, `${a} × ${b} = ${a * b}, then move the decimal point 2 places: ${num(a * b / 100)}.`, "", [a * b / 10, a * b / 1000]);
+  },
+  fracAdd() {
+    const d1 = pick([2, 3, 4, 5, 6]), d2 = pick([2, 3, 4, 6, 8]), n1 = r(1, d1 - 1), n2 = r(1, d2 - 1);
+    const sub = Math.random() < .4 && n1 * d2 > n2 * d1;
+    const N = sub ? n1 * d2 - n2 * d1 : n1 * d2 + n2 * d1, D = d1 * d2, a = frac(N, D);
+    const w = new Set([frac(sub ? n1 - n2 : n1 + n2, d1 + d2 > 0 ? d1 + d2 : 1), frac(N + 1, D), frac(N, D + d1), frac(Math.max(1, N - 1), D)]); w.delete(a);
+    return { q: `What is ${n1}/${d1} ${sub ? "−" : "+"} ${n2}/${d2}?`, a, w: [...w].slice(0, 3), x: `Make the denominators the same (${D}): ${n1 * d2}/${D} ${sub ? "−" : "+"} ${n2 * d1}/${D} = ${N}/${D}${a !== `${N}/${D}` ? ` = ${a}` : ""}.` };
+  },
+  percent() {
+    const N = pick([20, 40, 50, 60, 80, 100, 200, 300, 400, 500]), p = pick([10, 20, 25, 50, 75].filter(p => N * p % 100 === 0));
+    if (Math.random() < .6) return Q(`What is ${p}% of ${N}?`, N * p / 100, `${p}% = ${num(p / 100)}. ${N} × ${num(p / 100)} = ${N * p / 100}.`, "", [N * p / 10, p, N - N * p / 100]);
+    const s = N * p / 100; return Q(`A shirt costs ${N * 10} yen. It is ${p}% off. How much do you pay?`, N * 10 - s * 10, `${p}% of ${N * 10} is ${s * 10} yen. ${N * 10} − ${s * 10} = ${N * 10 - s * 10} yen.`, " yen", [s * 10, N * 10 + s * 10]);
+  },
+  areaTri() {
+    const t = r(0, 2), b = r(2, 15) * 2, h = r(2, 14);
+    if (t === 0) return Q(`A triangle has a base of ${b} cm and a height of ${h} cm. What is its area?`, b * h / 2, `Base × height ÷ 2 = ${b} × ${h} ÷ 2 = ${b * h / 2} cm².`, " cm²", [b * h]);
+    if (t === 1) return Q(`A parallelogram has a base of ${b} cm and a height of ${h} cm. What is its area?`, b * h, `Base × height = ${b} × ${h} = ${b * h} cm².`, " cm²", [b * h / 2]);
+    const top = r(2, 10); return Q(`A trapezoid has a top of ${top} cm, a bottom of ${b} cm and a height of ${h} cm. What is its area?`, (top + b) * h / 2, `(Top + bottom) × height ÷ 2 = (${top} + ${b}) × ${h} ÷ 2 = ${(top + b) * h / 2} cm².`, " cm²", [(top + b) * h]);
+  },
+  average() {
+    const n = r(3, 5), avg = r(4, 20), xs = Array.from({ length: n - 1 }, () => avg + r(-4, 4)); xs.push(avg * n - xs.reduce((a, b) => a + b, 0));
+    return Q(`Find the average of ${xs.join(", ")}.`, avg, `Total = ${avg * n}. ${avg * n} ÷ ${n} = ${avg}.`, "", [avg * n, avg + 2]);
+  },
+  fracMulDiv() {
+    const b = r(2, 7), d = r(2, 7), a = r(1, b - 1), c = r(1, d - 1);
+    if (Math.random() < .5) { const ans = frac(a * c, b * d); const w = new Set([frac(a * d, b * c), frac(a + c, b + d), frac(a * c + 1, b * d)]); w.delete(ans); return { q: `What is ${a}/${b} × ${c}/${d}?`, a: ans, w: [...w].slice(0, 3).concat(["1"]).filter(s => s !== ans).slice(0, 3), x: `Multiply tops and bottoms: ${a * c}/${b * d}${ans !== `${a * c}/${b * d}` ? ` = ${ans}` : ""}.` }; }
+    const ans = frac(a * d, b * c); const w = new Set([frac(a * c, b * d), frac(b * c, a * d), frac(a * d + 1, b * c)]); w.delete(ans);
+    return { q: `What is ${a}/${b} ÷ ${c}/${d}?`, a: ans, w: [...w].slice(0, 3).concat(["2"]).filter(s => s !== ans).slice(0, 3), x: `Flip the second fraction and multiply: ${a}/${b} × ${d}/${c} = ${a * d}/${b * c}${ans !== `${a * d}/${b * c}` ? ` = ${ans}` : ""}.` };
+  },
+  ratio() {
+    const a = r(1, 9), b = r(1, 9), k = r(2, 8);
+    if (a !== b && Math.random() < .5) { const g = gcd(a, b), A = a / g, B = b / g, ans = `${A}:${B}`; const w = new Set([`${B}:${A}`, `${A + 1}:${B}`, `${A * k}:${B}`]); w.delete(ans); while (w.size < 3) w.add(`${A}:${B + w.size + 1}`); return { q: `Simplify the ratio ${A * k}:${B * k}.`, a: ans, w: [...w].slice(0, 3), x: `Divide both by ${k}: ${A * k}:${B * k} = ${ans}.` }; }
+    return Q(`${a}:${b} = ${a * k}:?`, b * k, `${a} × ${k} = ${a * k}, so ${b} × ${k} = ${b * k}.`, "", [b + k, a * k]);
+  },
+  circle() {
+    const rad = r(1, 10);
+    if (Math.random() < .6) return Q(`A circle has a radius of ${rad} cm. What is its area? (π = 3.14)`, rad * rad * 3.14, `Radius × radius × 3.14 = ${rad} × ${rad} × 3.14 = ${num(rad * rad * 3.14)} cm².`, " cm²", [rad * 2 * 3.14, rad * rad * 3.14 * 4]);
+    const d = rad * 2; return Q(`A circle has a diameter of ${d} cm. What is its circumference? (π = 3.14)`, d * 3.14, `Diameter × 3.14 = ${d} × 3.14 = ${num(d * 3.14)} cm.`, " cm", [rad * 3.14, rad * rad * 3.14]);
+  },
+  speed() {
+    const s = pick([4, 5, 40, 50, 60, 80]), t = r(2, 5), d = s * t, unit = s < 10 ? "km" : "km";
+    const k = r(0, 2);
+    if (k === 0) return Q(`A car goes ${s} km per hour for ${t} hours. How far does it go?`, d, `Distance = speed × time = ${s} × ${t} = ${d} km.`, " km", [s + t]);
+    if (k === 1) return Q(`A train goes ${d} ${unit} in ${t} hours. What is its speed per hour?`, s, `Speed = distance ÷ time = ${d} ÷ ${t} = ${s} km per hour.`, " km/h", [d * t]);
+    return Q(`You walk ${d} km at ${s} km per hour. How many hours does it take?`, t, `Time = distance ÷ speed = ${d} ÷ ${s} = ${t} hours.`, " hours", [d * s]);
+  },
+  volume() {
+    if (Math.random() < .3) { const a = r(2, 10); return Q(`A cube has edges of ${a} cm. What is its volume?`, a ** 3, `${a} × ${a} × ${a} = ${a ** 3} cm³.`, " cm³", [a * a, a * 12]); }
+    const l = r(2, 12), w = r(2, 10), h = r(2, 10); return Q(`A box is ${l} cm × ${w} cm × ${h} cm. What is its volume?`, l * w * h, `Length × width × height = ${l} × ${w} × ${h} = ${l * w * h} cm³.`, " cm³", [l + w + h, l * w]);
+  },
+};
+
+// ───────── state ─────────
+const SUB = Object.fromEntries(SUBJECTS.map(s => [s.id, s]));
+const UNIT = Object.fromEntries(UNITS.map(u => [u.id, u]));
+let S = { view: "home", grade: 0, quiz: null, cards: null };
+let best = store.get("er-best", {});
+let miss = store.get("er-miss", []);
+let hints = store.get("er-hints", true);
+const QN = 10;
+
+function questionsFor(u, n = QN) {
+  if (u.gen) {
+    const out = [], seen = new Set();
+    for (let i = 0; i < 60 && out.length < n; i++) { const q = GEN[u.gen](); const k = q.q + q.a; if (!seen.has(k)) { seen.add(k); out.push({ ...q, u: u.id }); } }
+    return out;
+  }
+  return shuffle(u.qs).slice(0, n).map(([q, a, w, x]) => ({ q, a, w, x, u: u.id }));
+}
+const fillW = q => { const w = [...new Set(q.w.filter(x => x !== q.a))]; for (let k = 2; w.length < 3; k++) { const c = /\//.test(q.a) ? q.a.replace(/\d+$/, m => +m + k) : `${k}/${k + 1}`; if (c !== q.a && !w.includes(c)) w.push(c); } return w; };
+const choices = q => shuffle([q.a, ...fillW(q).slice(0, 3)]);
+const sampleQ = g => { const us = UNITS.filter(u => !g || u.g === g); const q = questionsFor(pick(us), 1)[0]; return { ...q, c: choices(q) }; };
+
+function startQuiz(title, qs, unitId) {
+  S.quiz = { title, unitId, i: 0, score: 0, picked: null, wrong: [], qs: qs.map(q => ({ ...q, c: choices(q) })) };
+  go("quiz");
+}
+
+// ───────── speech ─────────
+function speak(t) {
+  try { const u = new SpeechSynthesisUtterance(t.replace(/[「」]/g, "")); u.lang = "en-US"; u.rate = .9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {}
+}
+
+// ───────── views ─────────
+const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%">${"★".repeat(p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0)}${"☆".repeat(3 - (p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0))}</span>`;
+
+function home() {
+  const g = S.grade, us = UNITS.filter(u => !g || u.g === g);
+  const done = us.filter(u => best[u.id] != null).length;
+  const sample = S.sample ||= sampleQ(g);
+  const grades = [0, 1, 2, 3, 4, 5, 6].map(n => `<button class="chip${n === g ? " on" : ""}" data-grade="${n}">${n ? `Grade ${n}` : "All grades"}</button>`).join("");
+  const sections = SUBJECTS.map(s => {
+    const list = us.filter(u => u.s === s.id).sort((a, b) => a.g - b.g);
+    if (!list.length) return "";
+    return `<section class="subj" style="--c:${s.color}">
+      <h2>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}</h2>
+      <div class="units">${list.map(u => `<article class="unit">
+        <div class="ut"><span class="g">G${u.g}</span>${stars(best[u.id])}</div>
+        <h3>${esc(u.t)}</h3>${hints ? `<p class="ja">${esc(u.ja)}</p>` : ""}
+        <div class="ub"><button class="btn" data-quiz="${u.id}">Quiz</button>${u.words?.length ? `<button class="btn ghost" data-cards="${u.id}">Word cards</button>` : ""}</div>
+      </article>`).join("")}</div></section>`;
+  }).join("");
+  return `<header class="hero"><div class="wrap heroin">
+    <div class="pitch">
+      <h1>Review every elementary subject, in English</h1>
+      <p>Math, Japanese, science, social studies, English and life studies for grades 1 to 6. Pick a unit, answer 10 questions, and listen to each one read aloud.</p>
+      <div class="chips">${grades}</div>
+      <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? `grade ${g}` : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
+    </div>
+    <div class="try" id="try">
+      <p class="lbl">Try one · ${esc(UNIT[sample.u].t)}</p>
+      ${sample.svg ? `<div class="pic">${sample.svg}</div>` : ""}
+      <p class="tq">${esc(sample.q)}</p>
+      <div class="tc">${sample.c.map((c, i) => `<button class="opt sm" data-try="${i}">${esc(c)}</button>`).join("")}</div>
+      <p class="tx" id="tx" hidden></p>
+    </div>
+  </div></header>
+  <main class="wrap">${sections}</main>`;
+}
+
+function quiz() {
+  const z = S.quiz, q = z.qs[z.i], u = UNIT[q.u], s = SUB[u.s], answered = z.picked != null;
+  return `<div class="bar" style="--c:${s.color}"><div class="wrap barin">
+      <button class="btn ghost" data-home>← Units</button>
+      <div class="prog"><span style="width:${(z.i + (answered ? 1 : 0)) / z.qs.length * 100}%"></span></div>
+      <b>${z.i + 1} / ${z.qs.length}</b></div></div>
+    <main class="wrap qwrap" style="--c:${s.color}">
+      <p class="lbl">${esc(z.title)}${hints ? ` · ${esc(s.ja)}「${esc(u.ja)}」` : ""}</p>
+      ${q.svg ? `<div class="pic">${q.svg}</div>` : ""}
+      <div class="qrow"><h1 class="q">${esc(q.q)}</h1><button class="say" data-say aria-label="Read aloud" title="Read aloud">🔊</button></div>
+      <div class="opts">${q.c.map((c, i) => {
+        let cls = "opt"; if (answered) { if (c === q.a) cls += " ok"; else if (i === z.picked) cls += " bad"; }
+        return `<button class="${cls}" data-pick="${i}" ${answered ? "disabled" : ""}><kbd>${i + 1}</kbd>${esc(c)}</button>`;
+      }).join("")}</div>
+      ${answered ? `<div class="fb ${q.c[z.picked] === q.a ? "good" : "nope"}">
+        <b>${q.c[z.picked] === q.a ? "Correct!" : `Not quite. The answer is: ${esc(q.a)}`}</b>
+        <p>${esc(q.x || "")}</p>
+        <button class="btn" data-next autofocus>${z.i + 1 < z.qs.length ? "Next question →" : "See my score"}</button></div>` : ""}
+    </main>`;
+}
+
+function result() {
+  const z = S.quiz, p = Math.round(z.score / z.qs.length * 100);
+  const msg = p === 100 ? "Perfect score!" : p >= 70 ? "Great job!" : p >= 40 ? "Good try. Keep practicing!" : "Let's review and try again.";
+  return `<main class="wrap res">
+    <p class="lbl">${esc(z.title)}</p>
+    <h1>${msg}</h1>
+    <p class="big">${z.score} / ${z.qs.length} <span>${stars(p)}</span></p>
+    <div class="ub"><button class="btn" data-retry>Try again</button>${z.wrong.length ? `<button class="btn ghost" data-redo>Practice my ${z.wrong.length} mistake${z.wrong.length > 1 ? "s" : ""}</button>` : ""}<button class="btn ghost" data-home>Back to units</button></div>
+    ${z.wrong.length ? `<h2>Check these</h2><ol class="wrongs">${z.wrong.map(q => `<li><p>${esc(q.q)}</p><p class="ans">Answer: <b>${esc(q.a)}</b></p><p class="ex">${esc(q.x || "")}</p></li>`).join("")}</ol>` : ""}
+  </main>`;
+}
+
+function cards() {
+  const c = S.cards, u = UNIT[c.unitId], s = SUB[u.s], [en, ja] = u.words[c.i];
+  return `<div class="bar" style="--c:${s.color}"><div class="wrap barin">
+      <button class="btn ghost" data-home>← Units</button>
+      <div class="prog"><span style="width:${(c.i + 1) / u.words.length * 100}%"></span></div>
+      <b>${c.i + 1} / ${u.words.length}</b></div></div>
+    <main class="wrap qwrap" style="--c:${s.color}">
+      <p class="lbl">Word cards · ${esc(u.t)}</p>
+      <button class="card${c.flip ? " flip" : ""}" data-flip aria-label="Flip card">
+        <span class="en">${esc(en)}</span>
+        <span class="jp">${c.flip ? esc(ja) : "Tap to see the Japanese"}</span>
+      </button>
+      <div class="ub center">
+        <button class="btn ghost" data-prev ${c.i ? "" : "disabled"}>← Previous</button>
+        <button class="say" data-sayw aria-label="Read aloud">🔊</button>
+        <button class="btn" data-nextw>${c.i + 1 < u.words.length ? "Next →" : "Start the quiz"}</button>
+      </div>
+    </main>`;
+}
+
+const VIEWS = { home, quiz, result, cards };
+function go(v) { S.view = v; render(); scrollTo(0, 0); }
+function render() {
+  $("#app").innerHTML = VIEWS[S.view]();
+  $("#hints").setAttribute("aria-pressed", hints);
+  const f = $("[autofocus]"); if (f) f.focus({ preventScroll: true });
+}
+
+// ───────── events ─────────
+function answer(i) {
+  const z = S.quiz; if (z.picked != null) return;
+  const q = z.qs[z.i]; z.picked = i;
+  if (q.c[i] === q.a) { z.score++; miss = miss.filter(m => m.q + m.a !== q.q + q.a); }
+  else { z.wrong.push(q); if (!miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
+  store.set("er-miss", miss);
+  render();
+}
+function next() {
+  const z = S.quiz; z.i++; z.picked = null;
+  if (z.i >= z.qs.length) {
+    const p = Math.round(z.score / z.qs.length * 100);
+    if (z.unitId) { best[z.unitId] = Math.max(best[z.unitId] ?? 0, p); store.set("er-best", best); }
+    go("result");
+  } else render();
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  const d = t.dataset;
+  if (d.grade != null) { S.grade = +d.grade; S.sample = null; render(); }
+  else if (d.quiz) { const u = UNIT[d.quiz]; startQuiz(`Grade ${u.g} · ${u.t}`, questionsFor(u), u.id); }
+  else if (d.cards) { S.cards = { unitId: d.cards, i: 0, flip: false }; go("cards"); }
+  else if (d.mix != null) { const us = UNITS.filter(u => !S.grade || u.g === S.grade); startQuiz(`Mixed quiz · ${S.grade ? `Grade ${S.grade}` : "All grades"}`, shuffle(us).slice(0, QN).map(u => questionsFor(u, 1)[0])); }
+  else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
+  else if (d.try != null) {
+    const s = S.sample, c = s.c[+d.try], ok = c === s.a;
+    document.querySelectorAll("[data-try]").forEach((b, i) => { b.disabled = true; if (s.c[i] === s.a) b.classList.add("ok"); else if (i === +d.try) b.classList.add("bad"); });
+    const tx = $("#tx"); tx.hidden = false; tx.innerHTML = `<b>${ok ? "Correct!" : "Not quite."}</b> ${esc(s.x || "")} <button class="link" data-another>Another one →</button>`;
+  }
+  else if (d.another != null) { S.sample = null; render(); }
+  else if (d.pick != null) answer(+d.pick);
+  else if (d.next != null) next();
+  else if (d.say != null) { const q = S.quiz.qs[S.quiz.i]; speak(q.q + ". " + q.c.map((c, i) => `${i + 1}: ${c}`).join(". ")); }
+  else if (d.home != null) { S.sample = null; go("home"); }
+  else if (d.retry != null) { const z = S.quiz; startQuiz(z.title, z.unitId ? questionsFor(UNIT[z.unitId]) : z.qs.map(({ c, ...q }) => q), z.unitId); }
+  else if (d.redo != null) { startQuiz("Practice my mistakes", S.quiz.wrong.map(({ c, ...q }) => q)); }
+  else if (d.flip != null) { S.cards.flip = !S.cards.flip; render(); }
+  else if (d.prev != null) { S.cards.i--; S.cards.flip = false; render(); }
+  else if (d.nextw != null) { const c = S.cards, u = UNIT[c.unitId]; if (c.i + 1 < u.words.length) { c.i++; c.flip = false; render(); } else startQuiz(`Grade ${u.g} · ${u.t}`, questionsFor(u), u.id); }
+  else if (d.sayw != null) speak(UNIT[S.cards.unitId].words[S.cards.i][0]);
+  else if (t.id === "hints") { hints = !hints; store.set("er-hints", hints); render(); }
+  else if (t.id === "logo") { S.sample = null; go("home"); }
+});
+
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input,textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (S.view === "quiz") {
+    if (/^[1-4]$/.test(e.key) && S.quiz.picked == null) answer(+e.key - 1);
+    else if (e.key === "Enter" && S.quiz.picked != null && !e.target.matches("button")) next();
+  } else if (S.view === "cards") {
+    if (e.key === " " && !e.target.matches("button")) { e.preventDefault(); S.cards.flip = !S.cards.flip; render(); }
+    if (e.key === "ArrowRight") $("[data-nextw]")?.click();
+    if (e.key === "ArrowLeft" && S.cards.i) $("[data-prev]")?.click();
+  }
+});
+
+// Keep the current quiz or cards if the page reloads in the viewer
+window.claude?.hot?.snapshot?.(() => ({ view: S.view, grade: S.grade, quiz: S.quiz, cards: S.cards }));
+const start = d => { if (d && d.view && VIEWS[d.view] && (d.view === "home" || d.quiz || d.cards)) Object.assign(S, d); render(); };
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
