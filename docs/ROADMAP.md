@@ -6,16 +6,18 @@
 
 ## Phase 0：土台（1日）
 - 他リポジトリから流用する機能（ログイン・DB・AI）を棚卸しし、技術スタックを決める
-  - 方針：完全無料。公開は GitHub Pages、ログインとDBは Supabase の無料プラン、有料APIは使わない
-  - 推奨：Supabase（Auth＝Google / メール+パスワード、Postgres）＋ 現行フロントを段階移行
+  - 方針：完全無料。公開は GitHub Pages、ログインとDBは Neon の無料プラン、有料APIは使わない
+  - 構成案：静的フロント（GitHub Pages）→ Neon Auth（ログイン）＋ Neon Data API（ブラウザから Postgres へ、RLS で保護）
+  - 最初に確認：Neon Auth のメール/パスワードログインと、Data API ＋ RLS が静的サイトから使えること。使えない場合は Cloudflare Workers の無料枠に小さなAPIを置く
 - `data.js` を JSON（`content/units/*.json`）へ移し、スキーマ検証を `npm run check` に組み込む
 - 受け入れ条件：ローカルで起動、`npm run check` と型チェックが通る、CI（GitHub Actions）で同じチェックが走る
 
-## Phase 1：ログインとデータベース（無料枠）
-- Google ログイン ＋ メール/パスワードログイン（Supabase Auth の無料プラン）
-- 注意：Supabase の無料プランは一定期間アクセスがないとプロジェクトが一時停止する。代わりに Firebase の無料プラン（Spark）でも同じことができる。どちらも無料枠の上限内で運用する
+## Phase 1：ログインとデータベース（Neon 無料プラン）
+- Neon Auth：Google ログイン ＋ メール/パスワードログイン。本番では自分の Google OAuth クライアントを登録する
+- データ：Neon Postgres。ブラウザからは Neon Data API で読み書きし、Row Level Security で本人の行だけ許可
+- 無料プランの上限（2026年12月時点）：1プロジェクトあたり 保存 1GB、計算 100 CU時間/月、通信 5GB/月、認証 60,000 MAU。5分使わないと自動停止し、次のアクセスで再開（データは消えない）
 - テーブル案：`profiles`、`units`、`items`（問題）、`reviews`（解答ログ）、`item_state`（記憶状態）、`points`、`streaks`
-- Row Level Security：本人の行だけ読み書き可
+- 解答ログはまとめて送る（1問ごとに通信しない）ことで計算時間を節約する
 - 受け入れ条件：別端末で同じ進捗が見える。他人のデータは取れない（RLS のテストあり）
 
 ## Phase 2：忘却曲線の数値化と復習スケジュール
@@ -41,13 +43,15 @@
 - Build（英文の組み立て）：単語カードを並べ替えて英文を作る。正解の並びと許される別解をデータで持つ
 - Talk（Hoot と会話）：分岐つきの会話シナリオ（JSON）。入力を期待語句で判定して次の分岐へ進む
 - 音声：読み上げは speechSynthesis、音声入力は SpeechRecognition（対応ブラウザのみ。非対応ならキーボード入力）
-- 教材（キーアイデア、言い換え、模範解答、会話シナリオ）は開発時に Claude Code のサブエージェントで作る。料金は Claude Code のプラン内で、アプリ運用費はかからない
+- 教材（キーアイデア、言い換え、模範解答、会話シナリオ）は、自分のPCで動くAI（Ollama）で下書きする：`node scripts/draft-local.mjs`。API料金も Claude のクレジットもかからない
+- 下書きは `npm run check`（機械チェック）→ 人の確認、の順で採用する。Claude Code は仕組みの実装に使い、教材の大量作成には使わない
 - 将来の任意機能：ブラウザ内蔵AI（端末で動く小さなモデル）が使える環境だけで、より柔らかい採点を試す。使えない環境ではルール採点にもどる
 - 受け入れ条件：Explain の採点を 30〜50 件の回答例（良い例・惜しい例・間違い）でテストし、人の判定と 8 割以上一致
 
 ## Phase 5：学習内容の網羅
 - 学習指導要領の単元一覧（全教科・全学年）を `content/curriculum.json` に作り、カバー率を表示
-- 生成ループ：`content-writer`（Haiku）で下書き → `npm run check` → `reviewer`（Sonnet）で事実・学年適合を確認 → 人が最終確認
+- 生成ループ：`scripts/draft-local.mjs`（ローカルAI）で下書き → `npm run check` → 人が確認（迷うものだけ `reviewer` に頼む）
+- 算数・漢字・単語など規則で作れるものは、AIを使わずジェネレータ（`GEN`）で作る
 - 受け入れ条件：全単元に Quiz・単語カード・Explain が最低1セットずつある
 
 ## 開発の進め方（コスト最小・品質最大）

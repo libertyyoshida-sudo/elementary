@@ -22,7 +22,7 @@
 ## コストを抑えるためのモデル・思考量の使い分け
 - 設計・難しいバグ・アーキテクチャ判断：Opus、effort high（計画を書いたら下げる）
 - 通常の実装・リファクタ・UI：Sonnet、effort medium
-- 問題文の大量作成・翻訳・定型作業：サブエージェント `content-writer`（Haiku）
+- 教材の量産：ローカルAI（scripts/draft-local.mjs）。`content-writer`（Haiku）は手直しが少しだけ必要なときに限る
 - レビュー・事実確認：サブエージェント `reviewer`（Sonnet）
 - 調べものは必要なファイルだけ読む。大きなファイルは範囲指定で読む
 - このファイルは毎回読み込まれるので短く保つ。詳細は docs/ に置く
@@ -36,8 +36,9 @@
 
 ## 無料で運用する（必須）
 - アプリから有料のAI API（Claude API など）を呼ばない。採点・会話はブラウザ内のルールとデータで行う
-- 使ってよいのは無料枠のサービスだけ：GitHub Pages、Supabase 無料プラン（または Firebase Spark）
-- AI が必要な作業（問題・キーアイデア・模範解答・会話シナリオの作成）は開発時に Claude Code で行い、結果を JSON としてコミットする
+- 使ってよいのは無料枠のサービスだけ：GitHub Pages、Neon 無料プラン（Neon Auth ＋ Postgres ＋ Data API）
+- 教材の下書きはローカルAI（`node scripts/draft-local.mjs`、Ollama）で作る。Claude のクレジットを教材の量産に使わない
+- 規則で作れる問題（計算・単語・漢字など）は AI を使わずジェネレータで作る
 
 ## してはいけないこと
 - APIキー・パスワード・個人データをコミットしない（`.env` は git 管理外）
