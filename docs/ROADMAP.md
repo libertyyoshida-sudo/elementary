@@ -4,7 +4,7 @@
 運用コストは0円（無料枠のサービスだけを使い、有料のAI APIは呼ばない）。
 各フェーズは「受け入れ条件」を満たしたら完了。上から順に進める。
 
-## Phase 0：土台（1日）— ローカル完了 2026-12-19。CI の実行と GitHub Pages での確認は Phase 1 の最初に行う
+## Phase 0：土台（1日）✅ 2026-12-19（CI は PR #2 で確認。GitHub Pages・Safari での確認は Phase 1 へ持ち越し）
 - 他リポジトリから流用する機能（ログイン・DB・AI）を棚卸しし、技術スタックを決める
   - 方針：完全無料。公開は GitHub Pages、ログインとDBは Neon の無料プラン、有料APIは使わない
   - 構成案：静的フロント（GitHub Pages）→ Neon Auth（ログイン）＋ Neon Data API（ブラウザから Postgres へ、RLS で保護）
