@@ -1,0 +1,19 @@
+{
+  "id": "s4-circuit",
+  "g": 4,
+  "s": "science",
+  "t": "Series and parallel circuits",
+  "ja": "電流のはたらき",
+  "words": [
+    ["series circuit","直列つなぎ"],
+    ["parallel circuit","へい列つなぎ"],
+    ["electric current","電流"],
+    ["battery","かん電池"]
+  ],
+  "qs": [
+    ["Two batteries in series make a motor spin…","faster",["slower","the same","backwards only"],"Series batteries give a bigger current."],
+    ["Two batteries in parallel make a bulb shine…","about the same as one battery",["twice as bright","not at all","red"],"Parallel batteries last longer, but brightness stays similar."],
+    ["If you switch the + and – of a battery, a motor…","turns the other way",["stops forever","gets hot","turns faster"],"The current flows the other way."],
+    ["A solar cell makes electricity from…","light",["sound","water","wind only"],"Stronger light, more electricity."]
+  ]
+}

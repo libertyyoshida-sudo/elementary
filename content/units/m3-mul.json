@@ -1,0 +1,13 @@
+{
+  "id": "m3-mul",
+  "g": 3,
+  "s": "math",
+  "t": "Multiplication (2-digit × 1-digit)",
+  "ja": "かけ算の筆算",
+  "gen": "mul2",
+  "words": [
+    ["column method","筆算"],
+    ["hundreds place","百の位"],
+    ["estimate","見積もる"]
+  ]
+}

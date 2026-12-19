@@ -1,0 +1,13 @@
+{
+  "id": "m6-ratio",
+  "g": 6,
+  "s": "math",
+  "t": "Ratio",
+  "ja": "比",
+  "gen": "ratio",
+  "words": [
+    ["ratio","比"],
+    ["equivalent ratio","等しい比"],
+    ["value of a ratio","比の値"]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "m5-area",
+  "g": 5,
+  "s": "math",
+  "t": "Area of triangles and parallelograms",
+  "ja": "三角形・平行四辺形の面積",
+  "gen": "areaTri",
+  "words": [
+    ["base","底辺"],
+    ["height","高さ"],
+    ["parallelogram","平行四辺形"],
+    ["trapezoid","台形"]
+  ]
+}

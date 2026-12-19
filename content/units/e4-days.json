@@ -1,0 +1,25 @@
+{
+  "id": "e4-days",
+  "g": 4,
+  "s": "english",
+  "t": "Days, time and weather",
+  "ja": "曜日・時こく・天気",
+  "words": [
+    ["Monday","月曜日"],
+    ["Tuesday","火曜日"],
+    ["Wednesday","水曜日"],
+    ["Thursday","木曜日"],
+    ["Friday","金曜日"],
+    ["Saturday","土曜日"],
+    ["Sunday","日曜日"],
+    ["rainy","雨"],
+    ["sunny","晴れ"]
+  ],
+  "qs": [
+    ["What day comes after Tuesday?","Wednesday",["Monday","Thursday","Sunday"],"Mon, Tue, Wed…"],
+    ["土曜日 in English is…","Saturday",["Sunday","Friday","Thursday"],"土曜日 = Saturday."],
+    ["\"What time is it?\" — \"It's 7:30.\" means…","seven thirty",["seventeen thirty","three seventy","seven thirteen"],"7:30 = seven thirty."],
+    ["\"How's the weather?\" It's raining. You say…","It's rainy.",["It's Monday.","It's red.","I'm rainy."],"It's sunny / cloudy / rainy / snowy."],
+    ["How many days are in a week?","seven",["five","ten","twelve"],"7 days a week."]
+  ]
+}

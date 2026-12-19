@@ -1,0 +1,21 @@
+{
+  "id": "s4-moon",
+  "g": 4,
+  "s": "science",
+  "t": "Moon and stars",
+  "ja": "月と星",
+  "words": [
+    ["moon","月"],
+    ["star","星"],
+    ["full moon","満月"],
+    ["half moon","半月"],
+    ["constellation","星座"]
+  ],
+  "qs": [
+    ["The moon moves across the sky like the sun: from…","east to west",["west to east","north to south","it does not move"],"The moon rises in the east and sets in the west."],
+    ["Stars have different…","colors and brightness",["shapes like squares","sounds","smells"],"Some stars look red, some white or blue."],
+    ["The North Star (Polaris) is…","almost in the same place all night",["moving fast","only seen at noon","the sun"],"Polaris stays near north."],
+    ["What is the summer triangle made of?","three bright stars",["three moons","three planets","three clouds"],"Vega, Altair and Deneb."],
+    ["The shape of the moon changes in about…","one month",["one day","one year","one week"],"About 29.5 days from full moon to full moon."]
+  ]
+}

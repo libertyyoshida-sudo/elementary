@@ -1,0 +1,14 @@
+{
+  "id": "m3-frac",
+  "g": 3,
+  "s": "math",
+  "t": "Fractions basics",
+  "ja": "分数",
+  "gen": "fracBasic",
+  "words": [
+    ["fraction","分数"],
+    ["numerator","分子"],
+    ["denominator","分母"],
+    ["half","２分の１"]
+  ]
+}

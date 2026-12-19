@@ -1,0 +1,22 @@
+{
+  "id": "e5-can",
+  "g": 5,
+  "s": "english",
+  "t": "Can / can't, and directions",
+  "ja": "できること・道案内",
+  "words": [
+    ["swim","泳ぐ"],
+    ["cook","料理する"],
+    ["go straight","まっすぐ行く"],
+    ["turn right","右に曲がる"],
+    ["turn left","左に曲がる"],
+    ["next to","となりに"]
+  ],
+  "qs": [
+    ["\"Can you swim?\" — \"Yes, I ___.\"","can",["do","am","swim"],"Yes, I can. / No, I can't."],
+    ["\"Turn left\" means…","左に曲がる",["右に曲がる","まっすぐ行く","止まる"],"left = 左."],
+    ["\"Where is the station?\" — \"Go straight for two blocks.\" means…","Go forward two blocks.",["Turn twice.","Take the train.","Stop now."],"straight = まっすぐ."],
+    ["\"She can play the piano.\" She…","is able to play it",["can't play it","wants a piano","is a piano"],"can = できる."],
+    ["\"The bank is ___ the hospital.\" (となり)","next to",["in","under","on"],"next to = となり."]
+  ]
+}

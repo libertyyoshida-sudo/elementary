@@ -1,0 +1,21 @@
+{
+  "id": "o5-industry",
+  "g": 5,
+  "s": "social",
+  "t": "Industry and information",
+  "ja": "工業生産・情報",
+  "words": [
+    ["industry","工業"],
+    ["assembly line","流れ作業"],
+    ["export","輸出"],
+    ["import","輸入"],
+    ["media","メディア"]
+  ],
+  "qs": [
+    ["The belt of industry along the Pacific coast is the…","Pacific Belt",["Snow Belt","Rice Belt","Green Belt"],"太平洋ベルト."],
+    ["Which industrial area makes the most products?","Chukyo (around Nagoya)",["Hokkaido","Okinawa","Tohoku"],"Cars make Chukyo the biggest."],
+    ["Selling goods to other countries is…","exporting",["importing","recycling","farming"],"Japan exports cars and machines."],
+    ["Japan imports most of its…","oil",["rice","cars","electricity from space"],"Most oil comes from the Middle East."],
+    ["When you use the internet, you should…","check if information is true",["believe everything","share passwords","post your address"],"Be a careful media user."]
+  ]
+}

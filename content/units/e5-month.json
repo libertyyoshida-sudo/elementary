@@ -1,0 +1,23 @@
+{
+  "id": "e5-month",
+  "g": 5,
+  "s": "english",
+  "t": "Months, birthdays and subjects",
+  "ja": "月・誕生日・教科",
+  "words": [
+    ["January","1月"],
+    ["April","4月"],
+    ["August","8月"],
+    ["December","12月"],
+    ["math","算数"],
+    ["science","理科"],
+    ["P.E.","体育"]
+  ],
+  "qs": [
+    ["\"When is your birthday?\" — \"My birthday is ___.\"","May 5th",["Monday","ten years old","blue"],"Use a month + date."],
+    ["What is the 8th month?","August",["October","June","April"],"Jan, Feb, Mar, Apr, May, Jun, Jul, Aug."],
+    ["What is 体育 in English?","P.E.",["art","music","home economics"],"Physical Education."],
+    ["\"What do you want to study?\" — \"I want to study ___.\"","science",["Saturday","happy","red"],"Use a school subject."],
+    ["What is 12月?","December",["November","October","January"],"December."]
+  ]
+}

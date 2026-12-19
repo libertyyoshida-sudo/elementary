@@ -1,0 +1,19 @@
+{
+  "id": "s5-river",
+  "g": 5,
+  "s": "science",
+  "t": "Flowing water",
+  "ja": "流れる水のはたらき",
+  "words": [
+    ["erosion","しん食"],
+    ["transport","運ぱん"],
+    ["deposition","たい積"],
+    ["river","川"]
+  ],
+  "qs": [
+    ["Water wearing away land is called…","erosion",["deposition","evaporation","germination"],"しん食 = erosion."],
+    ["Water dropping sand and rocks is called…","deposition",["erosion","transport","melting"],"たい積 = deposition."],
+    ["At a river bend, the outside flow is…","faster and deeper",["slower and shallower","frozen","stopped"],"The outside bend is eroded more."],
+    ["Stones near the river mouth are…","small and round",["big and sharp","square","the same as in the mountains"],"They roll and break on the way down."]
+  ]
+}

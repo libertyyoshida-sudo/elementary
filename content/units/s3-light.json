@@ -1,0 +1,20 @@
+{
+  "id": "s3-light",
+  "g": 3,
+  "s": "science",
+  "t": "Sun, shadows and light",
+  "ja": "太陽とかげ・光",
+  "words": [
+    ["shadow","かげ"],
+    ["sunlight","日光"],
+    ["mirror","かがみ"],
+    ["magnifying glass","虫めがね"]
+  ],
+  "qs": [
+    ["Shadows form on the side ___ the sun.","opposite",["same as","above","inside"],"Light is blocked, so the shadow is on the opposite side."],
+    ["The sun moves across the sky from…","east to west",["west to east","north to south","south to north"],"It rises in the east, is in the south at noon, sets in the west."],
+    ["Where is the sun at noon (in Japan)?","in the south",["in the north","in the east","in the west"],"At noon the sun is high in the south."],
+    ["A magnifying glass can make light…","gather to one bright, hot spot",["disappear","colder","turn into water"],"It collects sunlight into a small spot."],
+    ["Where the sun shines, the ground is…","warmer and drier",["colder and wetter","always the same","darker"],"Sunlight warms the ground."]
+  ]
+}

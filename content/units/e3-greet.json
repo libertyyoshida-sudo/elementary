@@ -1,0 +1,22 @@
+{
+  "id": "e3-greet",
+  "g": 3,
+  "s": "english",
+  "t": "Greetings and feelings",
+  "ja": "あいさつ・気持ち",
+  "words": [
+    ["Hello.","こんにちは。"],
+    ["How are you?","元気ですか？"],
+    ["I'm fine.","元気です。"],
+    ["happy","うれしい"],
+    ["sleepy","ねむい"],
+    ["hungry","おなかがすいた"]
+  ],
+  "qs": [
+    ["Someone says \"How are you?\" You can say…","I'm good, thank you.",["I'm ten.","My name is Ken.","It's blue."],"Answer with how you feel."],
+    ["Which word means おなかがすいた?","hungry",["happy","sleepy","angry"],"I'm hungry."],
+    ["In the morning you say…","Good morning.",["Good night.","Good evening.","Goodbye."],"Good morning!"],
+    ["\"Nice to meet you.\" The answer is…","Nice to meet you, too.",["See you.","I'm sorry.","You're welcome."],"Say 'too' at the end."],
+    ["\"Thank you.\" The answer is…","You're welcome.",["Me too.","Good night.","I'm fine."],"どういたしまして."]
+  ]
+}

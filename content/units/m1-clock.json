@@ -1,0 +1,14 @@
+{
+  "id": "m1-clock",
+  "g": 1,
+  "s": "math",
+  "t": "Telling time",
+  "ja": "とけい",
+  "gen": "clock",
+  "words": [
+    ["o'clock","〜時"],
+    ["half past","〜時半"],
+    ["short hand","みじかいはり"],
+    ["long hand","ながいはり"]
+  ]
+}

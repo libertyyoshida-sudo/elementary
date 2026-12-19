@@ -1,0 +1,13 @@
+{
+  "id": "m5-percent",
+  "g": 5,
+  "s": "math",
+  "t": "Percent",
+  "ja": "割合・百分率",
+  "gen": "percent",
+  "words": [
+    ["percent","パーセント"],
+    ["ratio","割合"],
+    ["base amount","もとにする量"]
+  ]
+}

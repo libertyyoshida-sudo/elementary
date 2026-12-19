@@ -1,0 +1,14 @@
+{
+  "id": "m2-length",
+  "g": 2,
+  "s": "math",
+  "t": "Length: cm and mm",
+  "ja": "長さ（cm・mm・m）",
+  "gen": "length",
+  "words": [
+    ["centimeter","センチメートル"],
+    ["millimeter","ミリメートル"],
+    ["meter","メートル"],
+    ["ruler","ものさし"]
+  ]
+}

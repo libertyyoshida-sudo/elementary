@@ -1,0 +1,14 @@
+{
+  "id": "m6-volume",
+  "g": 6,
+  "s": "math",
+  "t": "Volume",
+  "ja": "体積",
+  "gen": "volume",
+  "words": [
+    ["volume","体積"],
+    ["cube","立方体"],
+    ["cubic centimeter","立方センチメートル"],
+    ["prism","角柱"]
+  ]
+}

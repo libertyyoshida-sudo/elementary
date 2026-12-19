@@ -1,0 +1,20 @@
+{
+  "id": "j1-kana",
+  "g": 1,
+  "s": "japanese",
+  "t": "Hiragana and katakana",
+  "ja": "ひらがな・カタカナ",
+  "words": [
+    ["hiragana","ひらがな"],
+    ["katakana","カタカナ"],
+    ["kanji","漢字"],
+    ["small tsu (pause)","小さい「っ」"]
+  ],
+  "qs": [
+    ["Which word is written in katakana?","パン",["いぬ","そら","はな"],"Katakana is used for words from other languages, like パン (bread)."],
+    ["Which hiragana says \"a\"?","あ",["お","め","ぬ"],"あ is \"a\". お is \"o\"."],
+    ["Which word has a long sound (ー)?","ケーキ",["ネコ","カメラ","トマト"],"ケーキ (cake) has a long \"e\" sound shown by ー."],
+    ["What is 「きって」? The small っ makes a…","short pause",["long sound","question","loud sound"],"A small っ makes a short stop: ki-t-te."],
+    ["Which kind of letters do we usually use for animal sounds like ワンワン in books?","katakana",["kanji","numbers","the alphabet"],"Sounds are often written in katakana, like ワンワン."]
+  ]
+}

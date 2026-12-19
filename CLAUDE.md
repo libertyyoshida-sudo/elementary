@@ -4,14 +4,15 @@
 暗記ではなく「自分で考え、組み立て、話す」ことがゴール。計画と優先順位は docs/ROADMAP.md。
 
 ## 現在の構成（プロトタイプ）
-- `index.html` / `style.css` / `app.js` / `data.js` / `mascot.js`：ビルド不要の静的アプリ
-- `data.js`：単元と問題（形式はファイル先頭のコメント）。算数は `app.js` の `GEN` で自動出題
+- `index.html` / `style.css` / `loader.js` / `app.js` / `mascot.js`：ビルド不要の静的アプリ
+- `content/units/<id>.json`：1単元1ファイル（形式は `content/schema/unit.schema.json`）。表示順と教科は `content/index.json`。算数は `app.js` の `GEN` で自動出題
 - `mascot.js`：マスコット「Hoot」(SVG、表情 happy/think/cheer/oops)
 - 本番構成へ移行するときも、問題データの形式と Hoot は引き継ぐ
 
 ## コマンド
-- `npm run check`：データとジェネレータの自己チェック（失敗だけ表示）。変更のたびに必ず通す
-- 画面確認：`index.html` をブラウザで開く
+- `npm run check`：スキーマ検証＋データとジェネレータの自己チェック（失敗だけ表示）。変更のたびに必ず通す
+- `npm run typecheck`：tsc で JS を型チェック。`npm test` で両方。CI でも同じものが走る
+- 画面確認：`npm start` → http://localhost:3000/（`file://` では JSON を読めない）
 
 ## 作業ルール（ループ）
 1. 1タスク = 1つの小さな成果。着手前に受け入れ条件を1〜3行で書く

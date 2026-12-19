@@ -1,0 +1,21 @@
+{
+  "id": "e6-past",
+  "g": 6,
+  "s": "english",
+  "t": "Past events and summer vacation",
+  "ja": "夏休みの思い出（過去形）",
+  "words": [
+    ["went","行った"],
+    ["ate","食べた"],
+    ["saw","見た"],
+    ["enjoyed","楽しんだ"],
+    ["was","〜だった"]
+  ],
+  "qs": [
+    ["\"I ___ to the sea last summer.\"","went",["go","going","goes"],"go → went."],
+    ["\"I ___ watermelon.\" (食べた)","ate",["eat","eats","eated"],"eat → ate."],
+    ["\"It ___ fun.\" (楽しかった)","was",["is","were","be"],"is → was."],
+    ["\"I enjoyed fishing.\" means…","釣りを楽しんだ",["釣りをしたい","釣りができる","釣りが好きだ"],"enjoyed = 楽しんだ."],
+    ["Which is the past form of \"see\"?","saw",["seed","seen","sees"],"see → saw."]
+  ]
+}

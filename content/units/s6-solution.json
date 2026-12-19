@@ -1,0 +1,23 @@
+{
+  "id": "s6-solution",
+  "g": 6,
+  "s": "science",
+  "t": "Acids, bases and levers",
+  "ja": "水よう液の性質・てこ",
+  "words": [
+    ["acid","酸性"],
+    ["alkaline (base)","アルカリ性"],
+    ["neutral","中性"],
+    ["litmus paper","リトマス紙"],
+    ["lever","てこ"],
+    ["fulcrum","支点"]
+  ],
+  "qs": [
+    ["Acid turns blue litmus paper…","red",["blue","green","white"],"Acid: blue → red. Alkaline: red → blue."],
+    ["Alkaline solutions turn red litmus paper…","blue",["red","yellow","black"],"Ammonia water is alkaline."],
+    ["Salt water is…","neutral",["acidic","alkaline","a gas"],"No change in either litmus paper."],
+    ["Lemon juice and vinegar are…","acidic",["alkaline","neutral","solid"],"They taste sour."],
+    ["The point a lever turns on is the…","fulcrum",["load","effort","handle"],"支点 = fulcrum."],
+    ["A lever balances when weight × distance is…","equal on both sides",["zero","bigger on the left","not important"],"Left weight×distance = right weight×distance."]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "m2-times",
+  "g": 2,
+  "s": "math",
+  "t": "Times tables (1–9)",
+  "ja": "九九",
+  "gen": "times",
+  "words": [
+    ["times","かける"],
+    ["multiply","かけ算をする"],
+    ["times table","九九"],
+    ["product","積"]
+  ]
+}

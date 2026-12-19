@@ -1,0 +1,14 @@
+{
+  "id": "m6-speed",
+  "g": 6,
+  "s": "math",
+  "t": "Speed, distance and time",
+  "ja": "速さ",
+  "gen": "speed",
+  "words": [
+    ["speed","速さ"],
+    ["distance","道のり"],
+    ["per hour","時速"],
+    ["per minute","分速"]
+  ]
+}

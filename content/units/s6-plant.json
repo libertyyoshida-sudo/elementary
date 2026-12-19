@@ -1,0 +1,19 @@
+{
+  "id": "s6-plant",
+  "g": 6,
+  "s": "science",
+  "t": "Plants and the food chain",
+  "ja": "植物のはたらき・食物連鎖",
+  "words": [
+    ["photosynthesis","光合成"],
+    ["transpiration","蒸散"],
+    ["food chain","食物連鎖"],
+    ["stoma","気孔"]
+  ],
+  "qs": [
+    ["Leaves make starch using…","sunlight",["darkness","salt","sound"],"Photosynthesis needs light."],
+    ["Water leaving a plant from its leaves is called…","transpiration",["germination","erosion","pollination"],"蒸散 = transpiration."],
+    ["Plants take in ___ and give out oxygen in sunlight.","carbon dioxide",["nitrogen","oxygen","smoke"],"CO₂ in, O₂ out."],
+    ["A food chain always starts with…","plants",["lions","people","fish"],"Plants make their own food."]
+  ]
+}

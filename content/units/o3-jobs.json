@@ -1,0 +1,21 @@
+{
+  "id": "o3-jobs",
+  "g": 3,
+  "s": "social",
+  "t": "Work and safety in town",
+  "ja": "まちの仕事・くらしを守る",
+  "words": [
+    ["supermarket","スーパーマーケット"],
+    ["farmer","農家"],
+    ["factory","工場"],
+    ["fire station","消防署"],
+    ["police","警察"]
+  ],
+  "qs": [
+    ["In Japan, call ___ for a fire or ambulance.","119",["110","117","911"],"119 = fire and ambulance."],
+    ["In Japan, call ___ for the police.","110",["119","177","999"],"110 = police."],
+    ["A police box in a neighborhood is called a…","koban",["bento","dojo","sento"],"交番 = koban."],
+    ["Why do supermarkets show where food comes from?","So shoppers feel safe buying it.",["To make it heavy.","It is a game.","To hide the price."],"Labels show the origin (産地)."],
+    ["Fire hydrants (消火せん) are used to…","get water to fight fires",["drink water","water plants","wash cars"],"Firefighters connect hoses to them."]
+  ]
+}

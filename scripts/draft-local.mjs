@@ -1,8 +1,9 @@
 // Draft new units with a local AI model (Ollama) on your own PC: no API fees and no Claude credits.
 // Setup once: install Ollama (https://ollama.com), then `ollama pull qwen3:8b`.
 // Usage: node scripts/draft-local.mjs 5 science "Dissolving" "もののとけ方"
-// Writes content/drafts/<id>.json. Review it, then move it into the question bank and run `npm run check`.
+// Writes content/drafts/<id>.json. Review it, remove "draft", move it to content/units/, add the id to content/index.json, then run `npm run check`.
 import fs from "node:fs";
+import { formatUnit } from "./lib/unit-format.mjs";
 
 const [grade, subject, title, ja] = process.argv.slice(2);
 if (!grade || !subject || !title) {
@@ -31,8 +32,9 @@ if (!res.ok) { console.error(`Ollama error ${res.status}: ${await res.text()}`);
 let body;
 try { body = JSON.parse((await res.json()).response); } catch { console.error("The model did not return valid JSON. Run it again."); process.exit(1); }
 
-const id = `${subject[0]}${grade}-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+const prefix = { social: "o" }[subject] || subject[0];
+const id = `${prefix}${grade}-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 const unit = { id, g: +grade, s: subject, t: title, ja: ja || "", ...body, draft: true };
 fs.mkdirSync("content/drafts", { recursive: true });
-fs.writeFileSync(`content/drafts/${id}.json`, JSON.stringify(unit, null, 2) + "\n");
+fs.writeFileSync(`content/drafts/${id}.json`, formatUnit(unit));
 console.log(`Wrote content/drafts/${id}.json – check the facts before you use it.`);

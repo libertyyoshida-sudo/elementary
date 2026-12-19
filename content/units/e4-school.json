@@ -1,0 +1,21 @@
+{
+  "id": "e4-school",
+  "g": 4,
+  "s": "english",
+  "t": "School and stationery",
+  "ja": "学校・文ぼう具",
+  "words": [
+    ["pencil","えんぴつ"],
+    ["eraser","消しゴム"],
+    ["ruler","定規"],
+    ["notebook","ノート"],
+    ["music room","音楽室"],
+    ["library","図書室"]
+  ],
+  "qs": [
+    ["消しゴム in English is…","eraser",["ruler","glue","marker"],"eraser."],
+    ["Where do you read books at school?","the library",["the gym","the music room","the kitchen"],"library = 図書室."],
+    ["\"Do you have a pen?\" — Yes, I…","do",["am","is","have it a"],"Yes, I do. / No, I don't."],
+    ["Where is the teachers' office? This is the…","teachers' office (職員室)",["school nurse's office","cooking room","gym"],"teachers' office = 職員室."]
+  ]
+}
