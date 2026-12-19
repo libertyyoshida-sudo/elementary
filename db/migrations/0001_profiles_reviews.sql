@@ -4,6 +4,9 @@
 create table if not exists profiles (
   user_id text primary key default (auth.user_id()),
   display_name text check (display_name is null or char_length(display_name) <= 40),
+  -- one-time import of the per-unit best scores kept in the browser before login: {"m1-add": 90, ...}
+  legacy_best jsonb check (legacy_best is null or pg_column_size(legacy_best) < 8000),
+  legacy_imported_at timestamptz,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
