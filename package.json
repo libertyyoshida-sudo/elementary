@@ -3,6 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node scripts/check.mjs"
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "typecheck": "tsc -p .",
+    "test": "npm run check && npm run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "ajv": "8.20.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
