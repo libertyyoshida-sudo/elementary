@@ -1,0 +1,20 @@
+{
+  "id": "j4-radical",
+  "g": 4,
+  "s": "japanese",
+  "t": "Kanji radicals",
+  "ja": "漢字の部首",
+  "words": [
+    ["radical","部首"],
+    ["stroke","画"],
+    ["stroke order","筆順"]
+  ],
+  "qs": [
+    ["The radical 「さんずい（氵）」 is related to…","water",["fire","trees","people"],"海, 池, 泳 all have 氵 and relate to water."],
+    ["The radical 「きへん（木）」 is related to…","trees and wood",["water","metal","the sun"],"林, 柱, 板 have 木."],
+    ["The radical 「にんべん（亻）」 is related to…","people",["hands","grass","rain"],"休, 体, 作 have 亻 (person)."],
+    ["The radical 「くさかんむり（艹）」 is related to…","plants and grass",["houses","words","money"],"花, 草, 茶 have 艹."],
+    ["The radical 「ごんべん（言）」 is related to…","words and speaking",["eating","walking","seeing"],"話, 語, 読 have 言."],
+    ["The radical 「てへん（扌）」 is related to…","hands",["feet","eyes","the heart"],"持, 投, 打 have 扌 (hand)."]
+  ]
+}

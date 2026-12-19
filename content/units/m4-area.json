@@ -1,0 +1,13 @@
+{
+  "id": "m4-area",
+  "g": 4,
+  "s": "math",
+  "t": "Area of rectangles",
+  "ja": "面積",
+  "gen": "areaRect",
+  "words": [
+    ["area","面積"],
+    ["square centimeter","平方センチメートル"],
+    ["length × width","たて×横"]
+  ]
+}

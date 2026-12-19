@@ -1,0 +1,13 @@
+{
+  "id": "m5-fracadd",
+  "g": 5,
+  "s": "math",
+  "t": "Adding fractions",
+  "ja": "分数のたし算・ひき算",
+  "gen": "fracAdd",
+  "words": [
+    ["common denominator","通分"],
+    ["simplify","約分する"],
+    ["least common multiple","最小公倍数"]
+  ]
+}

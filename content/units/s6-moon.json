@@ -1,0 +1,21 @@
+{
+  "id": "s6-moon",
+  "g": 6,
+  "s": "science",
+  "t": "Moon phases and the earth",
+  "ja": "月の形・大地のつくり",
+  "words": [
+    ["moon phase","月の満ち欠け"],
+    ["layer","地層"],
+    ["fossil","化石"],
+    ["volcano","火山"],
+    ["earthquake","地震"]
+  ],
+  "qs": [
+    ["The moon shines because it…","reflects sunlight",["burns","has lights","is a star"],"The moon has no light of its own."],
+    ["When the moon is on the same side as the sun, we see…","a new moon",["a full moon","a half moon","two moons"],"The lit side faces away from us."],
+    ["Layers of sand, mud and gravel are called…","strata (地層)",["fossils","lava","roots"],"They form in water over a long time."],
+    ["Remains of ancient life in rocks are…","fossils",["crystals","magnets","batteries"],"化石 = fossils."],
+    ["Volcanoes and earthquakes can change the…","shape of the land",["color of the sky forever","length of a year","number of stars"],"They create mountains and faults."]
+  ]
+}

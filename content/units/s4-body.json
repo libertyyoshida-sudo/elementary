@@ -1,0 +1,20 @@
+{
+  "id": "s4-body",
+  "g": 4,
+  "s": "science",
+  "t": "Bones and muscles",
+  "ja": "ほねと筋肉",
+  "words": [
+    ["bone","ほね"],
+    ["muscle","筋肉"],
+    ["joint","関節"],
+    ["skeleton","骨格"]
+  ],
+  "qs": [
+    ["The part where bones connect and bend is called a…","joint",["muscle","nerve","vein"],"Elbows and knees are joints."],
+    ["What moves bones?","muscles",["blood","hair","skin"],"Muscles contract and pull bones."],
+    ["Which bones protect the brain?","the skull",["the ribs","the spine","the legs"],"The skull protects the brain."],
+    ["Which bones protect the heart and lungs?","the ribs",["the skull","the fingers","the knees"],"The ribcage protects the chest."],
+    ["When you bend your arm, the inside muscle…","contracts (gets shorter)",["gets longer","disappears","stays loose"],"Muscles work in pairs: one contracts, one relaxes."]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "m5-decmul",
+  "g": 5,
+  "s": "math",
+  "t": "Multiplying decimals",
+  "ja": "小数のかけ算",
+  "gen": "decMul",
+  "words": [
+    ["product","積"],
+    ["decimal place","小数の位"]
+  ]
+}

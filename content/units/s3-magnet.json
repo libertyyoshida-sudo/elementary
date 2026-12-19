@@ -1,0 +1,21 @@
+{
+  "id": "s3-magnet",
+  "g": 3,
+  "s": "science",
+  "t": "Magnets and electricity",
+  "ja": "じしゃく・電気の通り道",
+  "words": [
+    ["magnet","じしゃく"],
+    ["north pole","N極"],
+    ["south pole","S極"],
+    ["circuit","回路"],
+    ["conductor","電気を通すもの"]
+  ],
+  "qs": [
+    ["Which object does a magnet attract?","an iron nail",["a plastic cup","an aluminum can","a wooden pencil"],"Magnets attract iron."],
+    ["N pole and S pole will…","attract each other",["push each other away","do nothing","melt"],"Different poles attract. Same poles repel."],
+    ["N pole and N pole will…","repel (push away)",["attract","stick together","change color"],"Same poles push each other away."],
+    ["Which material lets electricity pass?","metal (copper)",["rubber","paper","glass"],"Metals are conductors."],
+    ["To light a bulb, the circuit must be…","a complete loop",["cut in the middle","made of paper","wet"],"Electricity flows only around a closed loop."]
+  ]
+}

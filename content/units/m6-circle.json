@@ -1,0 +1,14 @@
+{
+  "id": "m6-circle",
+  "g": 6,
+  "s": "math",
+  "t": "Area of circles",
+  "ja": "円の面積",
+  "gen": "circle",
+  "words": [
+    ["radius","半径"],
+    ["diameter","直径"],
+    ["pi (3.14)","円周率"],
+    ["circumference","円周"]
+  ]
+}

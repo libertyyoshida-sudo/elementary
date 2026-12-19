@@ -1,0 +1,21 @@
+{
+  "id": "o6-hist2",
+  "g": 6,
+  "s": "social",
+  "t": "History: Kamakura to Edo",
+  "ja": "歴史：鎌倉〜江戸",
+  "words": [
+    ["samurai","武士"],
+    ["shogun","将軍"],
+    ["shogunate","幕府"],
+    ["national isolation","鎖国"]
+  ],
+  "qs": [
+    ["Who started the Kamakura shogunate?","Minamoto no Yoritomo",["Taira no Kiyomori","Oda Nobunaga","Tokugawa Ieyasu"],"Kamakura period began in the late 1100s."],
+    ["The Mongols attacked Japan during the…","Kamakura period",["Edo period","Nara period","Meiji period"],"1274 and 1281."],
+    ["Who built the Golden Pavilion (Kinkakuji)?","Ashikaga Yoshimitsu",["Ashikaga Yoshimasa","Toyotomi Hideyoshi","Emperor Shomu"],"Muromachi period. Yoshimasa built the Silver Pavilion."],
+    ["Who unified Japan after Nobunaga?","Toyotomi Hideyoshi",["Minamoto no Yoshitsune","Saigo Takamori","Prince Shotoku"],"He did a land survey and sword hunt."],
+    ["Tokugawa Ieyasu won the Battle of…","Sekigahara (1600)",["Dan-no-ura","Okehazama","Nagashino"],"He opened the Edo shogunate in 1603."],
+    ["During the Edo period, Japan traded with only a few countries. This is called…","sakoku (national isolation)",["kaikoku","meiji","sankin"],"Trade with the Netherlands and China at Nagasaki."]
+  ]
+}

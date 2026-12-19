@@ -1,0 +1,19 @@
+{
+  "id": "s6-burn",
+  "g": 6,
+  "s": "science",
+  "t": "Burning and air",
+  "ja": "ものの燃え方",
+  "words": [
+    ["oxygen","酸素"],
+    ["carbon dioxide","二酸化炭素"],
+    ["nitrogen","ちっ素"],
+    ["limewater","石灰水"]
+  ],
+  "qs": [
+    ["Things need ___ to burn.","oxygen",["nitrogen","carbon dioxide","water"],"Burning uses oxygen."],
+    ["About 78% of air is…","nitrogen",["oxygen","carbon dioxide","hydrogen"],"Air: nitrogen 78%, oxygen 21%."],
+    ["After burning, air has more…","carbon dioxide",["oxygen","nitrogen only","water only"],"Burning makes carbon dioxide."],
+    ["Limewater turns cloudy with…","carbon dioxide",["oxygen","nitrogen","salt"],"This is how we test for CO₂."]
+  ]
+}

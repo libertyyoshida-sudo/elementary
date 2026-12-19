@@ -1,0 +1,13 @@
+{
+  "id": "m4-dec",
+  "g": 4,
+  "s": "math",
+  "t": "Decimals: add and subtract",
+  "ja": "小数のたし算・ひき算",
+  "gen": "decAdd",
+  "words": [
+    ["decimal","小数"],
+    ["decimal point","小数点"],
+    ["tenths","10分の1の位"]
+  ]
+}

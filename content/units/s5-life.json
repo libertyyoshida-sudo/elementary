@@ -1,0 +1,19 @@
+{
+  "id": "s5-life",
+  "g": 5,
+  "s": "science",
+  "t": "Birth of fish and people",
+  "ja": "魚・人のたんじょう",
+  "words": [
+    ["egg","卵"],
+    ["fertilized egg","受精卵"],
+    ["womb","子宮"],
+    ["umbilical cord","へそのお"]
+  ],
+  "qs": [
+    ["A baby grows in the mother's…","womb (uterus)",["stomach","heart","lungs"],"The baby grows in the uterus about 38 weeks."],
+    ["The baby gets food through the…","umbilical cord",["mouth","nose","skin"],"Through the placenta and umbilical cord."],
+    ["A human baby is born about how many weeks after fertilization?","about 38 weeks",["about 4 weeks","about 100 weeks","about 10 days"],"About 9 months."],
+    ["A medaka (killifish) egg hatches after about…","11 days (at 25 °C)",["1 hour","1 year","100 days"],"Medaka eggs take around 11 days."]
+  ]
+}

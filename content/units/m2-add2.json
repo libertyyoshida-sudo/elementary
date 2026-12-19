@@ -1,0 +1,14 @@
+{
+  "id": "m2-add2",
+  "g": 2,
+  "s": "math",
+  "t": "Two-digit addition and subtraction",
+  "ja": "2けたのたし算・ひき算",
+  "gen": "addsub100",
+  "words": [
+    ["carry","くり上がり"],
+    ["borrow","くり下がり"],
+    ["tens place","十の位"],
+    ["ones place","一の位"]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "l1-season",
+  "g": 1,
+  "s": "life",
+  "t": "Seasons and nature",
+  "ja": "きせつとしぜん",
+  "words": [
+    ["spring","はる"],
+    ["summer","なつ"],
+    ["autumn / fall","あき"],
+    ["winter","ふゆ"],
+    ["morning glory","あさがお"],
+    ["leaf","は"]
+  ],
+  "qs": [
+    ["Cherry blossoms bloom in…","spring",["summer","autumn","winter"],"Sakura bloom in spring (March–April)."],
+    ["Leaves turn red and yellow in…","autumn",["spring","summer","winter"],"Momiji in autumn."],
+    ["Which season has snow?","winter",["summer","spring","autumn"],"In many places it snows in winter."],
+    ["What does a morning glory need to grow?","water and sunlight",["candy","darkness","ice"],"Water it every day!"],
+    ["Cicadas sing loudly in…","summer",["winter","spring","autumn"],"Semi sing in summer."]
+  ]
+}

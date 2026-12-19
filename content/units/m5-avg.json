@@ -1,0 +1,12 @@
+{
+  "id": "m5-avg",
+  "g": 5,
+  "s": "math",
+  "t": "Average",
+  "ja": "平均",
+  "gen": "average",
+  "words": [
+    ["average / mean","平均"],
+    ["total","合計"]
+  ]
+}

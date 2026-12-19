@@ -1,33 +1,57 @@
-// Fast self-check for the question bank and math generators. Run: npm run check
+// Fast self-check for the content (JSON schema + rules) and the math generators. Run: npm run check
 // Prints only failures, so it is cheap to read in an agent loop.
 import fs from "node:fs";
 import vm from "node:vm";
-const dir = new URL("..", import.meta.url).pathname;
+import { fileURLToPath } from "node:url";
+import { Ajv2020 } from "ajv/dist/2020.js";
+
+const dir = fileURLToPath(new URL("..", import.meta.url));
 const read = f => fs.readFileSync(dir + f, "utf8");
+const errs = [];
+const json = f => { try { return JSON.parse(read(f)); } catch (e) { errs.push(`${f}: invalid JSON (${e.message})`); return null; } };
+
+const ajv = new Ajv2020({ allErrors: true });
+const validate = {
+  index: ajv.compile(json("content/schema/index.schema.json")),
+  unit: /** @type {import("ajv").ValidateFunction<Unit>} */ (ajv.compile(json("content/schema/unit.schema.json"))),
+};
+const schemaErrs = (f, v) => v.errors.map(e => `${f}: ${e.instancePath || "/"} ${e.message}`);
+
+const index = json("content/index.json");
+if (index && !validate.index(index)) errs.push(...schemaErrs("content/index.json", validate.index));
+const subjects = index?.subjects ?? [];
+const listed = index?.units ?? [];
+const files = fs.readdirSync(dir + "content/units").filter(f => f.endsWith(".json")).map(f => f.slice(0, -5));
+for (const id of files) if (!listed.includes(id)) errs.push(`content/units/${id}.json is not listed in content/index.json`);
+for (const id of listed) if (!files.includes(id)) errs.push(`content/index.json lists ${id}, but content/units/${id}.json is missing`);
+
+const units = [];
+for (const id of listed.filter(id => files.includes(id))) {
+  const f = `content/units/${id}.json`, u = json(f);
+  if (!u) continue;
+  if (!validate.unit(u)) { errs.push(...schemaErrs(f, validate.unit)); continue; }
+  if (u.id !== id) errs.push(`${f}: id "${u.id}" must match the file name`);
+  if (+u.id[1] !== u.g) errs.push(`${f}: grade in id (${u.id[1]}) differs from g (${u.g})`);
+  units.push(u);
+}
+
 const app = read("app.js").replace(/\}\s*$/, ";globalThis.GEN=GEN;globalThis.CH=choices;}");
 const html = { innerHTML: "" };
 const ctx = {
   console, Math, JSON, Set, Object, Array, String, Number, Date,
+  SUBJECTS: subjects, UNITS: units,
   document: { querySelector: s => (s === "#app" ? html : { setAttribute() {}, focus() {} }), addEventListener() {}, querySelectorAll: () => [] },
   localStorage: { getItem: () => null, setItem() {} }, window: {}, scrollTo() {},
 };
 ctx.globalThis = ctx;
 vm.createContext(ctx);
-vm.runInContext(read("data.js") + "\n" + read("mascot.js") + "\n" + app + ";globalThis.U=UNITS;globalThis.S=SUBJECTS;", ctx);
+vm.runInContext(read("mascot.js") + "\n" + app, ctx);
 
-const errs = [];
-const subj = new Set(ctx.S.map(s => s.id));
-const ids = new Set();
-for (const u of ctx.U) {
-  if (ids.has(u.id)) errs.push(`duplicate id ${u.id}`); ids.add(u.id);
+const subj = new Set(subjects.map(s => s.id));
+for (const u of units) {
   if (!subj.has(u.s)) errs.push(`${u.id}: unknown subject ${u.s}`);
-  if (!(u.g >= 1 && u.g <= 6)) errs.push(`${u.id}: grade must be 1-6`);
-  if (!u.gen && !u.qs?.length) errs.push(`${u.id}: needs qs or gen`);
   if (u.gen && !ctx.GEN[u.gen]) errs.push(`${u.id}: generator ${u.gen} not found`);
-  for (const q of u.qs || []) {
-    if (q.length !== 4 || !Array.isArray(q[2]) || q[2].length !== 3) errs.push(`${u.id}: bad shape: ${q[0]}`);
-    else if (q[2].includes(q[1]) || new Set(q[2]).size !== 3) errs.push(`${u.id}: duplicate choice: ${q[0]}`);
-  }
+  for (const q of u.qs || []) if (q[2].includes(q[1])) errs.push(`${u.id}: correct answer is also a wrong choice: ${q[0]}`);
 }
 for (const [k, f] of Object.entries(ctx.GEN)) {
   for (let i = 0; i < 1000; i++) {
@@ -37,4 +61,4 @@ for (const [k, f] of Object.entries(ctx.GEN)) {
 }
 if (!html.innerHTML) errs.push("home view did not render");
 if (errs.length) { console.error(errs.join("\n")); process.exit(1); }
-console.log(`ok: ${ctx.U.length} units, ${Object.keys(ctx.GEN).length} generators`);
+console.log(`ok: ${units.length} units, ${Object.keys(ctx.GEN).length} generators`);

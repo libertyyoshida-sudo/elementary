@@ -1,0 +1,19 @@
+{
+  "id": "s5-dissolve",
+  "g": 5,
+  "s": "science",
+  "t": "Dissolving",
+  "ja": "もののとけ方",
+  "words": [
+    ["dissolve","とける"],
+    ["solution","水よう液"],
+    ["filter","ろ過"],
+    ["crystal","結しょう"]
+  ],
+  "qs": [
+    ["When salt dissolves in water, the total weight…","stays the same",["becomes zero","gets lighter","doubles"],"Water weight + salt weight = solution weight."],
+    ["To dissolve more alum (ミョウバン), you can…","heat the water",["cool the water","add sand","shake a stone"],"Alum dissolves much more in hot water."],
+    ["Heating water does NOT help much for dissolving…","salt",["alum","sugar","boric acid"],"Salt dissolves about the same at any temperature."],
+    ["Separating sand from water with filter paper is called…","filtration",["evaporation","melting","freezing"],"ろ過 = filtration."]
+  ]
+}

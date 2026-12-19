@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon spike: Auth + Data API</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 860px; margin: 0 auto; padding: 16px; color: #222; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  fieldset { border: 1px solid #ccc; border-radius: 8px; margin: 12px 0; padding: 10px 12px; }
+  legend { font-weight: 700; padding: 0 4px; }
+  label { display: block; margin: 6px 0; }
+  input[type=text], input[type=email], input[type=password], input[type=url] { width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; }
+  button { font: inherit; padding: 6px 12px; margin: 4px 4px 4px 0; border-radius: 6px; border: 1px solid #888; background: #f6f6f6; cursor: pointer; }
+  button:hover { background: #eaeaea; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .row > label { flex: 1 1 220px; }
+  #status { padding: 8px 10px; background: #f2f6ff; border-radius: 6px; }
+  #log { background: #111; color: #ddd; padding: 10px; border-radius: 8px; height: 360px; overflow: auto; font: 12px/1.45 ui-monospace, Consolas, monospace; white-space: pre-wrap; }
+  .ok { color: #7ee787; } .ng { color: #ff7b72; } .info { color: #79c0ff; }
+  small { color: #666; }
+</style>
+</head>
+<body>
+<h1>Neon スパイク：Auth ＋ Data API（静的ページ）</h1>
+<small>手順と確認表は docs/phase0-neon-spike.md。URL はこのブラウザの localStorage にだけ保存されます。</small>
+
+<fieldset>
+  <legend>1. 接続先</legend>
+  <label>Auth URL（Settings &gt; Better Auth &gt; Project Info）
+    <input id="authUrl" type="url" placeholder="https://ep-xxx.neonauth.REGION.aws.neon.tech/neondb/auth"></label>
+  <label>Data API URL（Data API &gt; API タブ）
+    <input id="dataUrl" type="url" placeholder="https://ep-xxx.apirest.REGION.aws.neon.tech/neondb/rest/v1"></label>
+  <div class="row">
+    <label><input type="radio" name="mode" value="sdk" checked> 方式1：SDK（esm.sh から @neon/neon-js）</label>
+    <label><input type="radio" name="mode" value="raw"> 方式2：SDK なし（fetch 直接）</label>
+  </div>
+  <button id="save">保存して初期化</button>
+</fieldset>
+
+<fieldset>
+  <legend>2. アカウント</legend>
+  <div class="row">
+    <label>メール <input id="email" type="email" autocomplete="username"></label>
+    <label>パスワード <input id="password" type="password" autocomplete="current-password"></label>
+  </div>
+  <button id="signup">新規登録</button>
+  <button id="signin">ログイン</button>
+  <button id="session">セッション確認</button>
+  <button id="signout">ログアウト</button>
+  <p id="status">未初期化</p>
+</fieldset>
+
+<fieldset>
+  <legend>3. データ（spike_notes）</legend>
+  <div class="row">
+    <label>メモ <input id="body" type="text" value="hello from spike"></label>
+  </div>
+  <button id="add">追加（#3）</button>
+  <button id="list">一覧（#3 #4 #5）</button>
+  <div class="row">
+    <label>他人の user_id <input id="otherUser" type="text" placeholder="ユーザーA の sub"></label>
+    <label>他人の行 id <input id="otherId" type="text" placeholder="A のメモの id"></label>
+  </div>
+  <button id="forge">他人名義で追加（#6）</button>
+  <button id="patch">他人の行を更新（#7）</button>
+</fieldset>
+
+<div class="row"><b>ログ</b><button id="clear">クリア</button></div>
+<div id="log"></div>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const store = { get: k => localStorage.getItem("spike." + k) || "", set: (k, v) => localStorage.setItem("spike." + k, v) };
+const trim = u => u.trim().replace(/\/+$/, "");
+
+function log(msg, cls = "") {
+  const line = document.createElement("div");
+  if (cls) line.className = cls;
+  line.textContent = `[${new Date().toLocaleTimeString()}] ${typeof msg === "string" ? msg : JSON.stringify(msg, null, 2)}`;
+  $("log").append(line);
+  $("log").scrollTop = $("log").scrollHeight;
+}
+
+function decodeJwt(jwt) {
+  try {
+    const p = JSON.parse(atob(jwt.split(".")[1].replace(/-/g, "+").replace(/_/g, "/")));
+    return { sub: p.sub, role: p.role, exp: new Date(p.exp * 1000).toLocaleTimeString() };
+  } catch { return null; }
+}
+
+for (const k of ["authUrl", "dataUrl", "email"]) $(k).value = store.get(k);
+const savedMode = store.get("mode");
+if (savedMode) document.querySelector(`input[name=mode][value=${savedMode}]`).checked = true;
+
+let impl = null;
+
+// 方式1：SDK。esm.sh で読めるか自体が確認項目 A
+async function makeSdk(authUrl, dataUrl) {
+  const mod = await import("https://esm.sh/@neon/neon-js@latest");
+  log(`SDK 読み込み OK（exports: ${Object.keys(mod).join(", ")}）`, "ok");
+  const client = mod.createClient({ auth: { url: authUrl }, dataApi: { url: dataUrl } });
+  const unwrap = async p => { const r = await p; if (r?.error) throw r.error; return r?.data ?? r; };
+  return {
+    name: "SDK",
+    signUp: (email, password) => unwrap(client.auth.signUp.email({ email, password, name: email.split("@")[0] })),
+    signIn: (email, password) => unwrap(client.auth.signIn.email({ email, password })),
+    signOut: () => unwrap(client.auth.signOut()),
+    session: () => unwrap(client.auth.getSession()),
+    list: () => unwrap(client.from("spike_notes").select("*").order("id")),
+    add: (row) => unwrap(client.from("spike_notes").insert(row).select()),
+    patch: (id, row) => unwrap(client.from("spike_notes").update(row).eq("id", id).select()),
+  };
+}
+
+// 方式2：SDK なし。Cookie でセッション、get-session の Set-Auth-Jwt を Data API に付ける（確認項目 B・C）
+function makeRaw(authUrl, dataUrl) {
+  let jwt = "";
+  const auth = async (path, method = "GET", body) => {
+    const res = await fetch(authUrl + path, {
+      method, credentials: "include",
+      headers: body ? { "Content-Type": "application/json" } : {},
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    const text = await res.text();
+    let data; try { data = text ? JSON.parse(text) : null; } catch { data = text; }
+    if (!res.ok) throw Object.assign(new Error(`${method} ${path} → ${res.status}`), { data });
+    return { res, data };
+  };
+  const refreshJwt = async () => {
+    const { res, data } = await auth("/get-session");
+    const h = res.headers.get("set-auth-jwt");
+    if (h) jwt = h;
+    else log("Set-Auth-Jwt ヘッダが読めない（CORS で公開されていない or 未ログイン）→ 確認項目 C", "ng");
+    return data;
+  };
+  const needJwt = async () => {
+    const exp = jwt && JSON.parse(atob(jwt.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).exp;
+    if (!jwt || exp * 1000 - Date.now() < 60_000) await refreshJwt();
+    if (!jwt) throw new Error("JWT がないので Data API を呼べない");
+    return jwt;
+  };
+  const api = async (path, method = "GET", body) => {
+    const token = await needJwt();
+    const res = await fetch(`${dataUrl}/${path}`, {
+      method,
+      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", Prefer: "return=representation" },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    const text = await res.text();
+    let data; try { data = text ? JSON.parse(text) : null; } catch { data = text; }
+    if (!res.ok) throw Object.assign(new Error(`${method} /${path} → ${res.status}`), { data });
+    return data;
+  };
+  return {
+    name: "raw",
+    signUp: async (email, password) => (await auth("/sign-up/email", "POST", { email, password, name: email.split("@")[0] })).data,
+    signIn: async (email, password) => (await auth("/sign-in/email", "POST", { email, password })).data,
+    signOut: async () => { jwt = ""; return (await auth("/sign-out", "POST", {})).data; },
+    session: refreshJwt,
+    list: () => api("spike_notes?select=*&order=id"),
+    add: (row) => api("spike_notes", "POST", row),
+    patch: (id, row) => api(`spike_notes?id=eq.${encodeURIComponent(id)}`, "PATCH", row),
+    jwt: () => jwt,
+  };
+}
+
+async function init() {
+  const authUrl = trim($("authUrl").value), dataUrl = trim($("dataUrl").value);
+  const mode = document.querySelector("input[name=mode]:checked").value;
+  store.set("authUrl", authUrl); store.set("dataUrl", dataUrl); store.set("mode", mode);
+  if (!authUrl || !dataUrl) { log("Auth URL と Data API URL を入れてください", "ng"); return; }
+  log(`初期化：${mode}（origin: ${location.origin}）`, "info");
+  try {
+    impl = mode === "sdk" ? await makeSdk(authUrl, dataUrl) : makeRaw(authUrl, dataUrl);
+    $("status").textContent = `方式：${impl.name}。セッション確認中…`;
+    await showSession();
+  } catch (e) {
+    impl = null;
+    log(`初期化に失敗：${e.message}`, "ng");
+    if (mode === "sdk") log("→ 確認項目 A：esm.sh 経由で SDK が使えない可能性。方式2で試す", "ng");
+  }
+}
+
+async function showSession() {
+  const s = await impl.session();
+  const user = s?.user ?? s?.data?.user;
+  $("status").textContent = user
+    ? `方式：${impl.name}／ログイン中：${user.email}（user.id: ${user.id}）`
+    : `方式：${impl.name}／未ログイン`;
+  log({ session: user ? { email: user.email, id: user.id, emailVerified: user.emailVerified } : null }, user ? "ok" : "info");
+  if (impl.jwt?.()) log({ jwt: decodeJwt(impl.jwt()) }, "info");
+  if (user) $("otherUser").placeholder = `例：${user.id}`;
+}
+
+function run(label, fn) {
+  return async () => {
+    if (!impl) { log("先に「保存して初期化」", "ng"); return; }
+    try {
+      const out = await fn();
+      log(`${label}：成功`, "ok");
+      if (out !== undefined) log(out);
+    } catch (e) {
+      log(`${label}：失敗 ${e.message || e.code || ""}`, "ng");
+      if (e.data || e.code) log(e.data ?? { code: e.code, status: e.status });
+    }
+  };
+}
+
+const creds = () => { store.set("email", $("email").value); return [$("email").value, $("password").value]; };
+
+$("save").onclick = init;
+$("signup").onclick = run("新規登録", async () => { await impl.signUp(...creds()); await showSession(); });
+$("signin").onclick = run("ログイン", async () => { await impl.signIn(...creds()); await showSession(); });
+$("session").onclick = run("セッション確認", showSession);
+$("signout").onclick = run("ログアウト", async () => { await impl.signOut(); await showSession(); });
+$("add").onclick = run("追加", () => impl.add({ body: $("body").value }));
+$("list").onclick = run("一覧", async () => { const rows = await impl.list(); log(`${rows?.length ?? 0} 件`, "info"); return rows; });
+$("forge").onclick = run("他人名義で追加（拒否されれば OK）", () => impl.add({ body: "forged", user_id: $("otherUser").value }));
+$("patch").onclick = run("他人の行を更新（0 件なら OK）", async () => {
+  const rows = await impl.patch($("otherId").value, { body: "hacked" });
+  log(`${rows?.length ?? 0} 件更新`, rows?.length ? "ng" : "ok");
+  return rows;
+});
+$("clear").onclick = () => { $("log").textContent = ""; };
+
+if (store.get("authUrl") && store.get("dataUrl")) init();
+</script>
+</body>
+</html>

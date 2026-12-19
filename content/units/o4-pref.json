@@ -1,0 +1,22 @@
+{
+  "id": "o4-pref",
+  "g": 4,
+  "s": "social",
+  "t": "Prefectures and regions of Japan",
+  "ja": "都道府県",
+  "words": [
+    ["prefecture","都道府県"],
+    ["capital city","県庁所在地"],
+    ["region","地方"],
+    ["island","島"]
+  ],
+  "qs": [
+    ["How many prefectures does Japan have?","47",["43","50","12"],"1 都, 1 道, 2 府, 43 県 = 47."],
+    ["Which is the largest prefecture?","Hokkaido",["Iwate","Tokyo","Okinawa"],"Hokkaido is the biggest by area."],
+    ["Which is the smallest prefecture by area?","Kagawa",["Osaka","Tokyo","Okinawa"],"Kagawa is the smallest."],
+    ["What are Japan's four main islands?","Hokkaido, Honshu, Shikoku, Kyushu",["Honshu, Okinawa, Sado, Awaji","Tokyo, Osaka, Kyoto, Nara","Hokkaido, Okinawa, Tokyo, Kyoto"],"Honshu is the largest."],
+    ["The capital of Aichi Prefecture is…","Nagoya",["Aichi","Kobe","Sendai"],"名古屋市."],
+    ["The capital of Miyagi Prefecture is…","Sendai",["Miyagi","Morioka","Akita"],"仙台市."],
+    ["Which prefecture is a group of southern islands?","Okinawa",["Kagawa","Gunma","Nagano"],"Okinawa has many islands."]
+  ]
+}

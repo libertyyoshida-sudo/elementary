@@ -1,0 +1,21 @@
+{
+  "id": "o4-life",
+  "g": 4,
+  "s": "social",
+  "t": "Water, waste and disasters",
+  "ja": "水・ごみ・自然災害",
+  "words": [
+    ["water treatment plant","浄水場"],
+    ["dam","ダム"],
+    ["recycle","リサイクル"],
+    ["garbage","ごみ"],
+    ["evacuation","ひなん"]
+  ],
+  "qs": [
+    ["Water is cleaned to drink at a…","water treatment plant",["dam","fire station","factory"],"浄水場."],
+    ["Forests are called 'green dams' because they…","store rainwater",["are green","make electricity","stop people"],"Forest soil holds water like a dam."],
+    ["The 3Rs are reduce, reuse and…","recycle",["replace","remove","return"],"Cut waste, use again, make into new things."],
+    ["Where should you go when there is a big disaster?","an evacuation site",["the beach","a tall tree","under a car"],"避難場所 decided by your town."],
+    ["After a big earthquake near the sea, beware of…","a tsunami",["a typhoon","snow","pollen"],"Go to high ground quickly."]
+  ]
+}

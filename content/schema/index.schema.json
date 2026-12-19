@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "index.schema.json",
+  "title": "Content index: subjects and unit order",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["subjects", "units"],
+  "properties": {
+    "subjects": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "t", "ja", "color"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z]+$" },
+          "t": { "type": "string", "minLength": 1 },
+          "ja": { "type": "string", "minLength": 1 },
+          "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+        }
+      }
+    },
+    "units": { "type": "array", "uniqueItems": true, "items": { "type": "string" }, "description": "unit ids in display order; each is content/units/<id>.json" }
+  }
+}

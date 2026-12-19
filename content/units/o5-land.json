@@ -1,0 +1,22 @@
+{
+  "id": "o5-land",
+  "g": 5,
+  "s": "social",
+  "t": "Japan's land and climate",
+  "ja": "日本の国土と気候",
+  "words": [
+    ["climate","気候"],
+    ["rainy season","梅雨"],
+    ["mountain range","山脈"],
+    ["plain","平野"],
+    ["latitude","緯度"]
+  ],
+  "qs": [
+    ["About how much of Japan is mountains?","about 3/4",["about 1/10","about 1/2","all of it"],"Most of Japan is mountainous."],
+    ["Japan's highest mountain is…","Mt. Fuji",["Mt. Aso","Mt. Asama","Mt. Takao"],"3,776 m."],
+    ["Japan's longest river is the…","Shinano River",["Tone River","Kiso River","Ishikari River"],"信濃川, about 367 km."],
+    ["Japan's largest lake is…","Lake Biwa",["Lake Suwa","Lake Kawaguchi","Lake Toya"],"琵琶湖 in Shiga."],
+    ["In winter, the Sea of Japan side gets a lot of…","snow",["sun","typhoons","dry air only"],"Seasonal winds bring snow."],
+    ["Japan's rainy season in early summer is called…","tsuyu",["sakura","momiji","fubuki"],"梅雨."]
+  ]
+}

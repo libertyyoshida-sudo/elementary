@@ -1,0 +1,20 @@
+{
+  "id": "j3-grammar",
+  "g": 3,
+  "s": "japanese",
+  "t": "Subject and predicate",
+  "ja": "主語と述語",
+  "words": [
+    ["subject","主語"],
+    ["predicate","述語"],
+    ["modifier","修飾語"],
+    ["sentence","文"]
+  ],
+  "qs": [
+    ["In 「犬が走る。」, which part is the subject (主語)?","犬が",["走る","。","There is none."],"The subject tells WHO or WHAT: 犬が (the dog)."],
+    ["In 「花がきれいだ。」, which part is the predicate (述語)?","きれいだ",["花が","花","が"],"The predicate tells WHAT ABOUT IT: きれいだ (is pretty)."],
+    ["In 「赤い車が止まった。」, what is 「赤い」?","a modifier (修飾語)",["the subject","the predicate","a period"],"赤い (red) describes the car, so it is a modifier."],
+    ["Which mark ends a sentence in Japanese?","。(maru)",["、(ten)","「」(kagi)","ー"],"。 ends a sentence. 、 is like a comma."],
+    ["Which marks show someone's spoken words?","「」",["。","、","（）"],"Kagi-kakko 「」 are like quotation marks."]
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "m6-fracmul",
+  "g": 6,
+  "s": "math",
+  "t": "Multiplying and dividing fractions",
+  "ja": "分数のかけ算・わり算",
+  "gen": "fracMulDiv",
+  "words": [
+    ["reciprocal","逆数"],
+    ["multiply","かける"],
+    ["divide","わる"]
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "m4-longdiv",
+  "g": 4,
+  "s": "math",
+  "t": "Long division",
+  "ja": "わり算の筆算",
+  "gen": "longdiv",
+  "words": [
+    ["long division","わり算の筆算"],
+    ["divisor","わる数"],
+    ["dividend","わられる数"]
+  ]
+}

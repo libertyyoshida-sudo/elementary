@@ -1,0 +1,13 @@
+{
+  "id": "m4-round",
+  "g": 4,
+  "s": "math",
+  "t": "Rounding numbers",
+  "ja": "がい数",
+  "gen": "round",
+  "words": [
+    ["round","四捨五入する"],
+    ["about","およそ"],
+    ["nearest ten","十の位までのがい数"]
+  ]
+}

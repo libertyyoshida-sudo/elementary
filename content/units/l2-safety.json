@@ -1,0 +1,20 @@
+{
+  "id": "l2-safety",
+  "g": 2,
+  "s": "life",
+  "t": "Safety and my town",
+  "ja": "あんぜん・まちたんけん",
+  "words": [
+    ["crosswalk","おうだんほどう"],
+    ["traffic light","しんごう"],
+    ["stop","とまる"],
+    ["thank you","ありがとう"]
+  ],
+  "qs": [
+    ["Red traffic light means…","stop",["go","run","dance"],"Red = stop. Green = go."],
+    ["Where should you cross the road?","at the crosswalk",["between cars","anywhere","on the train tracks"],"Look right, left, and right again."],
+    ["A stranger says \"Come with me.\" You should…","say no and run to a safe adult",["go with them","give your address","get in the car"],"Remember いかのおすし."],
+    ["When you visit a shop for town exploring, first you say…","Hello. May I ask some questions?",["Give me candy.","Goodbye.","Nothing."],"Greet people politely."],
+    ["When you get home, you say…","I'm home! (ただいま)",["Good night.","See you.","Nice to meet you."],"ただいま = I'm home."]
+  ]
+}

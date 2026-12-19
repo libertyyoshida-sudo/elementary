@@ -1,0 +1,14 @@
+{
+  "id": "m3-div",
+  "g": 3,
+  "s": "math",
+  "t": "Division",
+  "ja": "わり算",
+  "gen": "div",
+  "words": [
+    ["divide","わる"],
+    ["quotient","商"],
+    ["remainder","あまり"],
+    ["share equally","同じ数ずつ分ける"]
+  ]
+}

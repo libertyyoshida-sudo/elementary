@@ -1,0 +1,21 @@
+{
+  "id": "o3-town",
+  "g": 3,
+  "s": "social",
+  "t": "My town and maps",
+  "ja": "わたしたちのまち・地図",
+  "words": [
+    ["map","地図"],
+    ["map symbol","地図記号"],
+    ["direction","方位"],
+    ["compass","方位じしん"]
+  ],
+  "qs": [
+    ["On most maps, the top is…","north",["south","east","west"],"North is up."],
+    ["The four directions are north, south, east and…","west",["up","right","center"],"東西南北."],
+    ["The map symbol 〒 means…","post office",["school","hospital","temple"],"〒 = 郵便局."],
+    ["The map symbol 卍 in Japan means…","temple",["shrine","school","factory"],"卍 = 寺 (Buddhist temple)."],
+    ["The map symbol ⛩ (torii) means…","shrine",["temple","park","station"],"Shinto shrine = 神社."],
+    ["The map symbol 文 means…","school",["library","city hall","police box"],"文 = 学校 (elementary/junior high)."]
+  ]
+}

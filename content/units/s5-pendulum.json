@@ -1,0 +1,19 @@
+{
+  "id": "s5-pendulum",
+  "g": 5,
+  "s": "science",
+  "t": "Pendulums and electromagnets",
+  "ja": "ふりこ・電磁石",
+  "words": [
+    ["pendulum","ふりこ"],
+    ["swing","ふれる"],
+    ["electromagnet","電磁石"],
+    ["coil","コイル"]
+  ],
+  "qs": [
+    ["The time for one swing of a pendulum changes with its…","length",["weight","color","how wide it swings"],"Only the length changes the period."],
+    ["A longer pendulum swings…","more slowly",["faster","the same","not at all"],"Longer string, longer period."],
+    ["To make an electromagnet stronger, you can…","wind the coil more times",["use a plastic core","use less current","cut the wire"],"More turns or more current."],
+    ["An electromagnet works only when…","current flows",["it is cold","it is wet","it is dark"],"No current, no magnet."]
+  ]
+}

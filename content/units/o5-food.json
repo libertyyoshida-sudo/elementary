@@ -1,0 +1,20 @@
+{
+  "id": "o5-food",
+  "g": 5,
+  "s": "social",
+  "t": "Farming and fishing",
+  "ja": "食料生産",
+  "words": [
+    ["rice paddy","田んぼ"],
+    ["agriculture","農業"],
+    ["fishing industry","水産業"],
+    ["self-sufficiency rate","食料自給率"]
+  ],
+  "qs": [
+    ["Which prefecture grows the most rice?","Niigata",["Okinawa","Tokyo","Kagawa"],"Niigata is famous for rice."],
+    ["Japan's food self-sufficiency rate (calories) is about…","38%",["90%","10%","100%"],"Japan imports much of its food."],
+    ["Raising fish from eggs and releasing them is…","stock enhancement (さいばい漁業)",["deep-sea fishing","rice farming","recycling"],"Cultivating young fish to release into the sea."],
+    ["Raising fish in nets until they are sold is…","aquaculture (養しょく業)",["hunting","mining","forestry"],"For example, yellowtail or oysters."],
+    ["Food miles means…","the distance food travels",["the price of food","how tasty food is","how heavy food is"],"Eating local can lower food miles."]
+  ]
+}

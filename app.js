@@ -304,7 +304,7 @@ function next() {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("button"); if (!t) return;
+  const t = /** @type {HTMLElement} */ (e.target).closest("button"); if (!t) return;
   const d = t.dataset;
   if (d.grade != null) { S.grade = +d.grade; S.sample = null; render(); }
   else if (d.quiz) { const u = UNIT[d.quiz]; startQuiz(`Grade ${u.g} · ${u.t}`, questionsFor(u), u.id); }
@@ -313,7 +313,7 @@ document.addEventListener("click", e => {
   else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
   else if (d.try != null) {
     const s = S.sample, c = s.c[+d.try], ok = c === s.a;
-    document.querySelectorAll("[data-try]").forEach((b, i) => { b.disabled = true; if (s.c[i] === s.a) b.classList.add("ok"); else if (i === +d.try) b.classList.add("bad"); });
+    document.querySelectorAll("[data-try]").forEach((/** @type {HTMLButtonElement} */ b, i) => { b.disabled = true; if (s.c[i] === s.a) b.classList.add("ok"); else if (i === +d.try) b.classList.add("bad"); });
     $("#tryhoot").innerHTML = ok ? hoot("cheer", "Great job!", "GREAT!") : hoot("oops", "Nice try! Here's the answer.", "OOPS!");
     const tx = $("#tx"); tx.hidden = false; tx.innerHTML = `<b>${ok ? "Correct!" : "Not quite."}</b> ${esc(s.x || "")} <button class="link" data-another>Another one →</button>`;
   }
@@ -333,12 +333,13 @@ document.addEventListener("click", e => {
 });
 
 document.addEventListener("keydown", e => {
-  if (e.target.matches("input,textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+  const el = /** @type {HTMLElement} */ (e.target);
+  if (el.matches("input,textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
   if (S.view === "quiz") {
     if (/^[1-4]$/.test(e.key) && S.quiz.picked == null) answer(+e.key - 1);
-    else if (e.key === "Enter" && S.quiz.picked != null && !e.target.matches("button")) next();
+    else if (e.key === "Enter" && S.quiz.picked != null && !el.matches("button")) next();
   } else if (S.view === "cards") {
-    if (e.key === " " && !e.target.matches("button")) { e.preventDefault(); S.cards.flip = !S.cards.flip; render(); }
+    if (e.key === " " && !el.matches("button")) { e.preventDefault(); S.cards.flip = !S.cards.flip; render(); }
     if (e.key === "ArrowRight") $("[data-nextw]")?.click();
     if (e.key === "ArrowLeft" && S.cards.i) $("[data-prev]")?.click();
   }

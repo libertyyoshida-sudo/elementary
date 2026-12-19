@@ -1,0 +1,14 @@
+{
+  "id": "m3-time",
+  "g": 3,
+  "s": "math",
+  "t": "Time and duration",
+  "ja": "時こくと時間",
+  "gen": "duration",
+  "words": [
+    ["minute","分"],
+    ["second","秒"],
+    ["hour","時間"],
+    ["how long","どれだけの時間"]
+  ]
+}

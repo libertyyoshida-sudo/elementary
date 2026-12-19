@@ -1,0 +1,19 @@
+{
+  "id": "s5-weather",
+  "g": 5,
+  "s": "science",
+  "t": "Weather changes and typhoons",
+  "ja": "天気の変化・台風",
+  "words": [
+    ["typhoon","台風"],
+    ["cloud","雲"],
+    ["weather forecast","天気予報"],
+    ["satellite","気象衛星"]
+  ],
+  "qs": [
+    ["In Japan, weather usually moves from…","west to east",["east to west","north to south","south to north"],"Westerly winds carry clouds east."],
+    ["Typhoons usually come to Japan in…","summer to autumn",["winter","early spring","never"],"Most come from July to October."],
+    ["Typhoons form over…","warm southern seas",["mountains","cold northern seas","deserts"],"They form over warm oceans."],
+    ["A sunset with a clear west sky means tomorrow will likely be…","sunny",["rainy","snowy","stormy"],"Weather comes from the west."]
+  ]
+}

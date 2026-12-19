@@ -1,0 +1,20 @@
+{
+  "id": "j5-keigo",
+  "g": 5,
+  "s": "japanese",
+  "t": "Polite language (keigo)",
+  "ja": "敬語",
+  "words": [
+    ["polite language","丁寧語"],
+    ["respectful language","尊敬語"],
+    ["humble language","謙譲語"]
+  ],
+  "qs": [
+    ["Which kind of keigo uses です and ます?","polite language (丁寧語)",["respectful language (尊敬語)","humble language (謙譲語)","casual language"],"です・ます make any sentence polite."],
+    ["「先生がいらっしゃる」 — 「いらっしゃる」 is…","respectful language (尊敬語)",["humble language (謙譲語)","polite language (丁寧語)","a noun"],"It raises the teacher, the person who does the action."],
+    ["「私が参ります」 — 「参る」 is…","humble language (謙譲語)",["respectful language (尊敬語)","polite language (丁寧語)","an adjective"],"It lowers myself to show respect to the listener."],
+    ["The respectful form of 「食べる」 (eat) is…","召し上がる",["いただく","食べます","参る"],"召し上がる is 尊敬語. いただく is 謙譲語."],
+    ["The humble form of 「言う」 (say) is…","申す・申し上げる",["おっしゃる","言います","話す"],"申す is 謙譲語. おっしゃる is 尊敬語."],
+    ["The respectful form of 「見る」 (see) is…","ご覧になる",["拝見する","見ます","見せる"],"ご覧になる is 尊敬語. 拝見する is 謙譲語."]
+  ]
+}

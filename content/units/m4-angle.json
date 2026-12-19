@@ -1,0 +1,14 @@
+{
+  "id": "m4-angle",
+  "g": 4,
+  "s": "math",
+  "t": "Angles",
+  "ja": "角の大きさ",
+  "gen": "angle",
+  "words": [
+    ["angle","角"],
+    ["degree","度"],
+    ["right angle","直角"],
+    ["protractor","分度器"]
+  ]
+}

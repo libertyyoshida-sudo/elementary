@@ -1,0 +1,22 @@
+{
+  "id": "s4-water",
+  "g": 4,
+  "s": "science",
+  "t": "States of water",
+  "ja": "水のすがた",
+  "words": [
+    ["solid","固体"],
+    ["liquid","液体"],
+    ["gas","気体"],
+    ["steam / water vapor","水じょう気"],
+    ["boil","ふっとう"]
+  ],
+  "qs": [
+    ["Water boils at about…","100 °C",["0 °C","50 °C","200 °C"],"At sea level water boils at 100 °C."],
+    ["Water freezes at…","0 °C",["100 °C","10 °C","-50 °C"],"Water turns to ice at 0 °C."],
+    ["Ice is water as a…","solid",["liquid","gas","plasma"],"Ice is solid. Water is liquid. Water vapor is gas."],
+    ["When water freezes, its volume…","gets bigger",["gets smaller","stays the same","disappears"],"Ice takes up more space, that's why ice floats."],
+    ["Wet clothes dry because water…","evaporates into the air",["sinks into the ground","turns into ice","becomes heavier"],"Water evaporates and becomes water vapor."],
+    ["When air is heated, its volume…","increases",["decreases","stays the same","becomes zero"],"Air, water and metal expand when heated."]
+  ]
+}

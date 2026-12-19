@@ -1,0 +1,14 @@
+{
+  "id": "m1-sub",
+  "g": 1,
+  "s": "math",
+  "t": "Subtraction up to 20",
+  "ja": "ひき算",
+  "gen": "sub20",
+  "words": [
+    ["subtract","ひく"],
+    ["minus","マイナス"],
+    ["difference","ちがい・差"],
+    ["left","のこり"]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e6-future",
+  "g": 6,
+  "s": "english",
+  "t": "Dreams and junior high school",
+  "ja": "将来の夢・中学校生活",
+  "words": [
+    ["I want to be…","〜になりたい"],
+    ["doctor","医者"],
+    ["teacher","先生"],
+    ["club activity","部活動"],
+    ["join","入る"]
+  ],
+  "qs": [
+    ["\"What do you want to be?\" — \"I want to be a ___.\"","vet",["swimming","blue","Monday"],"Use a job: vet, nurse, pilot…"],
+    ["\"I want to join the soccer team.\" means…","サッカー部に入りたい",["サッカーを見た","サッカーができる","サッカーがきらい"],"join = 入る."],
+    ["Someone who cooks in a restaurant is a…","chef",["pilot","farmer","florist"],"chef = 料理人."],
+    ["\"My best memory is our school trip.\" means…","一番の思い出は修学旅行です",["修学旅行に行きたい","修学旅行はきらい","修学旅行は明日です"],"best memory = 一番の思い出."]
+  ]
+}

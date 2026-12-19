@@ -1,0 +1,23 @@
+{
+  "id": "s3-insects",
+  "g": 3,
+  "s": "science",
+  "t": "Insects and plants",
+  "ja": "こん虫と植物",
+  "words": [
+    ["insect","こん虫"],
+    ["head","頭"],
+    ["thorax (chest)","むね"],
+    ["abdomen","はら"],
+    ["larva","幼虫"],
+    ["pupa","さなぎ"]
+  ],
+  "qs": [
+    ["How many legs does an insect have?","6",["8","4","10"],"Insects have 6 legs, all on the thorax."],
+    ["An insect's body has three parts: head, thorax and…","abdomen",["tail","shell","wings"],"Head (頭), thorax (むね), abdomen (はら)."],
+    ["Which is NOT an insect?","a spider",["an ant","a butterfly","a grasshopper"],"Spiders have 8 legs and 2 body parts."],
+    ["Butterfly life cycle: egg → larva → ? → adult","pupa",["seed","tadpole","nymph"],"Butterflies have complete metamorphosis with a pupa stage."],
+    ["Which insect does NOT have a pupa stage?","a grasshopper",["a butterfly","a beetle","a bee"],"Grasshoppers go egg → nymph → adult."],
+    ["A plant grows: seed → sprout → leaves → flower → ?","seeds (fruit)",["roots disappear","pupa","egg"],"After flowers, plants make fruit and seeds."]
+  ]
+}
