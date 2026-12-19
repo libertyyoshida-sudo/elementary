@@ -87,5 +87,8 @@ create policy own_rows on spike_notes for all to authenticated
 - Safari だけ × → カスタムドメインで Auth と同じサイトにできるか、方式2（JWT を自分で持つ）で解決するかを調べる
 - 3〜7 が × → Cloudflare Workers 無料枠に小さな API を置く案を検討
 
-## 結果
-（ここに記入）
+## 結果（2026-12-19）
+- localhost：#1〜#8 すべて合格（ユーザー報告）。ログイン成功、他人名義の INSERT は RLS で拒否、他人の行の PATCH は 0 件
+- 使った方式（1：SDK／2：fetch 直接）：要確認 → 要確認 A・C の答えになるので記入する
+- GitHub Pages／Chrome、GitHub Pages／Safari(iPhone)：未実施（リポジトリ公開後に Phase 1 の最初で実施。要確認 B は未解決）
+- 判定：localhost では構成案どおり使える。技術スタックは [decisions/0001-tech-stack.md](decisions/0001-tech-stack.md) で確定
