@@ -7,11 +7,14 @@
     "check": "node scripts/check.mjs",
     "typecheck": "tsc -p .",
     "test": "npm run check && npm run typecheck",
-    "test:rls": "node --env-file-if-exists=.env scripts/test-rls.mjs"
+    "test:rls": "node --env-file-if-exists=.env scripts/test-rls.mjs",
+    "vendor": "esbuild scripts/vendor-entry.js --bundle --format=esm --platform=browser --target=es2022 --minify --legal-comments=eof --outfile=vendor/neon.js"
   },
   "devDependencies": {
+    "@neon/neon-js": "0.10.3",
     "@types/node": "22.20.8",
     "ajv": "8.20.0",
+    "esbuild": "0.28.2",
     "typescript": "5.9.3"
   },
   "engines": {

@@ -1,6 +1,6 @@
 // Email/password login. Kept apart from app.js so that studying works even if this file or Neon fails.
 (() => {
-  const SDK = "https://esm.sh/@neon/neon-js@0.10.3";
+  const SDK = "./vendor/neon.js"; // served by us (npm run vendor), never from a CDN
   const FLAG = "er-signed-in"; // only users who logged in here make a network request on page load
   const flag = {
     get: () => { try { return localStorage.getItem(FLAG); } catch { return null; } }, // user id ("1" in the first version)
