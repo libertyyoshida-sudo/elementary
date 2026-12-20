@@ -104,3 +104,10 @@ test("awards: each is reported once, when it is reached, and never without an ea
   assert.deepEqual(newAwards(at(30), at(30)), []);
   assert.deepEqual(newAwards(null, at(30)), []);
 });
+
+test("Hoot's outfit grows with XP and each new item is reported once", () => {
+  const none = run([], "2026-12-14"), carry = xp => run([], "2026-12-14", { xp, masters: [] });
+  assert.deepEqual([0, 499, 500, 1500, 4000, 10000, 99999].map(xp => carry(xp).costume), [0, 0, 1, 2, 3, 4, 4]);
+  assert.deepEqual(newAwards(none, carry(500)), [{ type: "costume", level: 1 }]);
+  assert.deepEqual(newAwards(carry(500), carry(510)), []);
+});
