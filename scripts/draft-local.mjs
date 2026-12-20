@@ -32,7 +32,7 @@ if (!res.ok) { console.error(`Ollama error ${res.status}: ${await res.text()}`);
 let body;
 try { body = JSON.parse((await res.json()).response); } catch { console.error("The model did not return valid JSON. Run it again."); process.exit(1); }
 
-const prefix = { social: "o" }[subject] || subject[0];
+const prefix = { social: "o", music: "u", art: "a", pe: "p", home: "h" }[subject] || subject[0];
 const id = `${prefix}${grade}-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 const unit = { id, g: +grade, s: subject, t: title, ja: ja || "", ...body, draft: true };
 fs.mkdirSync("content/drafts", { recursive: true });

@@ -1,6 +1,6 @@
 {
   "subjects": [
-    {"id":"math","t":"Math","ja":"算数","color":"#2a6fdb"},
+    {"id":"math","t":"Math","ja":"算数・数学","color":"#2a6fdb"},
     {"id":"japanese","t":"Japanese","ja":"国語","color":"#e4572e"},
     {"id":"science","t":"Science","ja":"理科","color":"#17a398"},
     {"id":"social","t":"Social Studies","ja":"社会","color":"#b5651d"},
