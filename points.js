@@ -101,3 +101,20 @@ export function carryOver(all, kept, previous = null) {
     masters: [...new Set([...(previous?.masters ?? []), ...before.masters])].sort(),
   };
 }
+
+/**
+ * What was reached between two results of progress(). Nothing when there is no earlier one,
+ * so a reload or a login never celebrates the same thing again.
+ * @param {ReturnType<typeof progress> | null} before
+ * @param {ReturnType<typeof progress> | null} after
+ */
+export function newAwards(before, after) {
+  /** @type {{type: "goal"} | {type: "unit", id: string} | {type: "subject", id: string, rank: string}} */
+  let award;
+  const out = /** @type {typeof award[]} */ ([]);
+  if (!before || !after) return out;
+  if (after.today.done && !before.today.done) out.push({ type: "goal" });
+  for (const id of after.masters) if (!before.masters.includes(id)) out.push({ type: "unit", id });
+  for (const [id, rank] of Object.entries(after.subjects)) if (before.subjects[id] !== rank) out.push({ type: "subject", id, rank });
+  return out;
+}

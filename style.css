@@ -144,3 +144,11 @@ dialog.account .note{color:var(--mute);font-size:.85em}
 .mem table{border-collapse:collapse;margin-top:8px}.mem td,.mem th{padding:2px 14px 2px 0;text-align:start}
 .goal .meter{flex-basis:100%}
 .goal small{color:var(--mute)}
+.badges{flex-basis:100%}
+.badges summary{cursor:pointer;min-height:32px}
+.badges ul{margin:6px 0;padding:0;list-style:none}
+.badges p{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.party{position:fixed;top:8px;left:50%;translate:-50% 0;z-index:3;display:flex;align-items:center;gap:12px;width:min(94vw,420px);padding:10px 14px;background:var(--card);color:var(--ink);border:3px solid var(--acc);border-radius:18px;box-shadow:0 8px 24px rgb(0 0 0/.3)}
+.party .hoot{width:72px}
+.party ul{flex:1;margin:0;padding:0;list-style:none;font-weight:800}
+.party .link{min-width:44px;min-height:44px}

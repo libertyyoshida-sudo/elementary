@@ -1,9 +1,10 @@
 // "Today's review", "My memory" and today's goal: everything app.js shows that is worked out from the answer log.
-import { progress } from "./points.js";
+import { newAwards, progress } from "./points.js";
 import { curve, dueItems, forecast, replay, retrievability, unitAverages } from "./memory.js";
 
 const fixed = new Map(); // item_key -> question, for every unit with fixed questions
 let ready = false, latest = 0;
+let before = null; // the previous points of the same owner, to notice what an answer has just reached
 
 async function questions() {
   while (!window.UNITS || !window.ER_SYNC) await new Promise(r => setTimeout(r, 100));
@@ -44,12 +45,15 @@ async function update() {
       },
     };
   }
+  const awards = newAwards(before, points);
+  before = points;
   document.dispatchEvent(new CustomEvent("er:review"));
+  if (awards.length) document.dispatchEvent(new CustomEvent("er:award", { detail: awards }));
 }
 
 document.addEventListener("er:history", () => update().catch(e => console.warn(e)));
 // logging in or out switches between the account's log and this browser's own
-document.addEventListener("er:data", () => update().catch(e => console.warn(e)));
+document.addEventListener("er:data", () => { before = null; update().catch(e => console.warn(e)); });
 // a tab left open overnight gets the new day's list
 document.addEventListener("visibilitychange", () => { if (!document.hidden && window.ER_REVIEW) update().catch(e => console.warn(e)); });
 update().catch(e => console.warn(e));
