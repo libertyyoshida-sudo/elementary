@@ -340,7 +340,7 @@ function home() {
     return `<section class="subj" style="--c:${s.color}">
       <h2>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}${rank ? ` <span title="${rank} badge">${MEDAL[rank]}</span>` : ""}</h2>
       <div class="units">${list.map(u => `<article class="unit">
-        <div class="ut"><span class="g">${gradeTag(u.g)}</span>${u.status === "draft" ? `<span class="draft" title="Not confirmed yet. Not counted in your records.">DRAFT</span>` : ""}<span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
+        <div class="ut"><span class="g">${gradeTag(u.g)}</span>${u.status === "draft" ? `<span class="draft" title="Not confirmed yet. Not counted in your records.">DRAFT</span>` : u.status === "beta" ? `<span class="draft beta" title="New unit. Still being checked. Tell us if something looks wrong.">BETA</span>` : ""}<span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
         <h3>${esc(u.t)}</h3>${hints ? `<p class="ja">${esc(u.ja)}</p>` : ""}
         <div class="ub"><button class="btn" data-quiz="${u.id}">Quiz</button>${u.nw ? `<button class="btn ghost" data-cards="${u.id}">Word cards</button>` : ""}</div>
       </article>`).join("")}</div></section>`;

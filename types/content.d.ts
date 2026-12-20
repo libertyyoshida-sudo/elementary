@@ -2,7 +2,7 @@
 type Word = [en: string, ja: string];
 type Question = [q: string, answer: string, wrong: [string, string, string], explanation: string, id: string];
 interface Explain { q: string; ideas: string[][]; model: string }
-interface Unit { id: string; g: number; s: string; t: string; ja: string; gen?: string; words: Word[]; qs?: Question[]; explain?: Explain[]; nw?: number; n?: number; loaded?: boolean; checked?: string; status?: "draft" | "unreviewed" | "checked" }
+interface Unit { id: string; g: number; s: string; t: string; ja: string; gen?: string; words: Word[]; qs?: Question[]; explain?: Explain[]; nw?: number; n?: number; loaded?: boolean; checked?: string; status?: "draft" | "beta" | "unreviewed" | "checked" }
 interface Subject { id: string; t: string; ja: string; color: string }
 
 declare var SUBJECTS: Subject[];

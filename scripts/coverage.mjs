@@ -19,4 +19,4 @@ for (const s of subjects) {
 const n = entries.filter(x => have.has(x.id)).length;
 const by = st => Object.values(status).filter(s => s === st).length;
 console.log(`\nunits with a file: ${n} of ${entries.length} planned (${Math.round(n / entries.length * 100)}%)`);
-console.log(`checked: ${by("checked")}   unreviewed (shown, not yet confirmed): ${by("unreviewed")}   draft (hidden): ${by("draft")}`);
+console.log(`checked: ${by("checked")}   unreviewed (shown, not yet confirmed): ${by("unreviewed")}   beta (shown, tagged): ${by("beta")}   draft (hidden): ${by("draft")}`);

@@ -47,6 +47,8 @@
   {"id":"s5-weather","g":5,"s":"science","t":"Weather changes and typhoons","ja":"天気の変化・台風","status":"unreviewed","nw":4,"n":4},
   {"id":"s5-river","g":5,"s":"science","t":"Flowing water","ja":"流れる水のはたらき","status":"unreviewed","nw":4,"n":4},
   {"id":"s5-pendulum","g":5,"s":"science","t":"Pendulums and electromagnets","ja":"ふりこ・電磁石","status":"unreviewed","nw":4,"n":4},
+  {"id":"s5-electromagnet","g":5,"s":"science","t":"Electric current and electromagnets","ja":"電流と電磁石","status":"beta","nw":12,"n":21},
+  {"id":"s5-flower","g":5,"s":"science","t":"From flowers to fruits","ja":"花から実へ","status":"beta","nw":13,"n":21},
   {"id":"s5-dissolve","g":5,"s":"science","t":"Dissolving","ja":"もののとけ方","status":"unreviewed","nw":4,"n":4},
   {"id":"s6-burn","g":6,"s":"science","t":"Burning and air","ja":"ものの燃え方","status":"unreviewed","nw":4,"n":4},
   {"id":"s6-body","g":6,"s":"science","t":"The human body","ja":"体のつくりとはたらき","status":"unreviewed","nw":6,"n":6},
