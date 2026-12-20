@@ -122,7 +122,7 @@ const GEN = {
     const top = r(2, 10); return Q(`A trapezoid has a top of ${top} cm, a bottom of ${b} cm and a height of ${h} cm. What is its area?`, (top + b) * h / 2, `(Top + bottom) × height ÷ 2 = (${top} + ${b}) × ${h} ÷ 2 = ${(top + b) * h / 2} cm².`, " cm²", [(top + b) * h]);
   },
   average() {
-    const n = r(3, 5), avg = r(4, 20), xs = Array.from({ length: n - 1 }, () => avg + r(-4, 4)); xs.push(avg * n - xs.reduce((a, b) => a + b, 0));
+    const n = r(3, 5), avg = r(9, 20), xs = Array.from({ length: n - 1 }, () => avg + r(-2, 2)); xs.push(avg * n - xs.reduce((a, b) => a + b, 0));
     return Q(`Find the average of ${xs.join(", ")}.`, avg, `Total = ${avg * n}. ${avg * n} ÷ ${n} = ${avg}.`, "", [avg * n, avg + 2]);
   },
   fracMulDiv() {
@@ -142,11 +142,10 @@ const GEN = {
     const d = rad * 2; return Q(`A circle has a diameter of ${d} cm. What is its circumference? (π = 3.14)`, d * 3.14, `Diameter × 3.14 = ${d} × 3.14 = ${num(d * 3.14)} cm.`, " cm", [rad * 3.14, rad * rad * 3.14]);
   },
   speed() {
-    const s = pick([4, 5, 40, 50, 60, 80]), t = r(2, 5), d = s * t, unit = s < 10 ? "km" : "km";
-    const k = r(0, 2);
+    const k = r(0, 2), t = r(2, 5), s = pick(k === 0 ? [40, 50, 60, 80] : k === 1 ? [60, 80, 100] : [4, 5]), d = s * t;
     if (k === 0) return Q(`A car goes ${s} km per hour for ${t} hours. How far does it go?`, d, `Distance = speed × time = ${s} × ${t} = ${d} km.`, " km", [s + t]);
-    if (k === 1) return Q(`A train goes ${d} ${unit} in ${t} hours. What is its speed per hour?`, s, `Speed = distance ÷ time = ${d} ÷ ${t} = ${s} km per hour.`, " km/h", [d * t]);
-    return Q(`You walk ${d} km at ${s} km per hour. How many hours does it take?`, t, `Time = distance ÷ speed = ${d} ÷ ${s} = ${t} hours.`, " hours", [d * s]);
+    if (k === 1) return Q(`A train goes ${d} km in ${t} hours. What is its speed per hour?`, s, `Speed = distance ÷ time = ${d} ÷ ${t} = ${s} km per hour.`, " km/h", [s + t]);
+    return Q(`You walk ${d} km at ${s} km per hour. How many hours does it take?`, t, `Time = distance ÷ speed = ${d} ÷ ${s} = ${t} hours.`, " hours", [t + 1]);
   },
   volume() {
     if (Math.random() < .3) { const a = r(2, 10); return Q(`A cube has edges of ${a} cm. What is its volume?`, a ** 3, `${a} × ${a} × ${a} = ${a ** 3} cm³.`, " cm³", [a * a, a * 12]); }

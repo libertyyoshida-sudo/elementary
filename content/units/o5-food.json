@@ -13,9 +13,9 @@
   ],
   "qs": [
     ["Which prefecture grows the most rice?","Niigata",["Okinawa","Tokyo","Kagawa"],"Niigata is famous for rice.","e0dc24aaa4315d2c"],
-    ["Japan's food self-sufficiency rate (calories) is about…","38%",["90%","10%","100%"],"Japan imports much of its food.","6ff3ba1cee74dc4a"],
-    ["Raising fish from eggs and releasing them is…","stock enhancement (さいばい漁業)",["deep-sea fishing","rice farming","recycling"],"Cultivating young fish to release into the sea.","15c5f21abfaf0a37"],
+    ["Japan's food self-sufficiency rate (calories, recent years) is about…","38%",["90%","10%","100%"],"Japan imports much of its food. The ministry (MAFF) publishes a new figure each year.","6ff3ba1cee74dc4a"],
+    ["Young fish are raised, released into the sea and caught later. This is…","stock enhancement (さいばい漁業)",["deep-sea fishing","rice farming","recycling"],"Young fish are released and caught when grown. Fish farming keeps fish in nets or ponds until sold.","15c5f21abfaf0a37"],
     ["Raising fish in nets until they are sold is…","aquaculture (養しょく業)",["hunting","mining","forestry"],"For example, yellowtail or oysters.","ae51dc6cb4a1f93d"],
-    ["Food miles means…","the distance food travels",["the price of food","how tasty food is","how heavy food is"],"Eating local can lower food miles.","61eb89bd0452d789"]
+    ["Food miles = the weight of food × …","the distance it travels",["its price","its taste","its color"],"Food miles combine weight and distance. Eating local can lower food miles.","61eb89bd0452d789"]
   ]
 }
