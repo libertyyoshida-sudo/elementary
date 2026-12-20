@@ -3,8 +3,8 @@
   const SDK = "https://esm.sh/@neon/neon-js@0.10.3";
   const FLAG = "er-signed-in"; // only users who logged in here make a network request on page load
   const flag = {
-    get: () => { try { return localStorage.getItem(FLAG) === "1"; } catch { return false; } },
-    set: on => { try { on ? localStorage.setItem(FLAG, "1") : localStorage.removeItem(FLAG); } catch {} },
+    get: () => { try { return localStorage.getItem(FLAG); } catch { return null; } }, // user id ("1" in the first version)
+    set: id => { try { id ? localStorage.setItem(FLAG, id) : localStorage.removeItem(FLAG); } catch {} },
   };
   let clientPromise, user = null;
 
@@ -30,7 +30,7 @@
       <button id="signout" class="toggle">Log out</button>
     </div>
     <p id="authmsg" role="status"></p>
-    <p class="note">Scores and mistakes are still saved only in this browser. Syncing comes later.</p>`;
+    <p class="note">While you are logged in, your answers are saved to your account. Scores shown here still come from this browser only.</p>`;
   document.body.append(dialog);
 
   const $ = s => /** @type {HTMLElement} */ (dialog.querySelector(s));
@@ -45,8 +45,9 @@
   async function refresh() {
     const s = await unwrap((await client()).auth.getSession());
     user = s?.user ?? null;
-    flag.set(!!user);
+    flag.set(user?.id);
     show();
+    if (user) document.dispatchEvent(new CustomEvent("er:login"));
   }
   async function busy(work) {
     const buttons = dialog.querySelectorAll("button");
@@ -73,13 +74,17 @@
     });
   });
   $("#signout").addEventListener("click", () => busy(async () => {
+    await window.ER_SYNC?.flush();
     await unwrap((await client()).auth.signOut());
-    user = null; flag.set(false); show();
+    user = null; flag.set(null); show();
   }));
   button.addEventListener("click", () => {
     say(""); show(); dialog.showModal();
     if (flag.get() && !user) busy(refresh);
   });
+
+  const userId = () => user?.id ?? (flag.get() === "1" ? null : flag.get());
+  window.ER_AUTH = { client, userId };
 
   button.hidden = false;
   show();
