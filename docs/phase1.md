@@ -47,7 +47,7 @@
   `select tablename from pg_tables where schemaname = 'public' and not rowsecurity;`
 
 - 2026-12-20：既存の古い `reviews`（`item_id` 列あり）・`item_state`・`points` が残っていた。3つとも 0 件、利用アプリなし（ユーザー確認）。`test` ブランチで削除して `reviews` を作り直し、`npm run test:rls` が全項目合格
-- 本番ブランチ：同じ3テーブルを削除してから `0001` を流す（未実施）。`item_state`・`points` は Phase 2・3 で作り直す
+- 2026-12-20 本番ブランチ：同じ3テーブルを削除して `0001` を適用済み。`profiles`・`reviews`・`spike_notes` の RLS 有効を確認（ユーザー報告）。`item_state`・`points` は Phase 2・3 で作り直す
 
 ## 決定済み（2026-12-19）
 - 端末の「単元ごとの最高点」（`er-best`）：初回ログイン時に `profiles.legacy_best` へ1回だけ保存する。`legacy_imported_at` が空のときだけ書き、書いたら日時を入れる（再取り込みしない）。最高点は取り込み値とログ集計の大きいほうを表示する
