@@ -15,7 +15,7 @@
     ["P.E.","体育"]
   ],
   "qs": [
-    ["\"When is your birthday?\" — \"My birthday is ___.\"","May 5th",["Monday","ten years old","blue"],"Use a month + date.","04cfb165ea3dfec5"],
+    ["\"When is your birthday?\" — \"My birthday is ___.\"","May 5th",["ten years old","in the morning","very big"],"Answer a birthday question with a month + date.","04cfb165ea3dfec5"],
     ["What is the 8th month?","August",["October","June","April"],"Jan, Feb, Mar, Apr, May, Jun, Jul, Aug.","69f695d80e857243"],
     ["What is 体育 in English?","P.E.",["art","music","home economics"],"Physical Education.","b00cddeb96452327"],
     ["\"What do you want to study?\" — \"I want to study ___.\"","science",["Saturday","happy","red"],"Use a school subject.","9bd7379fd5717c73"],

@@ -19,6 +19,6 @@
     ["Salt water is…","neutral",["acidic","alkaline","a gas"],"No change in either litmus paper.","2ebb703cd9af7ba9"],
     ["Lemon juice and vinegar are…","acidic",["alkaline","neutral","solid"],"They taste sour.","080066709277a08c"],
     ["The point a lever turns on is the…","fulcrum",["load","effort","handle"],"支点 = fulcrum.","fa1838a61e32a163"],
-    ["A lever balances when weight × distance is…","equal on both sides",["zero","bigger on the left","not important"],"Left weight×distance = right weight×distance.","77831d9dc4f798b8"]
+    ["A lever balances when weight × distance from the fulcrum is…","equal on both sides",["zero","bigger on the left","not important"],"Left weight × distance from the fulcrum = right weight × distance from the fulcrum.","77831d9dc4f798b8"]
   ]
 }

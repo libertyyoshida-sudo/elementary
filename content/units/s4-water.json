@@ -9,13 +9,13 @@
     ["solid","固体"],
     ["liquid","液体"],
     ["gas","気体"],
-    ["steam / water vapor","水じょう気"],
+    ["water vapor","水じょう気"],
     ["boil","ふっとう"]
   ],
   "qs": [
-    ["Water boils at about…","100 °C",["0 °C","50 °C","200 °C"],"At sea level water boils at 100 °C.","02434d2e829b312b"],
-    ["Water freezes at…","0 °C",["100 °C","10 °C","-50 °C"],"Water turns to ice at 0 °C.","7692cc97677bc369"],
-    ["Ice is water as a…","solid",["liquid","gas","plasma"],"Ice is solid. Water is liquid. Water vapor is gas.","d4312d139bc4160d"],
+    ["At normal air pressure (sea level), water boils at about…","100 °C",["0 °C","50 °C","200 °C"],"At sea level water boils at 100 °C.","02434d2e829b312b"],
+    ["At normal air pressure (sea level), water freezes at…","0 °C",["100 °C","10 °C","-50 °C"],"Water turns to ice at 0 °C.","7692cc97677bc369"],
+    ["Ice is water as a…","solid",["liquid","gas","a mixture"],"Ice is solid. Water is liquid. Water vapor is gas.","d4312d139bc4160d"],
     ["When water freezes, its volume…","gets bigger",["gets smaller","stays the same","disappears"],"Ice takes up more space, that's why ice floats.","985853331040e7b7"],
     ["Wet clothes dry because water…","evaporates into the air",["sinks into the ground","turns into ice","becomes heavier"],"Water evaporates and becomes water vapor.","19de61ad5ccce998"],
     ["When air is heated, its volume…","increases",["decreases","stays the same","becomes zero"],"Air, water and metal expand when heated.","3f80d17473e7bca0"]

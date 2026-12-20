@@ -9,7 +9,7 @@
     ["typhoon","台風"],
     ["cloud","雲"],
     ["weather forecast","天気予報"],
-    ["satellite","気象衛星"]
+    ["weather satellite","気象衛星"]
   ],
   "qs": [
     ["In Japan, weather usually moves from…","west to east",["east to west","north to south","south to north"],"Westerly winds carry clouds east.","a59f2eb0cb3b41ec"],

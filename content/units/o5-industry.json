@@ -14,9 +14,9 @@
   ],
   "qs": [
     ["The belt of industry along the Pacific coast is the…","Pacific Belt",["Snow Belt","Rice Belt","Green Belt"],"太平洋ベルト.","00f7cfa965b9dfd0"],
-    ["Which industrial area makes the most products?","Chukyo (around Nagoya)",["Hokkaido","Okinawa","Tohoku"],"Cars make Chukyo the biggest.","22bd1b571337b12e"],
+    ["Which industrial zone has the greatest value of products?","Chukyo (around Nagoya)",["Hanshin","Keihin","Kitakyushu"],"Cars make Chukyo the largest by value of shipments.","22bd1b571337b12e"],
     ["Selling goods to other countries is…","exporting",["importing","recycling","farming"],"Japan exports cars and machines.","2ac693e564af0bcd"],
-    ["Japan imports most of its…","oil",["rice","cars","electricity from space"],"Most oil comes from the Middle East.","5364febe6da9f772"],
+    ["Japan imports almost all of its…","oil",["rice","cars","paper"],"Almost all oil is imported, mostly from the Middle East.","5364febe6da9f772"],
     ["When you use the internet, you should…","check if information is true",["believe everything","share passwords","post your address"],"Be a careful media user.","c686430b409fa081"]
   ]
 }

@@ -7,7 +7,7 @@
   "status": "unreviewed",
   "words": [
     ["prefecture","都道府県"],
-    ["capital city","県庁所在地"],
+    ["prefectural capital","県庁所在地"],
     ["region","地方"],
     ["island","島"]
   ],
@@ -18,6 +18,6 @@
     ["What are Japan's four main islands?","Hokkaido, Honshu, Shikoku, Kyushu",["Honshu, Okinawa, Sado, Awaji","Tokyo, Osaka, Kyoto, Nara","Hokkaido, Okinawa, Tokyo, Kyoto"],"Honshu is the largest.","46c03c127ce86b06"],
     ["The capital of Aichi Prefecture is…","Nagoya",["Aichi","Kobe","Sendai"],"名古屋市.","d609685da97030c8"],
     ["The capital of Miyagi Prefecture is…","Sendai",["Miyagi","Morioka","Akita"],"仙台市.","9773241e8978de3a"],
-    ["Which prefecture is a group of southern islands?","Okinawa",["Kagawa","Gunma","Nagano"],"Okinawa has many islands.","efd5bc60001b48f2"]
+    ["Which prefecture is made of many islands in the far south-west?","Okinawa",["Kagawa","Gunma","Nagano"],"Okinawa has many islands.","efd5bc60001b48f2"]
   ]
 }
