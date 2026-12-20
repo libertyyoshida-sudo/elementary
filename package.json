@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/serve.mjs",
+    "coverage": "node scripts/coverage.mjs",
     "check": "node scripts/check.mjs",
     "typecheck": "tsc -p .",
     "test": "npm run check && npm run typecheck && npm run test:unit",

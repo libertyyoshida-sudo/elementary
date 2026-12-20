@@ -13,6 +13,7 @@ const json = f => { try { return JSON.parse(read(f)); } catch (e) { errs.push(`$
 const ajv = new Ajv2020({ allErrors: true });
 const validate = {
   index: ajv.compile(json("content/schema/index.schema.json")),
+  curriculum: ajv.compile(json("content/schema/curriculum.schema.json")),
   unit: /** @type {import("ajv").ValidateFunction<Unit>} */ (ajv.compile(json("content/schema/unit.schema.json"))),
 };
 const schemaErrs = (f, v) => v.errors.map(e => `${f}: ${e.instancePath || "/"} ${e.message}`);
@@ -48,6 +49,24 @@ vm.createContext(ctx);
 vm.runInContext(read("mascot.js") + "\n" + app, ctx);
 
 const subj = new Set(subjects.map(s => s.id));
+
+// every unit file belongs to the curriculum list, with the same subject and grade
+const curriculum = json("content/curriculum.json");
+if (curriculum && !validate.curriculum(curriculum)) errs.push(...schemaErrs("content/curriculum.json", validate.curriculum));
+else if (curriculum) {
+  const planned = new Map();
+  for (const e of curriculum.entries) {
+    if (planned.has(e.id)) errs.push(`content/curriculum.json: duplicate id ${e.id}`);
+    planned.set(e.id, e);
+    if (!subj.has(e.s)) errs.push(`content/curriculum.json: ${e.id} has unknown subject ${e.s}`);
+    if (+e.id[1] !== e.g) errs.push(`content/curriculum.json: grade in id ${e.id} differs from g (${e.g})`);
+  }
+  for (const u of units) {
+    const e = planned.get(u.id);
+    if (!e) errs.push(`${u.id}: not in content/curriculum.json (add it there first)`);
+    else if (e.s !== u.s || e.g !== u.g) errs.push(`${u.id}: subject or grade differs from content/curriculum.json`);
+  }
+}
 for (const u of units) {
   if (!subj.has(u.s)) errs.push(`${u.id}: unknown subject ${u.s}`);
   if (u.gen && !ctx.GEN[u.gen]) errs.push(`${u.id}: generator ${u.gen} not found`);
