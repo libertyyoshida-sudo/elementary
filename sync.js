@@ -150,5 +150,7 @@
   document.addEventListener("er:quizend", flush);
   document.addEventListener("er:login", () => pull().catch(e => console.warn("Could not load your records:", e?.message || e)));
   window.addEventListener("online", flush);
-  window.ER_SYNC = { flush, forget, erase, history, itemKey };
+  // XP and badges kept from rows that were dropped; only the browser's own log is ever trimmed
+  const carry = () => window.ER_AUTH.userId() ? null : read(CARRY, null);
+  window.ER_SYNC = { flush, forget, erase, history, carry, itemKey };
 })();
