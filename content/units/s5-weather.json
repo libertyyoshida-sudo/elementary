@@ -4,17 +4,43 @@
   "s": "science",
   "t": "Weather changes and typhoons",
   "ja": "天気の変化・台風",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["typhoon","台風"],
     ["cloud","雲"],
     ["weather forecast","天気予報"],
-    ["weather satellite","気象衛星"]
+    ["weather satellite","気象衛星"],
+    ["rain","雨"],
+    ["wind","風"],
+    ["cloud amount","雲の量"],
+    ["weather map","天気図"],
+    ["AMeDAS","アメダス（全国の雨・風・気温を自動で観測する仕組み）"],
+    ["rain radar","雨雲レーダー"],
+    ["eye of a typhoon","台風の目（中心の風が弱い部分）"],
+    ["typhoon path","台風の進路"]
   ],
   "qs": [
     ["In Japan, weather usually moves from…","west to east",["east to west","north to south","south to north"],"Westerly winds carry clouds east.","a59f2eb0cb3b41ec"],
     ["Typhoons usually come to Japan in…","summer to autumn",["winter","early spring","never"],"Most come from July to October.","fd41519354d32fb1"],
     ["Typhoons form over…","warm southern seas",["mountains","cold northern seas","deserts"],"They form over warm oceans.","45de5a11da038a77"],
-    ["A sunset with a clear west sky means tomorrow will likely be…","sunny",["rainy","snowy","stormy"],"Weather comes from the west.","498b0cccbf79d7ed"]
+    ["If the western sky is clear at sunset, tomorrow will likely be…","sunny",["rainy","snowy","stormy"],"In Japan, weather usually moves from west to east, so a clear west sky often means fine weather is coming.","498b0cccbf79d7ed"],
+    ["What usually pushes clouds across the sky?","the wind",["rain falling from the clouds","the moon","waves in the sea"],"Clouds move because the wind carries them across the sky.","0533d490fd3488c6"],
+    ["What does a weather satellite picture show?","where clouds are, seen from space",["the depth of the ocean floor","the number of people in a city","the shape of the ground under the sea"],"Weather satellites take pictures of clouds from high above the Earth.","f99915867a6c4f6c"],
+    ["What does AMeDAS measure?","rain, wind, and temperature at many places in Japan",["earthquake shaking","the height of mountains","the speed of ships"],"AMeDAS is a network of stations across Japan that measure weather such as rain, wind, and temperature.","e2f3356b1201c75e"],
+    ["How is a weather forecast made?","by combining weather data from many places and satellites",["by looking at the sky in one town only","by asking one person in each city","by copying last year's weather"],"Forecasters combine data from AMeDAS, satellites, and weather maps to predict the next weather.","951750fe398d7e2f"],
+    ["Why do forecasters need observation data from many places?","because the weather can be different in each place",["because the weather is the same everywhere","because the wind never changes direction","because the sun moves to a new place each day"],"Weather changes from place to place, so data from many points are needed.","f0f8745267dcd689"],
+    ["Why do forecasters use weather satellites to watch typhoons?","to see where the typhoon is and how big it is",["to stop the typhoon from forming","to hide the clouds from people","to measure the speed of cars on roads"],"Satellite pictures show the position and size of a typhoon from space.","0784a106569f5647"],
+    ["What is the calm center of a typhoon called?","the eye of the typhoon",["the tail of the typhoon","the root of the typhoon","the stem of the typhoon"],"The eye is the calm part at the center, where the wind is weak and there is little rain.","3854ad866c361bff"],
+    ["Which way do typhoon winds turn around the center, seen from above?","counterclockwise",["clockwise","straight toward the center","they do not turn"],"Typhoon winds blow in a circle around the center, turning counterclockwise.","b792fd0e69809547"],
+    ["What is the main danger of a typhoon?","strong wind and heavy rain",["heavy snow","earthquakes","very cold air from the north"],"Typhoons can bring strong wind, heavy rain, and high waves to the land.","15a6d1e99efbc067"],
+    ["Why do typhoons form over warm seas?","warm sea water makes a lot of water vapor that forms clouds",["cold sea water freezes the air","warm seas stop the wind completely","seas give off no water at all"],"Warm sea water evaporates into water vapor, which feeds the clouds of a typhoon.","890b2d773b0840b7"],
+    ["From which direction do typhoons usually come close to Japan?","from the south",["from the north","from the north pole","from inside the ground"],"Typhoons usually travel over the Pacific Ocean from the south toward Japan.","8de9f0101330ed8b"],
+    ["What does a rain radar show?","where rain clouds are and how strong the rain is",["how many trees are on a mountain","how fast cars move on a road","how much snow is on a roof"],"A rain radar shows where it is raining and how heavy the rain is.","ee848cd3b7c25033"],
+    ["What do thick, dark clouds usually mean?","rain may fall soon",["the sky will become clear","it will be very hot right now","the wind will stop"],"Thick, dark clouds often bring rain soon.","eae2c524863cca49"],
+    ["How do we describe how cloudy the sky is?","by estimating how much of the sky is covered by clouds",["by weighing the clouds","by counting the birds in the sky","by measuring the wind speed"],"Cloud amount tells how much of the sky is covered by clouds.","886db834d3da5863"],
+    ["What is a weather map?","a map that shows the weather over a wide area at one time",["a map of the sea floor","a map of roads in one town","a map of the moon's surface"],"A weather map shows the weather of many places at one time, using symbols.","31b054a635bb2277"],
+    ["What does a weather forecast predict?","the weather for the coming days",["the weather of the past year","the average height of the sea","the number of typhoons ever seen"],"A weather forecast predicts the weather for the next few days.","609adb0082621442"],
+    ["Why do typhoons often bring heavy rain to places near their path?","because they carry many clouds full of water",["because they are cold and dry","because the sea freezes around them","because they stop the wind completely"],"A typhoon brings many rain clouds, so places near its path get heavy rain.","f122961cdcaa9d05"],
+    ["What usually means sunny weather?","few clouds in the sky",["many thick dark clouds","heavy rain from the sky","strong winds from the south"],"Sunny weather usually has few clouds in the sky.","c33db6511cf10ca5"]
   ]
 }
