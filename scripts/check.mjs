@@ -5,6 +5,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { formatCatalog } from "./lib/catalog.mjs";
+import { duplicatesAcross, qualityIssues } from "./lib/quality.mjs";
 
 
 const legacy = new Set(JSON.parse(fs.readFileSync(new URL("./lib/legacy-units.json", import.meta.url), "utf8")));
@@ -14,7 +15,7 @@ const read = f => fs.readFileSync(dir + f, "utf8");
 const errs = [];
 const json = f => { try { return JSON.parse(read(f)); } catch (e) { errs.push(`${f}: invalid JSON (${e.message})`); return null; } };
 
-const ajv = new Ajv2020({ allErrors: true });
+const ajv = new Ajv2020({ allErrors: true, strictTuples: false });
 const validate = {
   index: ajv.compile(json("content/schema/index.schema.json")),
   curriculum: ajv.compile(json("content/schema/curriculum.schema.json")),
@@ -41,7 +42,14 @@ for (const id of listed.filter(id => files.includes(id))) {
   if (u.status === "checked" && !u.checked) errs.push(`${f}: a checked unit needs the date it was checked ("checked": "YYYY-MM-DD")`);
   if (u.status !== "checked" && u.checked) errs.push(`${f}: has a "checked" date but is not checked`);
   if (u.status === "unreviewed" && !legacy.has(u.id)) errs.push(`${f}: a new unit starts as "draft" ("unreviewed" is only for units that existed before status was added)`);
+  // draft and checked units must meet the quality rules; the units that existed before are listed by npm run quality
+  if (u.status !== "unreviewed") for (const m of qualityIssues(u)) errs.push(`${f}: ${m}`);
   units.push(u);
+}
+
+for (const d of duplicatesAcross(units)) {
+  const status = Object.fromEntries(units.map(u => [u.id, u.status]));
+  if (status[d.unit] !== "unreviewed" || status[d.other] !== "unreviewed") errs.push(`content/units/${d.unit}.json: ${d.message}`);
 }
 
 const app = read("app.js").replace(/\}\s*$/, ";globalThis.GEN=GEN;globalThis.CH=choices;}");
@@ -59,7 +67,7 @@ vm.runInContext(read("mascot.js") + "\n" + app, ctx);
 const subj = new Set(subjects.map(s => s.id));
 
 // content/catalog.json is what the app loads first; it must match the unit files
-if (index && files.length === listed.length && fs.existsSync(dir + "content/catalog.json") && read("content/catalog.json") !== formatCatalog(index, units)) errs.push("content/catalog.json is out of date (run npm run catalog)");
+if (index && files.length === listed.length && fs.existsSync(dir + "content/catalog.json") && read("content/catalog.json").replace(/\r\n/g, "\n") !== formatCatalog(index, units)) errs.push("content/catalog.json is out of date (run npm run catalog)");
 else if (!fs.existsSync(dir + "content/catalog.json")) errs.push("content/catalog.json is missing (run npm run catalog)");
 
 // fixed questions: an id each, never shared (editing a question keeps its id; npm run ids adds missing ones)

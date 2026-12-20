@@ -11,6 +11,7 @@
 
 ## コマンド
 - `npm run check`：スキーマ検証＋データとジェネレータの自己チェック（失敗だけ表示）。変更のたびに必ず通す
+- `npm run quality`：全単元の品質チェック（`--all` で全件）。`npm run check` は draft と checked の単元だけを失敗にし、既存73単元（unreviewed）の分はこちらで見る
 - `npm run catalog`：単元ファイルを足す・変えたら実行する（アプリが最初に読む `content/catalog.json` を作り直す。古いと `npm run check` が失敗）
 - `npm run ids`：新しい固定問題に、変わらない ID を付ける（問題文を直しても学習履歴が切れない）。ID は直さない
 - `npm run coverage`：`content/curriculum.json`（小1〜中3の単元一覧）に対する、単元ファイルの有無（教科×学年）
