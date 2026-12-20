@@ -31,6 +31,11 @@
       <h2>Account</h2>
       <p>Logged in as <b id="who"></b></p>
       <button id="signout" class="toggle">Log out</button>
+      <p><button type="button" class="link" id="askdelete">Delete my account</button></p>
+      <div id="confirmdelete" hidden>
+        <p><b>Delete your account and all saved answers? This cannot be undone.</b></p>
+        <div class="actions"><button type="button" class="toggle" id="dodelete">Yes, delete</button><button type="button" class="toggle" id="canceldelete">Cancel</button></div>
+      </div>
     </div>
     <p id="authmsg" role="status"></p>
     <p class="note">While you are logged in, your answers and best scores are saved to your account. Math mistakes stay on the device where you made them.</p>`;
@@ -44,6 +49,7 @@
     form.hidden = !!user;
     $("#signedin").hidden = !user;
     $("#who").textContent = user?.email ?? "";
+    $("#confirmdelete").hidden = true;
   }
   async function refresh() {
     const s = await unwrap((await client()).auth.getSession());
@@ -80,6 +86,15 @@
     await window.ER_SYNC?.flush();
     window.ER_SYNC?.forget();
     await unwrap((await client()).auth.signOut());
+    user = null; flag.set(null); show();
+  }));
+  $("#askdelete").addEventListener("click", () => { $("#confirmdelete").hidden = false; });
+  $("#canceldelete").addEventListener("click", () => { $("#confirmdelete").hidden = true; });
+  $("#dodelete").addEventListener("click", () => busy(async () => {
+    const c = await client();
+    await unwrap(c.rpc("delete_my_account"));
+    window.ER_SYNC?.erase();
+    try { await c.auth.signOut(); } catch {} // the session is already gone on the server
     user = null; flag.set(null); show();
   }));
   button.addEventListener("click", () => {
