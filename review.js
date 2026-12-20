@@ -3,22 +3,26 @@ import { newAwards, progress } from "./points.js";
 import { curve, dueItems, forecast, replay, retrievability, unitAverages } from "./memory.js";
 
 const fixed = new Map(); // item_key -> question, for every unit with fixed questions
-let ready = false, latest = 0;
+let latest = 0;
 let before = null; // the previous points of the same owner, to notice what an answer has just reached
 
-async function questions() {
+async function started() {
   while (!window.UNITS || !window.ER_SYNC) await new Promise(r => setTimeout(r, 100));
-  if (ready) return;
-  for (const u of window.UNITS)
-    if (!u.gen) for (const [q, a, w, x, id] of u.qs) fixed.set(`q:${id}`, { q, a, w, x, id, u: u.id });
-  ready = true;
+}
+
+// only the units the learner has answered are fetched
+async function questionsOf(unitIds) {
+  const units = Object.fromEntries(window.UNITS.map(u => [u.id, u]));
+  await Promise.all([...new Set(unitIds)].filter(id => units[id] && !units[id].gen).map(id => window.ER_UNITS.load(id).catch(e => console.warn(e))));
+  for (const id of unitIds) for (const [q, a, w, x, qid] of units[id]?.qs ?? []) fixed.set(`q:${qid}`, { q, a, w, x, id: qid, u: id });
 }
 
 async function update() {
   const call = ++latest;
-  await questions();
-  if (call !== latest) return; // a newer log arrived meanwhile
+  await started();
   const rows = window.ER_SYNC.history();
+  if (rows) await questionsOf(rows.map(r => r.unit_id));
+  if (call !== latest) return; // a newer log arrived meanwhile
   const unit = Object.fromEntries(window.UNITS.map(u => [u.id, u]));
   // a new visitor starts from zero; after login, wait for the account's log rather than show zeros
   const log = rows ?? (window.ER_AUTH.userId() ? null : []);

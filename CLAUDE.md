@@ -4,13 +4,14 @@
 暗記ではなく「自分で考え、組み立て、話す」ことがゴール。計画と優先順位は docs/ROADMAP.md。
 
 ## 現在の構成（プロトタイプ）
-- `index.html` / `style.css` / `loader.js` / `app.js` / `mascot.js` / `auth.js`（ログイン）/ `sync.js`（解答ログ送信）/ `config.js`（公開URL）/ `vendor/*.js`（Neon SDK・ts-fsrs。手で編集せず `npm run vendor`）/ `memory.js`（記憶の計算と「My memory」の値、テストは `tests/`）/ `review.js`（今日の復習）/ `points.js`（XP・連続日数・バッジの計算）。外部サイトの JavaScript は読み込まない：ビルド不要の静的アプリ
+- `index.html` / `style.css` / `loader.js`（`content/catalog.json` を読み、単元のファイルは使うときに読む）/ `app.js` / `mascot.js` / `auth.js`（ログイン）/ `sync.js`（解答ログ送信）/ `config.js`（公開URL）/ `vendor/*.js`（Neon SDK・ts-fsrs。手で編集せず `npm run vendor`）/ `memory.js`（記憶の計算と「My memory」の値、テストは `tests/`）/ `review.js`（今日の復習）/ `points.js`（XP・連続日数・バッジの計算）。外部サイトの JavaScript は読み込まない：ビルド不要の静的アプリ
 - `content/units/<id>.json`：1単元1ファイル（形式は `content/schema/unit.schema.json`）。作る単元は先に `content/curriculum.json` に載せる。表示順と教科は `content/index.json`。算数は `app.js` の `GEN` で自動出題
 - `mascot.js`：マスコット「Hoot」(SVG、表情 happy/think/cheer/oops)
 - 本番構成へ移行するときも、問題データの形式と Hoot は引き継ぐ
 
 ## コマンド
 - `npm run check`：スキーマ検証＋データとジェネレータの自己チェック（失敗だけ表示）。変更のたびに必ず通す
+- `npm run catalog`：単元ファイルを足す・変えたら実行する（アプリが最初に読む `content/catalog.json` を作り直す。古いと `npm run check` が失敗）
 - `npm run ids`：新しい固定問題に、変わらない ID を付ける（問題文を直しても学習履歴が切れない）。ID は直さない
 - `npm run coverage`：`content/curriculum.json`（小1〜中3の単元一覧）に対する、単元ファイルの有無（教科×学年）
 - `npm run typecheck`：tsc で JS を型チェック。`npm test` で両方。CI でも同じものが走る
