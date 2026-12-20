@@ -13,6 +13,15 @@
   }
 
   let quizId = null, adding = Promise.resolve(), sending = null;
+  // the account's answer log, plus what was answered on this page since (by id, so nothing counts twice)
+  let cloud = [], cloudUser = null, added = [];
+  const history = () => {
+    const userId = window.ER_AUTH.userId();
+    if (!userId || userId !== cloudUser) return null;
+    const known = new Set(cloud.map(r => r.id));
+    return cloud.concat(added.filter(r => r.user_id === userId && !known.has(r.id)));
+  };
+  const changed = () => document.dispatchEvent(new CustomEvent("er:history"));
 
   async function send() {
     await adding;
@@ -54,10 +63,12 @@
     const profile = check(await client.from("profiles").select("legacy_best").eq("user_id", userId));
     const rows = [];
     for (let from = 0, page; !page || page.length === 1000; from += 1000) {
-      page = check(await client.from("reviews").select("quiz_id,unit_id,item_key,correct").order("answered_at").order("id").range(from, from + 999));
+      page = check(await client.from("reviews").select("id,quiz_id,unit_id,item_key,correct,answered_at").order("answered_at").order("id").range(from, from + 999));
       rows.push(...page);
     }
     const unit = await units();
+    if (window.ER_AUTH.userId() !== userId) return;
+    cloud = rows; cloudUser = userId; changed();
 
     // A best score counts only for a finished quiz on one unit
     const quizzes = new Map();
@@ -86,6 +97,7 @@
 
   // Logout: drop what came from the account. Math mistakes exist only here, so they stay under the user's key.
   function forget() {
+    cloud = []; cloudUser = null; added = []; changed();
     const userId = window.ER_AUTH.userId();
     if (!userId) return;
     const math = new Set((window.UNITS || []).filter(u => u.gen).map(u => u.id));
@@ -95,6 +107,7 @@
 
   // Account deleted: nothing of it stays in this browser
   function erase() {
+    cloud = []; cloudUser = null; added = []; changed();
     const userId = window.ER_AUTH.userId();
     if (!userId) return;
     save(load().filter(r => r.user_id !== userId));
@@ -110,10 +123,15 @@
     if (!userId) return;
     const { unitId, gen, question, correct } = /** @type {CustomEvent} */ (e).detail;
     const row = { id: crypto.randomUUID(), user_id: userId, quiz_id: quizId ??= crypto.randomUUID(), unit_id: unitId, correct, answered_at: new Date().toISOString() };
-    adding = adding.then(async () => save([...load(), { ...row, item_key: await itemKey(unitId, gen, question) }])).catch(err => console.warn(err));
+    adding = adding.then(async () => {
+      const full = { ...row, item_key: await itemKey(unitId, gen, question) };
+      save([...load(), full]);
+      added.push(full);
+      changed();
+    }).catch(err => console.warn(err));
   });
   document.addEventListener("er:quizend", flush);
   document.addEventListener("er:login", () => pull().catch(e => console.warn("Could not load your records:", e?.message || e)));
   window.addEventListener("online", flush);
-  window.ER_SYNC = { flush, forget, erase };
+  window.ER_SYNC = { flush, forget, erase, history, itemKey };
 })();
