@@ -116,3 +116,6 @@ dialog.account input{display:block;width:100%;box-sizing:border-box;font:inherit
 dialog.account .actions{display:flex;gap:8px;margin-top:12px}
 dialog.account .close{display:block;margin-left:auto}
 dialog.account .note{color:var(--mute);font-size:.85em}
+
+.policy{padding-bottom:40px;line-height:1.8}
+.policy h2{margin-top:28px}

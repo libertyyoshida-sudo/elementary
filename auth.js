@@ -29,6 +29,7 @@
       <label>Password (8+ characters) <input name="password" type="password" autocomplete="current-password" minlength="8" required></label>
       <div class="actions"><button class="toggle" value="signin">Log in</button><button class="toggle" value="signup">Sign up</button></div>
       <p><button type="button" class="link" id="forgot">Forgot password?</button></p>
+      <p class="note">By signing up you accept the <a href="privacy.html">privacy policy</a>. Children: ask a parent first.<br>登録の前に、保護者の人に聞いてね。</p>
     </form>
     <form id="verifyform" hidden>
       <h2>Check your email</h2>
