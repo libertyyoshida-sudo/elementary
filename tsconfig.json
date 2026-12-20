@@ -12,5 +12,5 @@
     "skipLibCheck": true,
     "moduleDetection": "legacy"
   },
-  "include": ["app.js", "mascot.js", "loader.js", "config.js", "auth.js", "types/*.d.ts", "scripts/**/*.mjs"]
+  "include": ["app.js", "mascot.js", "loader.js", "config.js", "auth.js", "sync.js", "types/*.d.ts", "scripts/**/*.mjs"]
 }

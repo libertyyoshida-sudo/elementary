@@ -173,6 +173,7 @@ const sampleQ = g => { const us = UNITS.filter(u => !g || u.g === g); const q = 
 
 function startQuiz(title, qs, unitId) {
   S.quiz = { title, unitId, i: 0, score: 0, picked: null, wrong: [], qs: qs.map(q => ({ ...q, c: choices(q) })) };
+  document.dispatchEvent(new CustomEvent("er:quizstart"));
   go("quiz");
 }
 
@@ -278,7 +279,7 @@ function cards() {
 }
 
 const VIEWS = { home, quiz, result, cards };
-function go(v) { S.view = v; render(); scrollTo(0, 0); }
+function go(v) { if (S.view === "quiz" && v !== "quiz") document.dispatchEvent(new CustomEvent("er:quizend")); S.view = v; render(); scrollTo(0, 0); }
 function render() {
   $("#app").innerHTML = VIEWS[S.view]();
   $("#hints").setAttribute("aria-pressed", hints);
@@ -289,6 +290,7 @@ function render() {
 function answer(i) {
   const z = S.quiz; if (z.picked != null) return;
   const q = z.qs[z.i]; z.picked = i;
+  document.dispatchEvent(new CustomEvent("er:answer", { detail: { unitId: q.u, gen: UNIT[q.u].gen, question: q.q, correct: q.c[i] === q.a } }));
   if (q.c[i] === q.a) { z.score++; miss = miss.filter(m => m.q + m.a !== q.q + q.a); }
   else { z.wrong.push(q); if (!miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
   store.set("er-miss", miss);
