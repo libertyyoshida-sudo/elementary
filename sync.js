@@ -93,6 +93,17 @@
     try { localStorage.removeItem(`er-best:${userId}`); } catch {}
   }
 
+  // Account deleted: nothing of it stays in this browser
+  function erase() {
+    const userId = window.ER_AUTH.userId();
+    if (!userId) return;
+    save(load().filter(r => r.user_id !== userId));
+    try {
+      for (const k of [`er-best:${userId}`, `er-miss:${userId}`]) localStorage.removeItem(k);
+      if (read("er-imported", null) === userId) localStorage.removeItem("er-imported");
+    } catch {}
+  }
+
   document.addEventListener("er:quizstart", () => { quizId = null; });
   document.addEventListener("er:answer", e => {
     const userId = window.ER_AUTH.userId();
@@ -104,5 +115,5 @@
   document.addEventListener("er:quizend", flush);
   document.addEventListener("er:login", () => pull().catch(e => console.warn("Could not load your records:", e?.message || e)));
   window.addEventListener("online", flush);
-  window.ER_SYNC = { flush, forget };
+  window.ER_SYNC = { flush, forget, erase };
 })();

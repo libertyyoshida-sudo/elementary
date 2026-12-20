@@ -27,7 +27,7 @@ async function signUp(label) {
   const token = res.headers.get("set-auth-jwt");
   if (!token) throw new Error(`no set-auth-jwt header from get-session (${res.status})`);
   const sub = JSON.parse(Buffer.from(token.split(".")[1], "base64url").toString()).sub;
-  return { token, id: String(sub) };
+  return { token, id: String(sub), email, password };
 }
 
 async function api(user, path, method = "GET", body) {
@@ -78,6 +78,25 @@ for (const [table, filter, mine, change, forged] of cases) {
   r = await api(null, table);
   check(`${table}: no token -> 401`, r.status === 401, r);
   await api(a, `${table}?${filter}`, "DELETE");
+}
+
+// Per-user row limit (0002)
+for (let i = 0; i < 40; i++) await api(a, "reviews", "POST", Array.from({ length: 500 }, () => review()));
+let r = await api(a, "reviews", "POST", review());
+check("limit: the 20,001st answer is rejected", r.status >= 400 && /limit/.test(JSON.stringify(r.data)), r);
+
+// Account deletion (0002): removes only the caller
+await api(b, "reviews", "POST", review());
+r = await api(null, "rpc/delete_my_account", "POST", {});
+check("delete: no token is refused", r.status === 401, r);
+for (const [label, user] of /** @type {const} */ ([["a", a], ["b", b]])) {
+  r = await api(user, "rpc/delete_my_account", "POST", {});
+  check(`delete: ${label} can delete own account`, r.status < 300, r);
+  const res = await fetch(`${AUTH}/sign-in/email`, { method: "POST", headers: { "Content-Type": "application/json", Origin: "http://localhost:3000" }, body: JSON.stringify({ email: user.email, password: user.password }) });
+  check(`delete: ${label} can no longer log in`, res.status === 401, res.status);
+  const left = await api(user, "reviews?select=id&limit=1"); // the old token lives on for a few minutes
+  check(`delete: ${label}'s answers are gone`, rows(left) === 0, left);
+  if (label === "a") check("delete: the other account is untouched", rows(await api(b, "reviews?select=id&limit=1")) === 1, "b's row is missing");
 }
 
 console.log(failed ? `${failed} failed` : "all RLS checks passed");
