@@ -18,5 +18,8 @@
     ["When water freezes, its volume…","gets bigger",["gets smaller","stays the same","disappears"],"Ice takes up more space, that's why ice floats."],
     ["Wet clothes dry because water…","evaporates into the air",["sinks into the ground","turns into ice","becomes heavier"],"Water evaporates and becomes water vapor."],
     ["When air is heated, its volume…","increases",["decreases","stays the same","becomes zero"],"Air, water and metal expand when heated."]
+  ],
+  "explain": [
+    {"q": "Why does ice float on water?", "ideas": [["get bigger", "become bigger", "become larger", "get larger", "bigger volume", "larger volume", "volume increase", "volume is bigger", "more space", "expand", "spread out"], ["lighter", "less dense", "less heavy", "not as heavy", "lower density"]], "hints": ["What happens to the size of water when it freezes?", "Compare ice and water of the same size. Which is heavier?"], "model": "When water freezes, its volume gets bigger, so ice is lighter than the same amount of water.", "no": ["ice is heavier", "water is lighter than ice", "get smaller", "become smaller", "volume decrease", "smaller volume", "shrink"]}
   ]
 }

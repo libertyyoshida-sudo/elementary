@@ -17,5 +17,8 @@
     ["N pole and N pole will…","repel (push away)",["attract","stick together","change color"],"Same poles push each other away."],
     ["Which material lets electricity pass?","metal (copper)",["rubber","paper","glass"],"Metals are conductors."],
     ["To light a bulb, the circuit must be…","a complete loop",["cut in the middle","made of paper","wet"],"Electricity flows only around a closed loop."]
+  ],
+  "explain": [
+    {"q": "How must the wires be connected to light a bulb, and why?", "ideas": [["loop", "circle", "complete circuit", "closed circuit", "all connected", "connected all way", "connect both", "no gap", "without gap", "no break", "without break"], ["electricity flow", "electricity go", "electricity move", "electricity pass", "electricity travel", "electricity run", "current flow", "current go", "power flow"]], "hints": ["What shape should the path of the wires make?", "What has to travel through the wires?"], "model": "The wires must make a complete loop, so that electricity can flow all the way around.", "no": ["only one wire", "one wire is enough", "loop is open", "open circuit"]}
   ]
 }

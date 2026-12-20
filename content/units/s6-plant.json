@@ -15,5 +15,8 @@
     ["Water leaving a plant from its leaves is called…","transpiration",["germination","erosion","pollination"],"蒸散 = transpiration."],
     ["Plants take in ___ and give out oxygen in sunlight.","carbon dioxide",["nitrogen","oxygen","smoke"],"CO₂ in, O₂ out."],
     ["A food chain always starts with…","plants",["lions","people","fish"],"Plants make their own food."]
+  ],
+  "explain": [
+    {"q": "Why do animals need plants in order to breathe?", "ideas": [["oxygen"], ["give out", "give off", "give us", "give oxygen", "make", "produce", "release", "let out", "send out", "create", "from plant"]], "hints": ["Which gas do animals breathe in?", "What do plants do with that gas in sunlight?"], "model": "Plants give out oxygen in sunlight, and animals breathe that oxygen.", "no": ["give out carbon dioxide", "make carbon dioxide", "produce carbon dioxide", "plant take in oxygen"]}
   ]
 }

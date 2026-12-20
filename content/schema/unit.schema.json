@@ -32,11 +32,13 @@
     "explain": {
       "type": "array",
       "items": {
-        "type": "object", "additionalProperties": false, "required": ["q", "ideas", "model"],
+        "type": "object", "additionalProperties": false, "required": ["q", "ideas", "hints", "model"],
         "properties": {
           "q": { "$ref": "#/$defs/text" },
           "ideas": { "type": "array", "minItems": 1, "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } } },
-          "model": { "$ref": "#/$defs/text" }
+          "hints": { "type": "array", "items": { "$ref": "#/$defs/text" }, "description": "one hint per idea, shown when it is missing" },
+          "model": { "$ref": "#/$defs/text" },
+          "no": { "type": "array", "items": { "$ref": "#/$defs/text" }, "description": "wrong claims that make the answer 'try again'" }
         }
       }
     }

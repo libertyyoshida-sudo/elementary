@@ -15,5 +15,8 @@
     ["A longer pendulum swings…","more slowly",["faster","the same","not at all"],"Longer string, longer period."],
     ["To make an electromagnet stronger, you can…","wind the coil more times",["use a plastic core","use less current","cut the wire"],"More turns or more current."],
     ["An electromagnet works only when…","current flows",["it is cold","it is wet","it is dark"],"No current, no magnet."]
+  ],
+  "explain": [
+    {"q": "How can you make an electromagnet stronger?", "ideas": [["more turns", "more times", "more coil", "more loops", "wind more", "more wire", "turn wire more"], ["more current", "more electricity", "more batteries", "another battery", "two batteries", "add battery", "stronger current", "bigger current", "increase current"]], "hints": ["What can you change about the coil?", "What can you change about the electricity?"], "model": "You can wind the coil more times and use more current by adding another battery.", "no": ["fewer turns", "less current", "less electricity", "fewer batteries"]}
   ]
 }
