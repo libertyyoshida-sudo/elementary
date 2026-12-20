@@ -6,7 +6,8 @@
     "start": "node scripts/serve.mjs",
     "check": "node scripts/check.mjs",
     "typecheck": "tsc -p .",
-    "test": "npm run check && npm run typecheck"
+    "test": "npm run check && npm run typecheck",
+    "test:rls": "node --env-file-if-exists=.env scripts/test-rls.mjs"
   },
   "devDependencies": {
     "@types/node": "22.20.8",

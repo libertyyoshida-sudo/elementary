@@ -1,7 +1,7 @@
 -- Phase 1: profiles and reviews. Run in order on an empty Neon branch (SQL Editor or psql).
 -- Data API role: "authenticated" (signed-in). "anonymous" gets nothing.
 
-create table if not exists profiles (
+create table profiles (
   user_id text primary key default (auth.user_id()),
   display_name text check (display_name is null or char_length(display_name) <= 40),
   -- one-time import of the per-unit best scores kept in the browser before login: {"m1-add": 90, ...}
@@ -12,7 +12,7 @@ create table if not exists profiles (
 );
 
 -- One row per answered question. id is made by the browser, so a retry never creates a duplicate.
-create table if not exists reviews (
+create table reviews (
   id uuid primary key,
   user_id text not null default (auth.user_id()),
   quiz_id uuid not null,
@@ -22,7 +22,7 @@ create table if not exists reviews (
   answered_at timestamptz not null,
   created_at timestamptz not null default now()
 );
-create index if not exists reviews_user_time on reviews (user_id, answered_at desc);
+create index reviews_user_time on reviews (user_id, answered_at desc);
 
 alter table profiles enable row level security;
 alter table reviews enable row level security;

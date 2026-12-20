@@ -334,7 +334,7 @@ document.addEventListener("click", e => {
 
 document.addEventListener("keydown", e => {
   const el = /** @type {HTMLElement} */ (e.target);
-  if (el.matches("input,textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (el.matches("input,textarea") || el.closest("dialog") || e.metaKey || e.ctrlKey || e.altKey) return;
   if (S.view === "quiz") {
     if (/^[1-4]$/.test(e.key) && S.quiz.picked == null) answer(+e.key - 1);
     else if (e.key === "Enter" && S.quiz.picked != null && !el.matches("button")) next();

@@ -7,4 +7,4 @@ interface Subject { id: string; t: string; ja: string; color: string }
 
 declare var SUBJECTS: Subject[];
 declare var UNITS: Unit[];
-interface Window { claude?: any; SUBJECTS: Subject[]; UNITS: Unit[] }
+interface Window { ER_CONFIG: { authUrl: string; dataUrl: string }; claude?: any; SUBJECTS: Subject[]; UNITS: Unit[] }
