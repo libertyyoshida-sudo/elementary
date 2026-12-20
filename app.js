@@ -195,11 +195,69 @@ const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%"
 function todaysReview() {
   const due = window.ER_REVIEW?.due;
   if (!due) return "";
+  const more = window.ER_REVIEW.memory?.items.length ? `<button class="link" data-memory>My memory →</button>` : "";
   return `<div class="today"><b>Today's review${hints ? " <small>今日の復習</small>" : ""}</b>${due.length
     ? `<button class="btn" data-review>Review ${due.length} question${due.length > 1 ? "s" : ""}</button>`
-    : `<span>No reviews today. 🎉${hints ? " <small>今日の復習はありません</small>" : ""}</span>`}</div>`;
+    : `<span>No reviews today. 🎉${hints ? " <small>今日の復習はありません</small>" : ""}</span>`}${more}</div>`;
 }
-document.addEventListener("er:review", () => { if (S.view === "home") render(); });
+document.addEventListener("er:review", () => { if (S.view === "home" || S.view === "memory") render(); });
+
+// ───────── my memory (values come from memory.js via review.js) ─────────
+const pct = x => `${Math.round(x * 100)}%`;
+const shortDay = d => `${+d.slice(5, 7)}/${+d.slice(8)}`;
+const meter = x => `<span class="meter" aria-hidden="true"><span style="width:${x * 100}%"></span></span>`;
+const CW = 360, CH = 200, CL = 40, CR = 12, CT = 12, CB = 28;
+
+function curveChart(points) {
+  const low = Math.min(80, Math.floor(Math.min(...points.map(p => p.r)) * 10) * 10) / 100;
+  const last = points.length - 1, today = jstToday();
+  const x = d => CL + d / last * (CW - CL - CR), y = v => CT + (1 - v) / (1 - low) * (CH - CT - CB);
+  const now = points.find(p => p.date === today);
+  const grid = [low, (1 + low) / 2, 1].map(v => `<line class="grid" x1="${CL}" x2="${CW - CR}" y1="${y(v)}" y2="${y(v)}"/><text x="${CL - 6}" y="${y(v) + 4}" text-anchor="end">${pct(v)}</text>`).join("");
+  const ticks = [0, Math.round(last / 2), last].map(d => `<text x="${x(d)}" y="${CH - 8}" text-anchor="${d ? d === last ? "end" : "middle" : "start"}">${shortDay(points[d].date)}</text>`).join("");
+  return `<svg class="curve" viewBox="0 0 ${CW} ${CH}" role="img" aria-label="Forgetting curve" data-last="${last}">${grid}${ticks}
+      <line class="target" x1="${CL}" x2="${CW - CR}" y1="${y(.9)}" y2="${y(.9)}"/><text x="${CW - CR}" y="${y(.9) - 5}" text-anchor="end">review line 90%</text>
+      <polyline points="${points.map(p => `${x(p.day)},${y(p.r)}`).join(" ")}"/>
+      ${now ? `<circle cx="${x(now.day)}" cy="${y(now.r)}" r="5"/><text x="${x(now.day) + 8}" y="${y(now.r) - 8}">today ${pct(now.r)}</text>` : ""}
+      <line class="cross" y1="${CT}" y2="${CH - CB}" hidden/>
+    </svg>
+    <p class="readout" aria-live="polite">Touch or point at the line to see each day.</p>
+    <details><summary>Table</summary><table><tr><th>Date</th><th>Chance to remember</th></tr>${points.map(p => `<tr><td>${p.date}</td><td>${pct(p.r)}</td></tr>`).join("")}</table></details>`;
+}
+const jstToday = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+
+function memory() {
+  const m = window.ER_REVIEW?.memory, ja = t => hints ? ` <small>${t}</small>` : "";
+  const top = `<p><button class="btn ghost" data-home>← Units</button></p><h1>My memory${ja("記憶の様子")}</h1>`;
+  if (!m?.items.length) return `<main class="wrap res">${top}<p>No records yet. Answer a quiz first!${ja("まずクイズを解いてね")}</p></main>`;
+  const max = Math.max(1, ...m.forecast.map(f => f.count));
+  return `<main class="wrap res mem">${top}
+    <h2>Reviews coming up${ja("これからの復習の数")}</h2>
+    <ol class="cols">${m.forecast.map((f, i) => `<li><b>${f.count}</b><span class="col" style="height:${f.count / max * 80}px"></span><span>${i ? shortDay(f.day) : "Today"}</span></li>`).join("")}</ol>
+    <p class="ex">If you do not review in between.${ja("途中で復習しない場合。1回の復習は10問までです")}</p>
+    <h2>Units${ja("単元ごとの覚えている確率")}</h2>
+    <p class="ex">Average chance to remember the questions you have answered. Weakest first.</p>
+    <ul class="bars">${m.units.map(u => {
+      const open = S.memUnit === u.unit_id;
+      return `<li><button class="bar-row" data-munit="${u.unit_id}" aria-expanded="${open}"><span>G${UNIT[u.unit_id].g} · ${esc(UNIT[u.unit_id].t)} <small>(${u.n})</small></span>${meter(u.r)}<b>${pct(u.r)}</b></button>${open ? `<ul class="bars items">${m.items.filter(x => x.unit_id === u.unit_id).map(x =>
+        `<li><button class="bar-row" data-mitem="${esc(x.key)}" aria-expanded="${S.memItem === x.key}"><span>${esc(x.label)}</span>${meter(x.r)}<b>${pct(x.r)}</b></button>${S.memItem === x.key ? curveChart(m.curve(x.key)) : ""}</li>`).join("")}</ul>` : ""}</li>`;
+    }).join("")}</ul>
+  </main>`;
+}
+
+// crosshair and readout for the forgetting curve (mouse and touch)
+function readCurve(e) {
+  const svg = /** @type {Element} */ (e.target).closest?.(".curve"); if (!svg || !S.memItem) return;
+  const box = svg.getBoundingClientRect(), last = +svg.getAttribute("data-last");
+  const vx = (e.clientX - box.left) / box.width * CW;
+  const day = Math.max(0, Math.min(last, Math.round((vx - CL) / (CW - CL - CR) * last)));
+  const p = window.ER_REVIEW.memory.curve(S.memItem)[day], line = svg.querySelector(".cross");
+  const px = String(CL + day / last * (CW - CL - CR));
+  line.setAttribute("x1", px); line.setAttribute("x2", px); line.removeAttribute("hidden");
+  svg.nextElementSibling.textContent = `${p.date}: ${pct(p.r)}`;
+}
+document.addEventListener("pointermove", readCurve);
+document.addEventListener("pointerdown", readCurve);
 
 function home() {
   const g = S.grade, us = UNITS.filter(u => !g || u.g === g);
@@ -292,7 +350,7 @@ function cards() {
     </main>`;
 }
 
-const VIEWS = { home, quiz, result, cards };
+const VIEWS = { home, quiz, result, cards, memory };
 function go(v) { if (S.view === "quiz" && v !== "quiz") document.dispatchEvent(new CustomEvent("er:quizend")); S.view = v; render(); scrollTo(0, 0); }
 function render() {
   $("#app").innerHTML = VIEWS[S.view]();
@@ -328,6 +386,9 @@ document.addEventListener("click", e => {
   else if (d.mix != null) { const us = UNITS.filter(u => !S.grade || u.g === S.grade); startQuiz(`Mixed quiz · ${S.grade ? `Grade ${S.grade}` : "All grades"}`, shuffle(us).slice(0, QN).map(u => questionsFor(u, 1)[0])); }
   else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
   else if (d.review != null) startQuiz("Today's review", shuffle(window.ER_REVIEW.due).map(d => d.question ?? { ...GEN[d.gen](), u: d.unit }));
+  else if (d.memory != null) { S.memUnit = S.memItem = null; go("memory"); }
+  else if (d.munit) { S.memUnit = S.memUnit === d.munit ? null : d.munit; S.memItem = null; render(); }
+  else if (d.mitem) { S.memItem = S.memItem === d.mitem ? null : d.mitem; render(); }
   else if (d.try != null) {
     const s = S.sample, c = s.c[+d.try], ok = c === s.a;
     document.querySelectorAll("[data-try]").forEach((/** @type {HTMLButtonElement} */ b, i) => { b.disabled = true; if (s.c[i] === s.a) b.classList.add("ok"); else if (i === +d.try) b.classList.add("bad"); });
