@@ -191,7 +191,7 @@ const hoot = (mood, text, burst = "") => `<div class="hootrow ${mood}">${mascot(
 
 const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%">${"★".repeat(p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0)}${"☆".repeat(3 - (p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0))}</span>`;
 
-// Logged-in users only for now: review.js works out what is due from the account's answer log
+// review.js works out what is due from the answer log: the account's, or this browser's when logged out
 function todaysReview() {
   const due = window.ER_REVIEW?.due;
   if (!due) return "";

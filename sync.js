@@ -1,8 +1,10 @@
 // Review log: answers given while logged in are queued in the browser, then sent in one write when the quiz
 // is left (finished or abandoned), on the next visit, after login, or when the network returns.
 // After login it also reads the account's records back, so another device shows the same stars and mistakes.
+// Without login, answers are kept in this browser only (for today's review) and are never sent.
 (() => {
   const KEY = "er-queue", MAX = 2000, BATCH = 500;
+  const LOCAL = "er-local-log", LOCAL_MAX = 5000;
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
   const save = q => { try { localStorage.setItem(KEY, JSON.stringify(q.slice(-MAX))); } catch {} };
 
@@ -17,7 +19,8 @@
   let cloud = [], cloudUser = null, added = [];
   const history = () => {
     const userId = window.ER_AUTH.userId();
-    if (!userId || userId !== cloudUser) return null;
+    if (!userId) { const local = read(LOCAL, []); return local.length ? local : null; } // never mixed with an account's log
+    if (userId !== cloudUser) return null;
     const known = new Set(cloud.map(r => r.id));
     return cloud.concat(added.filter(r => r.user_id === userId && !known.has(r.id)));
   };
@@ -120,9 +123,16 @@
   document.addEventListener("er:quizstart", () => { quizId = null; });
   document.addEventListener("er:answer", e => {
     const userId = window.ER_AUTH.userId();
-    if (!userId) return;
     const { unitId, gen, question, correct } = /** @type {CustomEvent} */ (e).detail;
-    const row = { id: crypto.randomUUID(), user_id: userId, quiz_id: quizId ??= crypto.randomUUID(), unit_id: unitId, correct, answered_at: new Date().toISOString() };
+    const answered_at = new Date().toISOString();
+    if (!userId) {
+      adding = adding.then(async () => {
+        write(LOCAL, [...read(LOCAL, []), { unit_id: unitId, item_key: await itemKey(unitId, gen, question), correct, answered_at }].slice(-LOCAL_MAX));
+        changed();
+      }).catch(err => console.warn(err));
+      return;
+    }
+    const row = { id: crypto.randomUUID(), user_id: userId, quiz_id: quizId ??= crypto.randomUUID(), unit_id: unitId, correct, answered_at };
     adding = adding.then(async () => {
       const full = { ...row, item_key: await itemKey(unitId, gen, question) };
       save([...load(), full]);
