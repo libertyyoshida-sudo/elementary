@@ -25,7 +25,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp -r index.html style.css loader.js app.js mascot.js config.js auth.js sync.js content vendor _site/
+          cp -r index.html privacy.html style.css loader.js app.js mascot.js config.js auth.js sync.js content vendor _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
