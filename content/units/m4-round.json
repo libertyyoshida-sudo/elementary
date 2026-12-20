@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Rounding numbers",
   "ja": "がい数",
+  "status": "unreviewed",
   "gen": "round",
   "words": [
     ["round","四捨五入する"],

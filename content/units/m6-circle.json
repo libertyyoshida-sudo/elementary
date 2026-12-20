@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Area of circles",
   "ja": "円の面積",
+  "status": "unreviewed",
   "gen": "circle",
   "words": [
     ["radius","半径"],

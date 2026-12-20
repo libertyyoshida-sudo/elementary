@@ -4,6 +4,7 @@
   "s": "english",
   "t": "Days, time and weather",
   "ja": "曜日・時こく・天気",
+  "status": "unreviewed",
   "words": [
     ["Monday","月曜日"],
     ["Tuesday","火曜日"],

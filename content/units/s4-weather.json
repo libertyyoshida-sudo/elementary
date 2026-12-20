@@ -4,6 +4,7 @@
   "s": "science",
   "t": "Weather and temperature",
   "ja": "天気と気温",
+  "status": "unreviewed",
   "words": [
     ["temperature","気温"],
     ["thermometer","温度計"],

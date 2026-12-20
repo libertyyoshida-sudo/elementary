@@ -7,3 +7,5 @@ description: Add or update study units for a grade and subject, with the write, 
 3. Run `npm run check`. If it fails, fix only the failing lines by hand or re-run the draft for that unit.
 4. List facts you are unsure of for the user to check. Use the `reviewer` subagent only if the user asks.
 5. Commit with the message `content: add <grade> <subject> units`. Report the units added and anything left out.
+
+New units are `"status": "draft"` (hidden from the public site; open `?draft=1` to see them). Only a person changes it to `checked`, with the date.

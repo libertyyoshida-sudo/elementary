@@ -4,6 +4,7 @@
   "s": "social",
   "t": "Farming and fishing",
   "ja": "食料生産",
+  "status": "unreviewed",
   "words": [
     ["rice paddy","田んぼ"],
     ["agriculture","農業"],

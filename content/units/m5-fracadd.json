@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Adding fractions",
   "ja": "分数のたし算・ひき算",
+  "status": "unreviewed",
   "gen": "fracAdd",
   "words": [
     ["common denominator","通分"],

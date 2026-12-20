@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Two-digit addition and subtraction",
   "ja": "2けたのたし算・ひき算",
+  "status": "unreviewed",
   "gen": "addsub100",
   "words": [
     ["carry","くり上がり"],

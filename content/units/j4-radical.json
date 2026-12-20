@@ -4,6 +4,7 @@
   "s": "japanese",
   "t": "Kanji radicals",
   "ja": "漢字の部首",
+  "status": "unreviewed",
   "words": [
     ["radical","部首"],
     ["stroke","画"],

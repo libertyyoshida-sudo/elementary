@@ -341,12 +341,12 @@ function home() {
     return `<section class="subj" style="--c:${s.color}">
       <h2>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}${rank ? ` <span title="${rank} badge">${MEDAL[rank]}</span>` : ""}</h2>
       <div class="units">${list.map(u => `<article class="unit">
-        <div class="ut"><span class="g">${gradeTag(u.g)}</span><span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
+        <div class="ut"><span class="g">${gradeTag(u.g)}</span>${u.status === "draft" ? `<span class="draft" title="Not confirmed yet. Not counted in your records.">DRAFT</span>` : ""}<span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
         <h3>${esc(u.t)}</h3>${hints ? `<p class="ja">${esc(u.ja)}</p>` : ""}
         <div class="ub"><button class="btn" data-quiz="${u.id}">Quiz</button>${u.nw ? `<button class="btn ghost" data-cards="${u.id}">Word cards</button>` : ""}</div>
       </article>`).join("")}</div></section>`;
   }).join("");
-  return `<header class="hero"><div class="wrap heroin">
+  return `${window.ER_DRAFT ? `<p class="draftbar" role="status">Draft preview: units that are not confirmed yet are shown. Answers to draft units are not saved or counted.</p>` : ""}<header class="hero"><div class="wrap heroin">
     <div class="pitch">
       <h1>Review every elementary subject, in English</h1>
       <p>Math, Japanese, science, social studies, English and life studies for grades 1 to 6. Pick a unit, answer 10 questions, and listen to each one read aloud.</p>
@@ -436,9 +436,9 @@ function render() {
 function answer(i) {
   const z = S.quiz; if (z.picked != null) return;
   const q = z.qs[z.i]; z.picked = i;
-  document.dispatchEvent(new CustomEvent("er:answer", { detail: { unitId: q.u, gen: UNIT[q.u].gen, question: q.q, id: q.id, correct: q.c[i] === q.a } }));
+  if (UNIT[q.u].status !== "draft") document.dispatchEvent(new CustomEvent("er:answer", { detail: { unitId: q.u, gen: UNIT[q.u].gen, question: q.q, id: q.id, correct: q.c[i] === q.a } }));
   if (q.c[i] === q.a) { z.score++; miss = miss.filter(m => m.q + m.a !== q.q + q.a); }
-  else { z.wrong.push(q); if (!miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, id: q.id, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
+  else { z.wrong.push(q); if (UNIT[q.u].status !== "draft" && !miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, id: q.id, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
   store.set(recordKey("er-miss"), miss);
   render();
 }
@@ -446,7 +446,7 @@ function next() {
   const z = S.quiz; z.i++; z.picked = null;
   if (z.i >= z.qs.length) {
     const p = Math.round(z.score / z.qs.length * 100);
-    if (z.unitId) { best[z.unitId] = Math.max(best[z.unitId] ?? 0, p); store.set(recordKey("er-best"), best); }
+    if (z.unitId && UNIT[z.unitId].status !== "draft") { best[z.unitId] = Math.max(best[z.unitId] ?? 0, p); store.set(recordKey("er-best"), best); }
     go("result");
   } else render();
 }

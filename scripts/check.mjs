@@ -6,6 +6,9 @@ import { fileURLToPath } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { formatCatalog } from "./lib/catalog.mjs";
 
+
+const legacy = new Set(JSON.parse(fs.readFileSync(new URL("./lib/legacy-units.json", import.meta.url), "utf8")));
+
 const dir = fileURLToPath(new URL("..", import.meta.url));
 const read = f => fs.readFileSync(dir + f, "utf8");
 const errs = [];
@@ -34,6 +37,10 @@ for (const id of listed.filter(id => files.includes(id))) {
   if (!validate.unit(u)) { errs.push(...schemaErrs(f, validate.unit)); continue; }
   if (u.id !== id) errs.push(`${f}: id "${u.id}" must match the file name`);
   if (+u.id[1] !== u.g) errs.push(`${f}: grade in id (${u.id[1]}) differs from g (${u.g})`);
+  // only a confirmed unit is "checked"; "unreviewed" is for the units that existed before status was added
+  if (u.status === "checked" && !u.checked) errs.push(`${f}: a checked unit needs the date it was checked ("checked": "YYYY-MM-DD")`);
+  if (u.status !== "checked" && u.checked) errs.push(`${f}: has a "checked" date but is not checked`);
+  if (u.status === "unreviewed" && !legacy.has(u.id)) errs.push(`${f}: a new unit starts as "draft" ("unreviewed" is only for units that existed before status was added)`);
   units.push(u);
 }
 

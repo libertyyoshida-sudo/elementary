@@ -4,6 +4,7 @@
   "s": "science",
   "t": "States of water",
   "ja": "水のすがた",
+  "status": "unreviewed",
   "words": [
     ["solid","固体"],
     ["liquid","液体"],

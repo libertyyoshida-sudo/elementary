@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Time and duration",
   "ja": "時こくと時間",
+  "status": "unreviewed",
   "gen": "duration",
   "words": [
     ["minute","分"],

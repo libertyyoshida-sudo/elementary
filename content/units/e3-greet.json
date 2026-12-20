@@ -4,6 +4,7 @@
   "s": "english",
   "t": "Greetings and feelings",
   "ja": "あいさつ・気持ち",
+  "status": "unreviewed",
   "words": [
     ["Hello.","こんにちは。"],
     ["How are you?","元気ですか？"],

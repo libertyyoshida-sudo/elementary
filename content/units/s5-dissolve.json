@@ -4,6 +4,7 @@
   "s": "science",
   "t": "Dissolving",
   "ja": "もののとけ方",
+  "status": "unreviewed",
   "words": [
     ["dissolve","とける"],
     ["solution","水よう液"],

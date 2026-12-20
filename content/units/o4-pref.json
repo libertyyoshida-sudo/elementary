@@ -4,6 +4,7 @@
   "s": "social",
   "t": "Prefectures and regions of Japan",
   "ja": "都道府県",
+  "status": "unreviewed",
   "words": [
     ["prefecture","都道府県"],
     ["capital city","県庁所在地"],

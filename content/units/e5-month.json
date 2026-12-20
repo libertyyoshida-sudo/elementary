@@ -4,6 +4,7 @@
   "s": "english",
   "t": "Months, birthdays and subjects",
   "ja": "月・誕生日・教科",
+  "status": "unreviewed",
   "words": [
     ["January","1月"],
     ["April","4月"],

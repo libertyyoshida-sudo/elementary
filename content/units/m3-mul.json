@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Multiplication (2-digit × 1-digit)",
   "ja": "かけ算の筆算",
+  "status": "unreviewed",
   "gen": "mul2",
   "words": [
     ["column method","筆算"],

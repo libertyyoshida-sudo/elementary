@@ -153,3 +153,5 @@ dialog.account .note{color:var(--mute);font-size:.85em}
 .party ul{flex:1;margin:0;padding:0;list-style:none;font-weight:800}
 .party .link{min-width:44px;min-height:44px}
 .outfit{flex-basis:100%}
+.draft{background:var(--acc);color:#fff;font-weight:800;font-size:12px;border-radius:8px;padding:2px 8px;margin-inline-start:6px}
+.draftbar{margin:0;padding:8px 16px;text-align:center;font-weight:800;background:var(--acc);color:#fff}
