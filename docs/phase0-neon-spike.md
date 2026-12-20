@@ -89,6 +89,6 @@ create policy own_rows on spike_notes for all to authenticated
 
 ## 結果（2026-12-19）
 - localhost：#1〜#8 すべて合格（ユーザー報告）。ログイン成功、他人名義の INSERT は RLS で拒否、他人の行の PATCH は 0 件
-- 使った方式（1：SDK／2：fetch 直接）：要確認 → 要確認 A・C の答えになるので記入する
-- GitHub Pages／Chrome、GitHub Pages／Safari(iPhone)：未実施（リポジトリ公開後に Phase 1 の最初で実施。要確認 B は未解決）
+- 使った方式：方式1（SDK）。要確認 A は解決（esm.sh から読めた）。C は SDK が JWT を付けるので対応不要
+- 2026-12-20：GitHub Pages の Chrome と Safari(iPhone) で #1〜#8 合格（ユーザー報告）。要確認 B は解決（数日あけた後のログイン維持は未確認）
 - 判定：localhost では構成案どおり使える。技術スタックは [decisions/0001-tech-stack.md](decisions/0001-tech-stack.md) で確定
