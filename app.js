@@ -203,8 +203,33 @@ function todaysGoal() {
     <span class="streak">🔥 <b>${p.streak}</b> day${p.streak === 1 ? "" : "s"} in a row${ja("連続")}</span>
     <span class="xp">⭐ <b>${p.xp.toLocaleString("en-US")}</b> XP</span>
     <small>${p.restUsed ? `Rest ticket used this week.${ja("おやすみ券は今週使いました")}` : `1 rest ticket left this week.${ja("おやすみ券は今週あと1回")}`}</small>
+    ${badges(p)}
   </div>`;
 }
+
+// badges: unit master and subject ranks, plus Hoot's one-time celebration
+const MEDAL = { bronze: "🥉", silver: "🥈", gold: "🥇" };
+const isMaster = id => window.ER_REVIEW?.points?.masters.includes(id);
+
+function badges(p) {
+  const ja = t => hints ? ` <small>${t}</small>` : "";
+  const units = p.masters.filter(id => UNIT[id]), ranks = Object.entries(p.subjects);
+  return `<details class="badges"><summary>🏅 <b>${units.length}</b> unit badge${units.length === 1 ? "" : "s"}${ranks.map(([s, r]) => ` <span title="${esc(SUB[s].t)} ${r}">${MEDAL[r]}</span>`).join("")}</summary>
+    <ul>${ranks.map(([s, r]) => `<li>${MEDAL[r]} ${esc(SUB[s].t)}: ${r}</li>`).join("")}${units.map(id => `<li>🏅 G${UNIT[id].g} · ${esc(UNIT[id].t)}</li>`).join("")}</ul>
+    <p>Unit master: on 3 different days, answer 5 or more questions of a unit with 80% right.${ja("1つの単元を1日5問以上、8割正解する日が3日で獲得")}</p></details>`;
+}
+
+let partyTimer;
+document.addEventListener("er:award", e => {
+  const lines = /** @type {CustomEvent} */ (e).detail.map(a => a.type === "goal" ? "Today's goal is done!"
+    : a.type === "unit" ? `🏅 Unit master: ${UNIT[a.id]?.t ?? a.id}` : `${MEDAL[a.rank]} ${SUB[a.id].t}: ${a.rank} badge!`);
+  let box = $(".party");
+  if (!box) { box = document.createElement("div"); box.className = "party cheer"; box.setAttribute("role", "status"); document.body.append(box); }
+  else lines.unshift(...[...box.querySelectorAll("li")].map(li => li.textContent));
+  box.innerHTML = `${mascot("cheer")}<ul>${lines.map(t => `<li>${esc(t)}</li>`).join("")}</ul><button class="link" data-party aria-label="Close">✕</button>`;
+  clearTimeout(partyTimer);
+  partyTimer = setTimeout(() => box.remove(), 8000);
+});
 
 // review.js works out what is due from the answer log: the account's, or this browser's when logged out
 function todaysReview() {
@@ -282,10 +307,11 @@ function home() {
   const sections = SUBJECTS.map(s => {
     const list = us.filter(u => u.s === s.id).sort((a, b) => a.g - b.g);
     if (!list.length) return "";
+    const rank = window.ER_REVIEW?.points?.subjects[s.id];
     return `<section class="subj" style="--c:${s.color}">
-      <h2>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}</h2>
+      <h2>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}${rank ? ` <span title="${rank} badge">${MEDAL[rank]}</span>` : ""}</h2>
       <div class="units">${list.map(u => `<article class="unit">
-        <div class="ut"><span class="g">G${u.g}</span>${stars(best[u.id])}</div>
+        <div class="ut"><span class="g">G${u.g}</span><span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
         <h3>${esc(u.t)}</h3>${hints ? `<p class="ja">${esc(u.ja)}</p>` : ""}
         <div class="ub"><button class="btn" data-quiz="${u.id}">Quiz</button>${u.words?.length ? `<button class="btn ghost" data-cards="${u.id}">Word cards</button>` : ""}</div>
       </article>`).join("")}</div></section>`;
@@ -402,6 +428,7 @@ document.addEventListener("click", e => {
   else if (d.mix != null) { const us = UNITS.filter(u => !S.grade || u.g === S.grade); startQuiz(`Mixed quiz · ${S.grade ? `Grade ${S.grade}` : "All grades"}`, shuffle(us).slice(0, QN).map(u => questionsFor(u, 1)[0])); }
   else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
   else if (d.review != null) startQuiz("Today's review", shuffle(window.ER_REVIEW.due).map(d => d.question ?? { ...GEN[d.gen](), u: d.unit }));
+  else if (d.party != null) t.closest(".party").remove();
   else if (d.memory != null) { S.memUnit = S.memItem = null; go("memory"); }
   else if (d.munit) { S.memUnit = S.memUnit === d.munit ? null : d.munit; S.memItem = null; render(); }
   else if (d.mitem) { S.memItem = S.memItem === d.mitem ? null : d.mitem; render(); }

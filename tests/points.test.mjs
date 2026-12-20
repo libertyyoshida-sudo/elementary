@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { carryOver, progress } from "../points.js";
+import { carryOver, newAwards, progress } from "../points.js";
 
 const units = [{ id: "m1-shape", s: "math" }, { id: "m1-add", s: "math" }, { id: "j1-kana", s: "japanese" }];
 const row = (answered_at, correct = true, item_key = "q:aaaa", unit_id = "m1-shape") => ({ item_key, unit_id, correct, answered_at });
@@ -93,4 +93,14 @@ test("row order and the device's time zone do not change the result", () => {
   } finally {
     if (zone === undefined) delete process.env.TZ; else process.env.TZ = zone;
   }
+});
+
+test("awards: each is reported once, when it is reached, and never without an earlier result", () => {
+  const rows = ["2026-12-01", "2026-12-05", "2026-12-09"].flatMap(d => quiz(d));
+  const at = n => run(rows.slice(0, n), "2026-12-09");
+  assert.deepEqual(newAwards(at(23), at(24)), []);
+  assert.deepEqual(newAwards(at(24), at(25)), [{ type: "unit", id: "m1-shape" }, { type: "subject", id: "math", rank: "bronze" }]);
+  assert.deepEqual(newAwards(at(29), at(30)), [{ type: "goal" }]);
+  assert.deepEqual(newAwards(at(30), at(30)), []);
+  assert.deepEqual(newAwards(null, at(30)), []);
 });
