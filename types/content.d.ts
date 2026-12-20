@@ -7,4 +7,4 @@ interface Subject { id: string; t: string; ja: string; color: string }
 
 declare var SUBJECTS: Subject[];
 declare var UNITS: Unit[];
-interface Window { ER_AUTH: { client: () => Promise<any>; userId: () => string | null }; ER_SYNC?: { flush: () => Promise<void>; forget: () => void; erase: () => void }; ER_CONFIG: { authUrl: string; dataUrl: string }; claude?: any; SUBJECTS: Subject[]; UNITS: Unit[] }
+interface Window { ER_AUTH: { client: () => Promise<any>; userId: () => string | null }; ER_SYNC?: { flush: () => Promise<void>; forget: () => void; erase: () => void; history: () => any[] | null; itemKey: (unitId: string, gen: string | null, question: string) => Promise<string> }; ER_REVIEW?: { due: any[] | null }; ER_CONFIG: { authUrl: string; dataUrl: string }; claude?: any; SUBJECTS: Subject[]; UNITS: Unit[] }

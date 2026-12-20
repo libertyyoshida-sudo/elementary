@@ -119,3 +119,5 @@ dialog.account .note{color:var(--mute);font-size:.85em}
 
 .policy{padding-bottom:40px;line-height:1.8}
 .policy h2{margin-top:28px}
+
+.today{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0;padding:12px 14px;border-radius:14px;background:var(--card);color:var(--ink);border:2px solid var(--line)}

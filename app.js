@@ -191,6 +191,16 @@ const hoot = (mood, text, burst = "") => `<div class="hootrow ${mood}">${mascot(
 
 const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%">${"★".repeat(p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0)}${"☆".repeat(3 - (p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0))}</span>`;
 
+// Logged-in users only for now: review.js works out what is due from the account's answer log
+function todaysReview() {
+  const due = window.ER_REVIEW?.due;
+  if (!due) return "";
+  return `<div class="today"><b>Today's review${hints ? " <small>今日の復習</small>" : ""}</b>${due.length
+    ? `<button class="btn" data-review>Review ${due.length} question${due.length > 1 ? "s" : ""}</button>`
+    : `<span>No reviews today. 🎉${hints ? " <small>今日の復習はありません</small>" : ""}</span>`}</div>`;
+}
+document.addEventListener("er:review", () => { if (S.view === "home") render(); });
+
 function home() {
   const g = S.grade, us = UNITS.filter(u => !g || u.g === g);
   const done = us.filter(u => best[u.id] != null).length;
@@ -211,6 +221,7 @@ function home() {
     <div class="pitch">
       <h1>Review every elementary subject, in English</h1>
       <p>Math, Japanese, science, social studies, English and life studies for grades 1 to 6. Pick a unit, answer 10 questions, and listen to each one read aloud.</p>
+      ${todaysReview()}
       <div class="chips">${grades}</div>
       <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? `grade ${g}` : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
     </div>
@@ -316,6 +327,7 @@ document.addEventListener("click", e => {
   else if (d.cards) { S.cards = { unitId: d.cards, i: 0, flip: false }; go("cards"); }
   else if (d.mix != null) { const us = UNITS.filter(u => !S.grade || u.g === S.grade); startQuiz(`Mixed quiz · ${S.grade ? `Grade ${S.grade}` : "All grades"}`, shuffle(us).slice(0, QN).map(u => questionsFor(u, 1)[0])); }
   else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
+  else if (d.review != null) startQuiz("Today's review", shuffle(window.ER_REVIEW.due).map(d => d.question ?? { ...GEN[d.gen](), u: d.unit }));
   else if (d.try != null) {
     const s = S.sample, c = s.c[+d.try], ok = c === s.a;
     document.querySelectorAll("[data-try]").forEach((/** @type {HTMLButtonElement} */ b, i) => { b.disabled = true; if (s.c[i] === s.a) b.classList.add("ok"); else if (i === +d.try) b.classList.add("bad"); });
