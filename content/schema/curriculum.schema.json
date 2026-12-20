@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "curriculum.schema.json",
+  "title": "Curriculum: every unit planned for grades 1 to 9",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "entries"],
+  "properties": {
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["ja", "checked"],
+      "properties": { "ja": { "type": "string", "minLength": 1 }, "checked": { "type": "string", "minLength": 1, "description": "what has been compared with the textbooks, and what has not" } }
+    },
+    "entries": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "s", "g", "ja"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][1-9]-[a-z0-9]+$", "description": "the unit id: content/units/<id>.json once it exists" },
+          "s": { "type": "string", "description": "subject id from content/index.json" },
+          "g": { "type": "integer", "minimum": 1, "maximum": 9, "description": "1-6 elementary, 7-9 junior high (中1-中3)" },
+          "ja": { "type": "string", "minLength": 1 },
+          "note": { "type": "string", "description": "what to fix when this unit is reworked" }
+        }
+      }
+    }
+  }
+}

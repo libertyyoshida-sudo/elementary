@@ -5,7 +5,11 @@
     {"id":"science","t":"Science","ja":"理科","color":"#17a398"},
     {"id":"social","t":"Social Studies","ja":"社会","color":"#b5651d"},
     {"id":"english","t":"English","ja":"外国語","color":"#8e44ad"},
-    {"id":"life","t":"Life Studies","ja":"生活","color":"#d4a017"}
+    {"id":"life","t":"Life Studies","ja":"生活","color":"#d4a017"},
+    {"id":"music","t":"Music","ja":"音楽","color":"#c2255c"},
+    {"id":"art","t":"Arts and Crafts","ja":"図画工作","color":"#6741d9"},
+    {"id":"pe","t":"Physical Education and Health","ja":"体育・保健","color":"#2b8a3e"},
+    {"id":"home","t":"Home Economics","ja":"家庭","color":"#5c6b73"}
   ],
   "units": [
     "m1-add",
