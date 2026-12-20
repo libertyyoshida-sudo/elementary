@@ -4,7 +4,10 @@
   const FLAG = "er-signed-in"; // only users who logged in here make a network request on page load
   const flag = {
     get: () => { try { return localStorage.getItem(FLAG); } catch { return null; } }, // user id ("1" in the first version)
-    set: id => { try { id ? localStorage.setItem(FLAG, id) : localStorage.removeItem(FLAG); } catch {} },
+    set: id => {
+      try { const old = localStorage.getItem(FLAG); id ? localStorage.setItem(FLAG, id) : localStorage.removeItem(FLAG); if (old === (id ?? null)) return; } catch { return; }
+      document.dispatchEvent(new CustomEvent("er:data")); // the app switches to this user's records
+    },
   };
   let clientPromise, user = null;
 
@@ -30,7 +33,7 @@
       <button id="signout" class="toggle">Log out</button>
     </div>
     <p id="authmsg" role="status"></p>
-    <p class="note">While you are logged in, your answers are saved to your account. Scores shown here still come from this browser only.</p>`;
+    <p class="note">While you are logged in, your answers and best scores are saved to your account. Math mistakes stay on the device where you made them.</p>`;
   document.body.append(dialog);
 
   const $ = s => /** @type {HTMLElement} */ (dialog.querySelector(s));
@@ -75,6 +78,7 @@
   });
   $("#signout").addEventListener("click", () => busy(async () => {
     await window.ER_SYNC?.flush();
+    window.ER_SYNC?.forget();
     await unwrap((await client()).auth.signOut());
     user = null; flag.set(null); show();
   }));

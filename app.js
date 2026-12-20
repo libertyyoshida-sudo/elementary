@@ -154,8 +154,11 @@ const GEN = {
 const SUB = Object.fromEntries(SUBJECTS.map(s => [s.id, s]));
 const UNIT = Object.fromEntries(UNITS.map(u => [u.id, u]));
 let S = { view: "home", grade: 0, quiz: null, cards: null };
-let best = store.get("er-best", {});
-let miss = store.get("er-miss", []);
+// While logged in, records live under a per-user key, so logging out shows the device's own records again
+const recordKey = k => { let id = null; try { id = localStorage.getItem("er-signed-in"); } catch {} return id && id !== "1" ? `${k}:${id}` : k; };
+let best = store.get(recordKey("er-best"), {});
+let miss = store.get(recordKey("er-miss"), []);
+document.addEventListener("er:data", () => { best = store.get(recordKey("er-best"), {}); miss = store.get(recordKey("er-miss"), []); if (S.view === "home") render(); });
 let hints = store.get("er-hints", true);
 const QN = 10;
 
@@ -293,14 +296,14 @@ function answer(i) {
   document.dispatchEvent(new CustomEvent("er:answer", { detail: { unitId: q.u, gen: UNIT[q.u].gen, question: q.q, correct: q.c[i] === q.a } }));
   if (q.c[i] === q.a) { z.score++; miss = miss.filter(m => m.q + m.a !== q.q + q.a); }
   else { z.wrong.push(q); if (!miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
-  store.set("er-miss", miss);
+  store.set(recordKey("er-miss"), miss);
   render();
 }
 function next() {
   const z = S.quiz; z.i++; z.picked = null;
   if (z.i >= z.qs.length) {
     const p = Math.round(z.score / z.qs.length * 100);
-    if (z.unitId) { best[z.unitId] = Math.max(best[z.unitId] ?? 0, p); store.set("er-best", best); }
+    if (z.unitId) { best[z.unitId] = Math.max(best[z.unitId] ?? 0, p); store.set(recordKey("er-best"), best); }
     go("result");
   } else render();
 }
