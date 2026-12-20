@@ -16,5 +16,8 @@
     ["Which bones protect the brain?","the skull",["the ribs","the spine","the legs"],"The skull protects the brain."],
     ["Which bones protect the heart and lungs?","the ribs",["the skull","the fingers","the knees"],"The ribcage protects the chest."],
     ["When you bend your arm, the inside muscle…","contracts (gets shorter)",["gets longer","disappears","stays loose"],"Muscles work in pairs: one contracts, one relaxes."]
+  ],
+  "explain": [
+    {"q": "How do you bend your arm? Explain what happens inside.", "ideas": [["muscle"], ["contract", "shorter", "shorten", "tighten", "squeeze"], ["pull bone", "pull on bone", "pull your bone", "pull arm", "pull lower arm", "pull forearm", "pull hand", "move bone", "bone is pulled"]], "hints": ["What part of your body moves your bones?", "How does the size of the muscle change?", "What does the muscle do to the bone?"], "model": "A muscle gets shorter and pulls the bone, so the arm bends at the elbow.", "no": ["muscle push", "bone get shorter", "bone bend", "bone contract"]}
   ]
 }

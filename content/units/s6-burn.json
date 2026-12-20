@@ -15,5 +15,8 @@
     ["About 78% of air is…","nitrogen",["oxygen","carbon dioxide","hydrogen"],"Air: nitrogen 78%, oxygen 21%."],
     ["After burning, air has more…","carbon dioxide",["oxygen","nitrogen only","water only"],"Burning makes carbon dioxide."],
     ["Limewater turns cloudy with…","carbon dioxide",["oxygen","nitrogen","salt"],"This is how we test for CO₂."]
+  ],
+  "explain": [
+    {"q": "Why does a candle go out after a while in a closed jar?", "ideas": [["oxygen", "no oxygen", "not enough oxygen", "no more oxygen"], ["used up", "use up", "use oxygen", "run out", "less", "gone", "not enough", "no more", "no oxygen", "decrease", "finish", "burn up"]], "hints": ["Which gas does a flame need?", "What happens to that gas while the candle burns?"], "model": "Burning uses oxygen, so the oxygen in the closed jar runs out.", "no": ["more oxygen", "oxygen increase", "make oxygen", "need carbon dioxide"]}
   ]
 }

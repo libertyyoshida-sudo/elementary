@@ -16,5 +16,8 @@
     ["For good growth, plants need sunlight and…","fertilizer",["salt","darkness","ice"],"Light, water, air, warmth and fertilizer."],
     ["To make fruit, pollen must land on the…","pistil (めしべ)",["stamen (おしべ)","root","leaf"],"This is pollination."],
     ["Pollen is made in the…","stamen (おしべ)",["pistil","root","stem"],"Bees and wind carry pollen."]
+  ],
+  "explain": [
+    {"q": "What do seeds need to germinate?", "ideas": [["water"], ["air", "oxygen"], ["temperature", "warm", "warmth", "heat"]], "hints": ["What do you give a seed from a watering can?", "What is all around us that we breathe?", "Should it be freezing cold?"], "model": "Seeds need water, air and the right temperature to germinate.", "no": ["need light", "need sunlight", "need soil", "need sun"]}
   ]
 }

@@ -1,7 +1,7 @@
 // Types for content/*.json (keep in step with content/schema/*.schema.json).
 type Word = [en: string, ja: string];
 type Question = [q: string, answer: string, wrong: [string, string, string], explanation: string];
-interface Explain { q: string; ideas: string[][]; model: string }
+interface Explain { q: string; ideas: string[][]; model: string; hints: string[]; no?: string[] }
 interface Unit { id: string; g: number; s: string; t: string; ja: string; gen?: string; words: Word[]; qs?: Question[]; explain?: Explain[] }
 interface Subject { id: string; t: string; ja: string; color: string }
 

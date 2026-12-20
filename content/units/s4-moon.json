@@ -17,5 +17,8 @@
     ["The North Star (Polaris) is…","almost in the same place all night",["moving fast","only seen at noon","the sun"],"Polaris stays near north."],
     ["What is the summer triangle made of?","three bright stars",["three moons","three planets","three clouds"],"Vega, Altair and Deneb."],
     ["The shape of the moon changes in about…","one month",["one day","one year","one week"],"About 29.5 days from full moon to full moon."]
+  ],
+  "explain": [
+    {"q": "Why is Polaris useful if you are lost at night?", "ideas": [["north", "northern"], ["same place", "same position", "same spot", "not move", "never move", "hardly move", "barely move", "stay still", "stay there", "stay in place", "stay in one place"]], "hints": ["Which direction do you see Polaris in?", "Does Polaris move around the sky during the night?"], "model": "Polaris shows where north is, because it stays in almost the same place all night.", "no": ["show south", "in south", "in east", "in west", "move a lot"]}
   ]
 }

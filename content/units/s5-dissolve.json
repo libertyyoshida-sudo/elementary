@@ -15,5 +15,8 @@
     ["To dissolve more alum (ミョウバン), you can…","heat the water",["cool the water","add sand","shake a stone"],"Alum dissolves much more in hot water."],
     ["Heating water does NOT help much for dissolving…","salt",["alum","sugar","boric acid"],"Salt dissolves about the same at any temperature."],
     ["Separating sand from water with filter paper is called…","filtration",["evaporation","melting","freezing"],"ろ過 = filtration."]
+  ],
+  "explain": [
+    {"q": "Salt dissolves in water and you cannot see it. What happens to the total weight, and why?", "ideas": [["weight stay same", "weight is same", "same weight", "weight not change", "not change", "stay same", "equal"], ["still there", "still in water", "salt is in water", "salt is inside", "not disappear", "not go away", "salt remain"]], "hints": ["Is the total heavier, lighter, or the same?", "Where did the salt go?"], "model": "The total weight stays the same, because the salt is still there in the water.", "no": ["weight decrease", "get lighter", "become lighter", "salt disappear", "salt is gone", "salt vanish"]}
   ]
 }

@@ -16,5 +16,8 @@
     ["Where is the sun at noon (in Japan)?","in the south",["in the north","in the east","in the west"],"At noon the sun is high in the south."],
     ["A magnifying glass can make light…","gather to one bright, hot spot",["disappear","colder","turn into water"],"It collects sunlight into a small spot."],
     ["Where the sun shines, the ground is…","warmer and drier",["colder and wetter","always the same","darker"],"Sunlight warms the ground."]
+  ],
+  "explain": [
+    {"q": "Why does one spot get very hot when you hold a magnifying glass in sunlight?", "ideas": [["gather light", "gather sunlight", "collect light", "collect sunlight", "light come together", "sunlight come together", "focus light", "focus sunlight", "bend light", "concentrate light", "concentrate sunlight"], ["one spot", "one point", "one place", "small spot", "small point", "small place", "small area", "tiny spot", "tiny point"]], "hints": ["What does the magnifying glass do to the sunlight?", "Where does all that light go: a big place or a small one?"], "model": "The magnifying glass gathers sunlight into one small spot, so that spot gets very hot.", "no": ["spread light", "spread sunlight", "spread out light", "make own light", "make own heat"]}
   ]
 }

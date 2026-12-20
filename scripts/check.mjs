@@ -4,6 +4,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
+import { grade } from "../explain.js";
 
 const dir = fileURLToPath(new URL("..", import.meta.url));
 const read = f => fs.readFileSync(dir + f, "utf8");
@@ -32,6 +33,11 @@ for (const id of listed.filter(id => files.includes(id))) {
   if (!validate.unit(u)) { errs.push(...schemaErrs(f, validate.unit)); continue; }
   if (u.id !== id) errs.push(`${f}: id "${u.id}" must match the file name`);
   if (+u.id[1] !== u.g) errs.push(`${f}: grade in id (${u.id[1]}) differs from g (${u.g})`);
+  for (const e of u.explain || []) {
+    if (e.hints.length !== e.ideas.length) errs.push(`${f}: explain needs one hint per idea: ${e.q}`);
+    if (grade(e.model, e).level !== "good") errs.push(`${f}: the model answer is not graded good: ${e.model}`);
+    if (grade(e.q, e).level === "good") errs.push(`${f}: copying the question is graded good: ${e.q}`);
+  }
   units.push(u);
 }
 
