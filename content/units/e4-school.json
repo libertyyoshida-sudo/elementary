@@ -13,9 +13,9 @@
     ["library","図書室"]
   ],
   "qs": [
-    ["消しゴム in English is…","eraser",["ruler","glue","marker"],"eraser."],
-    ["Where do you read books at school?","the library",["the gym","the music room","the kitchen"],"library = 図書室."],
-    ["\"Do you have a pen?\" — Yes, I…","do",["am","is","have it a"],"Yes, I do. / No, I don't."],
-    ["Where is the teachers' office? This is the…","teachers' office (職員室)",["school nurse's office","cooking room","gym"],"teachers' office = 職員室."]
+    ["消しゴム in English is…","eraser",["ruler","glue","marker"],"eraser.","20e8ae8a56e640cf"],
+    ["Where do you read books at school?","the library",["the gym","the music room","the kitchen"],"library = 図書室.","95fa2efb93a7838d"],
+    ["\"Do you have a pen?\" — Yes, I…","do",["am","is","have it a"],"Yes, I do. / No, I don't.","a93e990083cd6dea"],
+    ["Where is the teachers' office? This is the…","teachers' office (職員室)",["school nurse's office","cooking room","gym"],"teachers' office = 職員室.","dc83bf27b9826832"]
   ]
 }

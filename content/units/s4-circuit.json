@@ -11,9 +11,9 @@
     ["battery","かん電池"]
   ],
   "qs": [
-    ["Two batteries in series make a motor spin…","faster",["slower","the same","backwards only"],"Series batteries give a bigger current."],
-    ["Two batteries in parallel make a bulb shine…","about the same as one battery",["twice as bright","not at all","red"],"Parallel batteries last longer, but brightness stays similar."],
-    ["If you switch the + and – of a battery, a motor…","turns the other way",["stops forever","gets hot","turns faster"],"The current flows the other way."],
-    ["A solar cell makes electricity from…","light",["sound","water","wind only"],"Stronger light, more electricity."]
+    ["Two batteries in series make a motor spin…","faster",["slower","the same","backwards only"],"Series batteries give a bigger current.","76e0abb32d96cc8f"],
+    ["Two batteries in parallel make a bulb shine…","about the same as one battery",["twice as bright","not at all","red"],"Parallel batteries last longer, but brightness stays similar.","86bda4054d77647e"],
+    ["If you switch the + and – of a battery, a motor…","turns the other way",["stops forever","gets hot","turns faster"],"The current flows the other way.","036fa9aae5a7d849"],
+    ["A solar cell makes electricity from…","light",["sound","water","wind only"],"Stronger light, more electricity.","560d3cdf34267366"]
   ]
 }

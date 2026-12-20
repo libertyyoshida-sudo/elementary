@@ -11,9 +11,9 @@
     ["stoma","気孔"]
   ],
   "qs": [
-    ["Leaves make starch using…","sunlight",["darkness","salt","sound"],"Photosynthesis needs light."],
-    ["Water leaving a plant from its leaves is called…","transpiration",["germination","erosion","pollination"],"蒸散 = transpiration."],
-    ["Plants take in ___ and give out oxygen in sunlight.","carbon dioxide",["nitrogen","oxygen","smoke"],"CO₂ in, O₂ out."],
-    ["A food chain always starts with…","plants",["lions","people","fish"],"Plants make their own food."]
+    ["Leaves make starch using…","sunlight",["darkness","salt","sound"],"Photosynthesis needs light.","2bce991b157239c5"],
+    ["Water leaving a plant from its leaves is called…","transpiration",["germination","erosion","pollination"],"蒸散 = transpiration.","447eea332bcbc32a"],
+    ["Plants take in ___ and give out oxygen in sunlight.","carbon dioxide",["nitrogen","oxygen","smoke"],"CO₂ in, O₂ out.","e8604dfe9a891290"],
+    ["A food chain always starts with…","plants",["lions","people","fish"],"Plants make their own food.","5cf479d1f92c4552"]
   ]
 }

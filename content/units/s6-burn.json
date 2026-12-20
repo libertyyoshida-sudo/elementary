@@ -11,9 +11,9 @@
     ["limewater","石灰水"]
   ],
   "qs": [
-    ["Things need ___ to burn.","oxygen",["nitrogen","carbon dioxide","water"],"Burning uses oxygen."],
-    ["About 78% of air is…","nitrogen",["oxygen","carbon dioxide","hydrogen"],"Air: nitrogen 78%, oxygen 21%."],
-    ["After burning, air has more…","carbon dioxide",["oxygen","nitrogen only","water only"],"Burning makes carbon dioxide."],
-    ["Limewater turns cloudy with…","carbon dioxide",["oxygen","nitrogen","salt"],"This is how we test for CO₂."]
+    ["Things need ___ to burn.","oxygen",["nitrogen","carbon dioxide","water"],"Burning uses oxygen.","4d85be2ba024c5fa"],
+    ["About 78% of air is…","nitrogen",["oxygen","carbon dioxide","hydrogen"],"Air: nitrogen 78%, oxygen 21%.","50b4201ea12f6295"],
+    ["After burning, air has more…","carbon dioxide",["oxygen","nitrogen only","water only"],"Burning makes carbon dioxide.","0b6be5d4af75e179"],
+    ["Limewater turns cloudy with…","carbon dioxide",["oxygen","nitrogen","salt"],"This is how we test for CO₂.","cf6c2050185563fe"]
   ]
 }

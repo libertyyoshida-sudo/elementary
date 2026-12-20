@@ -11,9 +11,9 @@
     ["cloudy","くもり"]
   ],
   "qs": [
-    ["On a sunny day, the temperature is highest around…","2 p.m.",["6 a.m.","midnight","8 a.m."],"The ground warms up, so the peak is after noon."],
-    ["On a rainy day, the temperature changes…","only a little",["a lot","every minute","to below zero"],"Clouds block the sun, so the change is small."],
-    ["We measure air temperature at about how high?","1.2–1.5 m above the ground",["on the ground","10 m high","inside a box in the sun"],"In the shade, with good air flow."],
-    ["Water on the ground goes into the air as…","water vapor",["ice","sand","smoke"],"Evaporation."]
+    ["On a sunny day, the temperature is highest around…","2 p.m.",["6 a.m.","midnight","8 a.m."],"The ground warms up, so the peak is after noon.","2998fcd93b7763b9"],
+    ["On a rainy day, the temperature changes…","only a little",["a lot","every minute","to below zero"],"Clouds block the sun, so the change is small.","21d3c476ef211d9c"],
+    ["We measure air temperature at about how high?","1.2–1.5 m above the ground",["on the ground","10 m high","inside a box in the sun"],"In the shade, with good air flow.","0aa16d332ee76efc"],
+    ["Water on the ground goes into the air as…","water vapor",["ice","sand","smoke"],"Evaporation.","0e9e7d87026573a5"]
   ]
 }

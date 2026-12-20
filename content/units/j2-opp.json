@@ -10,10 +10,10 @@
     ["long ⇔ short","長い ⇔ 短い"]
   ],
   "qs": [
-    ["What is the opposite of 「大きい」 (big)?","小さい (small)",["高い (tall)","多い (many)","早い (early)"],"大きい ⇔ 小さい."],
-    ["What is the opposite of 「あつい」 (hot)?","さむい・つめたい (cold)",["あかるい (bright)","ながい (long)","おもい (heavy)"],"Hot weather ⇔ cold weather."],
-    ["What is the opposite of 「上」 (up)?","下 (down)",["左 (left)","中 (inside)","右 (right)"],"上 ⇔ 下."],
-    ["What is the opposite of 「入る」 (go in)?","出る (go out)",["来る (come)","見る (see)","立つ (stand)"],"入る ⇔ 出る."],
-    ["What is the opposite of 「あさ」 (morning)?","よる・ゆうがた (night/evening)",["ひる (noon)","きのう (yesterday)","あした (tomorrow)"],"Morning ⇔ night."]
+    ["What is the opposite of 「大きい」 (big)?","小さい (small)",["高い (tall)","多い (many)","早い (early)"],"大きい ⇔ 小さい.","16c29aca9b9bfcb3"],
+    ["What is the opposite of 「あつい」 (hot)?","さむい・つめたい (cold)",["あかるい (bright)","ながい (long)","おもい (heavy)"],"Hot weather ⇔ cold weather.","8c1b6b44f1d93f4c"],
+    ["What is the opposite of 「上」 (up)?","下 (down)",["左 (left)","中 (inside)","右 (right)"],"上 ⇔ 下.","4c5f2e3b069feff6"],
+    ["What is the opposite of 「入る」 (go in)?","出る (go out)",["来る (come)","見る (see)","立つ (stand)"],"入る ⇔ 出る.","e10c7bd8ac479d2f"],
+    ["What is the opposite of 「あさ」 (morning)?","よる・ゆうがた (night/evening)",["ひる (noon)","きのう (yesterday)","あした (tomorrow)"],"Morning ⇔ night.","6ade0fb38dd34028"]
   ]
 }

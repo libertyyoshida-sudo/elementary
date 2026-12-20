@@ -13,10 +13,10 @@
     ["next to","となりに"]
   ],
   "qs": [
-    ["\"Can you swim?\" — \"Yes, I ___.\"","can",["do","am","swim"],"Yes, I can. / No, I can't."],
-    ["\"Turn left\" means…","左に曲がる",["右に曲がる","まっすぐ行く","止まる"],"left = 左."],
-    ["\"Where is the station?\" — \"Go straight for two blocks.\" means…","Go forward two blocks.",["Turn twice.","Take the train.","Stop now."],"straight = まっすぐ."],
-    ["\"She can play the piano.\" She…","is able to play it",["can't play it","wants a piano","is a piano"],"can = できる."],
-    ["\"The bank is ___ the hospital.\" (となり)","next to",["in","under","on"],"next to = となり."]
+    ["\"Can you swim?\" — \"Yes, I ___.\"","can",["do","am","swim"],"Yes, I can. / No, I can't.","7f2f04eb6caae859"],
+    ["\"Turn left\" means…","左に曲がる",["右に曲がる","まっすぐ行く","止まる"],"left = 左.","eaac89fef940018f"],
+    ["\"Where is the station?\" — \"Go straight for two blocks.\" means…","Go forward two blocks.",["Turn twice.","Take the train.","Stop now."],"straight = まっすぐ.","8f674fc556964e97"],
+    ["\"She can play the piano.\" She…","is able to play it",["can't play it","wants a piano","is a piano"],"can = できる.","37f6d1ab8e4ab421"],
+    ["\"The bank is ___ the hospital.\" (となり)","next to",["in","under","on"],"next to = となり.","87f17de5d52ba446"]
   ]
 }

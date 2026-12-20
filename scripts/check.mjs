@@ -50,6 +50,14 @@ vm.runInContext(read("mascot.js") + "\n" + app, ctx);
 
 const subj = new Set(subjects.map(s => s.id));
 
+// fixed questions: an id each, never shared (editing a question keeps its id; npm run ids adds missing ones)
+const seenIds = new Map();
+for (const u of units) for (const q of u.qs || []) {
+  if (!q[4]) { errs.push(`${u.id}: question without an id (run npm run ids): ${q[0]}`); continue; }
+  if (seenIds.has(q[4])) errs.push(`${u.id}: question id ${q[4]} is also used in ${seenIds.get(q[4])}: ${q[0]}`);
+  seenIds.set(q[4], u.id);
+}
+
 // every unit file belongs to the curriculum list, with the same subject and grade
 const curriculum = json("content/curriculum.json");
 if (curriculum && !validate.curriculum(curriculum)) errs.push(...schemaErrs("content/curriculum.json", validate.curriculum));

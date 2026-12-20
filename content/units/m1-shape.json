@@ -11,10 +11,10 @@
     ["box","はこ"]
   ],
   "qs": [
-    ["How many sides does a triangle have?","3",["4","2","5"],"Tri means three. A triangle has 3 sides."],
-    ["Which shape has no corners?","a circle",["a square","a triangle","a rectangle"],"A circle is round, so it has no corners."],
-    ["How many corners does a square have?","4",["3","5","6"],"A square has 4 sides and 4 corners."],
-    ["Which shape rolls easily?","a ball",["a box","a dice","a book"],"Round things like balls roll."],
-    ["Which number is the biggest: 18, 81, 8, 11?","81",["18","8","11"],"81 has 8 tens, so it is the biggest."]
+    ["How many sides does a triangle have?","3",["4","2","5"],"Tri means three. A triangle has 3 sides.","c0155cc828572db1"],
+    ["Which shape has no corners?","a circle",["a square","a triangle","a rectangle"],"A circle is round, so it has no corners.","a7b4f3c6ff022395"],
+    ["How many corners does a square have?","4",["3","5","6"],"A square has 4 sides and 4 corners.","6f7c05cab2f74e38"],
+    ["Which shape rolls easily?","a ball",["a box","a dice","a book"],"Round things like balls roll.","338f29bcb108adfb"],
+    ["Which number is the biggest: 18, 81, 8, 11?","81",["18","8","11"],"81 has 8 tens, so it is the biggest.","bc9f1d5ed1aa88b8"]
   ]
 }

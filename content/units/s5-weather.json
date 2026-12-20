@@ -11,9 +11,9 @@
     ["satellite","気象衛星"]
   ],
   "qs": [
-    ["In Japan, weather usually moves from…","west to east",["east to west","north to south","south to north"],"Westerly winds carry clouds east."],
-    ["Typhoons usually come to Japan in…","summer to autumn",["winter","early spring","never"],"Most come from July to October."],
-    ["Typhoons form over…","warm southern seas",["mountains","cold northern seas","deserts"],"They form over warm oceans."],
-    ["A sunset with a clear west sky means tomorrow will likely be…","sunny",["rainy","snowy","stormy"],"Weather comes from the west."]
+    ["In Japan, weather usually moves from…","west to east",["east to west","north to south","south to north"],"Westerly winds carry clouds east.","a59f2eb0cb3b41ec"],
+    ["Typhoons usually come to Japan in…","summer to autumn",["winter","early spring","never"],"Most come from July to October.","fd41519354d32fb1"],
+    ["Typhoons form over…","warm southern seas",["mountains","cold northern seas","deserts"],"They form over warm oceans.","45de5a11da038a77"],
+    ["A sunset with a clear west sky means tomorrow will likely be…","sunny",["rainy","snowy","stormy"],"Weather comes from the west.","498b0cccbf79d7ed"]
   ]
 }

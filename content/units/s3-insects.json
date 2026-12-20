@@ -13,11 +13,11 @@
     ["pupa","さなぎ"]
   ],
   "qs": [
-    ["How many legs does an insect have?","6",["8","4","10"],"Insects have 6 legs, all on the thorax."],
-    ["An insect's body has three parts: head, thorax and…","abdomen",["tail","shell","wings"],"Head (頭), thorax (むね), abdomen (はら)."],
-    ["Which is NOT an insect?","a spider",["an ant","a butterfly","a grasshopper"],"Spiders have 8 legs and 2 body parts."],
-    ["Butterfly life cycle: egg → larva → ? → adult","pupa",["seed","tadpole","nymph"],"Butterflies have complete metamorphosis with a pupa stage."],
-    ["Which insect does NOT have a pupa stage?","a grasshopper",["a butterfly","a beetle","a bee"],"Grasshoppers go egg → nymph → adult."],
-    ["A plant grows: seed → sprout → leaves → flower → ?","seeds (fruit)",["roots disappear","pupa","egg"],"After flowers, plants make fruit and seeds."]
+    ["How many legs does an insect have?","6",["8","4","10"],"Insects have 6 legs, all on the thorax.","d73338d29b300777"],
+    ["An insect's body has three parts: head, thorax and…","abdomen",["tail","shell","wings"],"Head (頭), thorax (むね), abdomen (はら).","688933c1f2a812fd"],
+    ["Which is NOT an insect?","a spider",["an ant","a butterfly","a grasshopper"],"Spiders have 8 legs and 2 body parts.","e93cdaeb928ba0db"],
+    ["Butterfly life cycle: egg → larva → ? → adult","pupa",["seed","tadpole","nymph"],"Butterflies have complete metamorphosis with a pupa stage.","030a3f0df629a18e"],
+    ["Which insect does NOT have a pupa stage?","a grasshopper",["a butterfly","a beetle","a bee"],"Grasshoppers go egg → nymph → adult.","53a4c7ca6e820ee7"],
+    ["A plant grows: seed → sprout → leaves → flower → ?","seeds (fruit)",["roots disappear","pupa","egg"],"After flowers, plants make fruit and seeds.","edd7d9f213bac1fe"]
   ]
 }
