@@ -191,6 +191,21 @@ const hoot = (mood, text, burst = "") => `<div class="hootrow ${mood}">${mascot(
 
 const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%">${"★".repeat(p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0)}${"☆".repeat(3 - (p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0))}</span>`;
 
+// today's goal, streak and XP (points.js via review.js)
+function todaysGoal() {
+  const p = window.ER_REVIEW?.points;
+  if (!p) return "";
+  const { answered, goal, done } = p.today, left = goal - answered, ja = t => hints ? ` <small>${t}</small>` : "";
+  return `<div class="today goal">
+    <b>Today's goal${ja("今日の目標")}</b>
+    <span class="goal-left">${done ? `Goal done! 🎉${ja("達成！")}` : `${left} more question${left > 1 ? "s" : ""}${ja(`あと${left}問`)}`}</span>
+    <span class="meter" role="progressbar" aria-label="Today's goal" aria-valuemin="0" aria-valuemax="${goal}" aria-valuenow="${Math.min(answered, goal)}"><span style="width:${Math.min(answered / goal, 1) * 100}%"></span></span>
+    <span class="streak">🔥 <b>${p.streak}</b> day${p.streak === 1 ? "" : "s"} in a row${ja("連続")}</span>
+    <span class="xp">⭐ <b>${p.xp.toLocaleString("en-US")}</b> XP</span>
+    <small>${p.restUsed ? `Rest ticket used this week.${ja("おやすみ券は今週使いました")}` : `1 rest ticket left this week.${ja("おやすみ券は今週あと1回")}`}</small>
+  </div>`;
+}
+
 // review.js works out what is due from the answer log: the account's, or this browser's when logged out
 function todaysReview() {
   const due = window.ER_REVIEW?.due;
@@ -279,6 +294,7 @@ function home() {
     <div class="pitch">
       <h1>Review every elementary subject, in English</h1>
       <p>Math, Japanese, science, social studies, English and life studies for grades 1 to 6. Pick a unit, answer 10 questions, and listen to each one read aloud.</p>
+      ${todaysGoal()}
       ${todaysReview()}
       <div class="chips">${grades}</div>
       <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? `grade ${g}` : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
