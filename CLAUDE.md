@@ -43,7 +43,7 @@
 ## 無料で運用する（必須）
 - アプリから有料のAI API（Claude API など）を呼ばない。採点・会話はブラウザ内のルールとデータで行う
 - 使ってよいのは無料枠のサービスだけ：GitHub Pages、Neon 無料プラン（Neon Auth ＋ Postgres ＋ Data API）
-- 教材の下書きは `content-writer`（Claude）で作ってよい。下書き → `npm run check` → `reviewer` → 人の抜き取り。新しい単元は `"status": "draft"`（公開サイトに出ない。`?draft=1` で確認、解答は記録されない）。`checked` にするのは人だけ。`unreviewed` は既存73単元だけ
+- 教材の下書きは `content-writer`（Claude）で作ってよい。下書き → `npm run check` → `reviewer` → 人の抜き取り。新しい単元は `"status": "draft"`（公開サイトに出ない。`?draft=1` で確認、解答は記録されない）。機械チェックと `reviewer` を通ったら `beta`（BETA の印つきで公開。知り合いの試用で直す）。`checked` にするのは人だけ。`unreviewed` は既存73単元だけ
 - 規則で作れる問題（計算・単語・漢字など）は AI を使わずジェネレータで作る
 
 ## してはいけないこと
