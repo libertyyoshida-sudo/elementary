@@ -9,6 +9,10 @@ const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
 const num = x => String(+x.toFixed(4));
 const frac = (n, d) => { const g = gcd(n, d); n /= g; d /= g; return d === 1 ? String(n) : `${n}/${d}`; };
 const pad = m => String(m).padStart(2, "0");
+// grades 1-6 are elementary school; 7-9 are junior high school 1-3 (中1-中3)
+const gradeName = n => n <= 6 ? `Grade ${n}` : `Junior high ${n - 6}`;
+const gradeJa = n => n <= 6 ? `${n}年` : `中${n - 6}`;
+const gradeTag = n => n <= 6 ? `G${n}` : `JH${n - 6}`;
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
@@ -172,7 +176,7 @@ function questionsFor(u, n = QN) {
 }
 const fillW = q => { const w = [...new Set(q.w.filter(x => x !== q.a))]; for (let k = 2; w.length < 3; k++) { const c = /\//.test(q.a) ? q.a.replace(/\d+$/, m => +m + k) : `${k}/${k + 1}`; if (c !== q.a && !w.includes(c)) w.push(c); } return w; };
 const choices = q => shuffle([q.a, ...fillW(q).slice(0, 3)]);
-const sampleQ = g => { const us = UNITS.filter(u => !g || u.g === g); const q = questionsFor(pick(us), 1)[0]; return { ...q, c: choices(q) }; };
+const sampleQ = g => { const us = UNITS.filter(u => !g || u.g === g); if (!us.length) return null; const q = questionsFor(pick(us), 1)[0]; return { ...q, c: choices(q) }; };
 
 function startQuiz(title, qs, unitId) {
   S.quiz = { title, unitId, i: 0, score: 0, picked: null, wrong: [], qs: qs.map(q => ({ ...q, c: choices(q) })) };
@@ -222,7 +226,7 @@ function badges(p) {
   const ja = t => hints ? ` <small>${t}</small>` : "";
   const units = p.masters.filter(id => UNIT[id]), ranks = Object.entries(p.subjects);
   return `<details class="badges"><summary>🏅 <b>${units.length}</b> unit badge${units.length === 1 ? "" : "s"}${ranks.map(([s, r]) => ` <span title="${esc(SUB[s].t)} ${r}">${MEDAL[r]}</span>`).join("")}</summary>
-    <ul>${ranks.map(([s, r]) => `<li>${MEDAL[r]} ${esc(SUB[s].t)}: ${r}</li>`).join("")}${units.map(id => `<li>🏅 G${UNIT[id].g} · ${esc(UNIT[id].t)}</li>`).join("")}</ul>
+    <ul>${ranks.map(([s, r]) => `<li>${MEDAL[r]} ${esc(SUB[s].t)}: ${r}</li>`).join("")}${units.map(id => `<li>🏅 ${gradeTag(UNIT[id].g)} · ${esc(UNIT[id].t)}</li>`).join("")}</ul>
     <p>Unit master: on 3 different days, answer 5 or more questions of a unit with 80% right.${ja("1つの単元を1日5問以上、8割正解する日が3日で獲得")}</p></details>`;
 }
 
@@ -287,7 +291,7 @@ function memory() {
     <p class="ex">Average chance to remember the questions you have answered. Weakest first.</p>
     <ul class="bars">${m.units.map(u => {
       const open = S.memUnit === u.unit_id;
-      return `<li><button class="bar-row" data-munit="${u.unit_id}" aria-expanded="${open}"><span>G${UNIT[u.unit_id].g} · ${esc(UNIT[u.unit_id].t)} <small>(${u.n})</small></span>${meter(u.r)}<b>${pct(u.r)}</b></button>${open ? `<ul class="bars items">${m.items.filter(x => x.unit_id === u.unit_id).map(x =>
+      return `<li><button class="bar-row" data-munit="${u.unit_id}" aria-expanded="${open}"><span>${gradeTag(UNIT[u.unit_id].g)} · ${esc(UNIT[u.unit_id].t)} <small>(${u.n})</small></span>${meter(u.r)}<b>${pct(u.r)}</b></button>${open ? `<ul class="bars items">${m.items.filter(x => x.unit_id === u.unit_id).map(x =>
         `<li><button class="bar-row" data-mitem="${esc(x.key)}" aria-expanded="${S.memItem === x.key}"><span>${esc(x.label)}</span>${meter(x.r)}<b>${pct(x.r)}</b></button>${S.memItem === x.key ? curveChart(m.curve(x.key)) : ""}</li>`).join("")}</ul>` : ""}</li>`;
     }).join("")}</ul>
   </main>`;
@@ -311,7 +315,7 @@ function home() {
   const g = S.grade, us = UNITS.filter(u => !g || u.g === g);
   const done = us.filter(u => best[u.id] != null).length;
   const sample = S.sample ||= sampleQ(g);
-  const grades = [0, 1, 2, 3, 4, 5, 6].map(n => `<button class="chip${n === g ? " on" : ""}" data-grade="${n}">${n ? `Grade ${n}` : "All grades"}</button>`).join("");
+  const grades = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].filter(n => !n || UNITS.some(u => u.g === n)).map(n => `<button class="chip${n === g ? " on" : ""}" data-grade="${n}">${n ? `${gradeName(n)}${hints ? ` <small>${gradeJa(n)}</small>` : ""}` : "All grades"}</button>`).join("");
   const sections = SUBJECTS.map(s => {
     const list = us.filter(u => u.s === s.id).sort((a, b) => a.g - b.g);
     if (!list.length) return "";
@@ -319,7 +323,7 @@ function home() {
     return `<section class="subj" style="--c:${s.color}">
       <h2>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}${rank ? ` <span title="${rank} badge">${MEDAL[rank]}</span>` : ""}</h2>
       <div class="units">${list.map(u => `<article class="unit">
-        <div class="ut"><span class="g">G${u.g}</span><span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
+        <div class="ut"><span class="g">${gradeTag(u.g)}</span><span>${isMaster(u.id) ? `<span title="Unit master" aria-label="Unit master">🏅</span> ` : ""}${stars(best[u.id])}</span></div>
         <h3>${esc(u.t)}</h3>${hints ? `<p class="ja">${esc(u.ja)}</p>` : ""}
         <div class="ub"><button class="btn" data-quiz="${u.id}">Quiz</button>${u.words?.length ? `<button class="btn ghost" data-cards="${u.id}">Word cards</button>` : ""}</div>
       </article>`).join("")}</div></section>`;
@@ -331,7 +335,7 @@ function home() {
       ${todaysGoal()}
       ${todaysReview()}
       <div class="chips">${grades}</div>
-      <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? `grade ${g}` : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
+      <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? gradeName(g) : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
     </div>
     <div class="try" id="try">
       <div id="tryhoot">${hoot("happy", line("hello", Math.floor(Date.now() / 60000)))}</div>
@@ -431,9 +435,9 @@ document.addEventListener("click", e => {
   const t = /** @type {HTMLElement} */ (e.target).closest("button"); if (!t) return;
   const d = t.dataset;
   if (d.grade != null) { S.grade = +d.grade; S.sample = null; render(); }
-  else if (d.quiz) { const u = UNIT[d.quiz]; startQuiz(`Grade ${u.g} · ${u.t}`, questionsFor(u), u.id); }
+  else if (d.quiz) { const u = UNIT[d.quiz]; startQuiz(`${gradeName(u.g)} · ${u.t}`, questionsFor(u), u.id); }
   else if (d.cards) { S.cards = { unitId: d.cards, i: 0, flip: false }; go("cards"); }
-  else if (d.mix != null) { const us = UNITS.filter(u => !S.grade || u.g === S.grade); startQuiz(`Mixed quiz · ${S.grade ? `Grade ${S.grade}` : "All grades"}`, shuffle(us).slice(0, QN).map(u => questionsFor(u, 1)[0])); }
+  else if (d.mix != null) { const us = UNITS.filter(u => !S.grade || u.g === S.grade); startQuiz(`Mixed quiz · ${S.grade ? gradeName(S.grade) : "All grades"}`, shuffle(us).slice(0, QN).map(u => questionsFor(u, 1)[0])); }
   else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
   else if (d.review != null) startQuiz("Today's review", shuffle(window.ER_REVIEW.due).map(d => d.question ?? { ...GEN[d.gen](), u: d.unit }));
   else if (d.party != null) t.closest(".party").remove();
@@ -455,7 +459,7 @@ document.addEventListener("click", e => {
   else if (d.redo != null) { startQuiz("Practice my mistakes", S.quiz.wrong.map(({ c, ...q }) => q)); }
   else if (d.flip != null) { S.cards.flip = !S.cards.flip; render(); }
   else if (d.prev != null) { S.cards.i--; S.cards.flip = false; render(); }
-  else if (d.nextw != null) { const c = S.cards, u = UNIT[c.unitId]; if (c.i + 1 < u.words.length) { c.i++; c.flip = false; render(); } else startQuiz(`Grade ${u.g} · ${u.t}`, questionsFor(u), u.id); }
+  else if (d.nextw != null) { const c = S.cards, u = UNIT[c.unitId]; if (c.i + 1 < u.words.length) { c.i++; c.flip = false; render(); } else startQuiz(`${gradeName(u.g)} · ${u.t}`, questionsFor(u), u.id); }
   else if (d.sayw != null) speak(UNIT[S.cards.unitId].words[S.cards.i][0]);
   else if (t.id === "hints") { hints = !hints; store.set("er-hints", hints); render(); }
   else if (t.id === "logo") { S.sample = null; go("home"); }

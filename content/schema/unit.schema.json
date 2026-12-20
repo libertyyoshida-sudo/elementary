@@ -7,8 +7,8 @@
   "required": ["id", "g", "s", "t", "ja", "words"],
   "anyOf": [{ "required": ["qs"] }, { "required": ["gen"] }],
   "properties": {
-    "id": { "type": "string", "pattern": "^[a-z][1-6]-[a-z0-9]+(-[a-z0-9]+)*$", "description": "subject letter + grade + slug, same as the file name" },
-    "g": { "type": "integer", "minimum": 1, "maximum": 6 },
+    "id": { "type": "string", "pattern": "^[a-z][1-9]-[a-z0-9]+(-[a-z0-9]+)*$", "description": "subject letter + grade + slug, same as the file name" },
+    "g": { "type": "integer", "minimum": 1, "maximum": 9, "description": "1-6 elementary, 7-9 junior high (中1-中3)" },
     "s": { "type": "string", "description": "subject id from content/index.json" },
     "t": { "$ref": "#/$defs/text", "description": "English title" },
     "ja": { "$ref": "#/$defs/text", "description": "日本語の単元名（学習指導要領）" },
