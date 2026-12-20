@@ -17,15 +17,17 @@ end $$;
 revoke all on function delete_my_account() from public;
 grant execute on function delete_my_account() to authenticated;
 
--- Keeps one account from filling the free storage: 20,000 answers is 2,000 quizzes
+-- Keeps one account from filling the free storage: 20,000 answers is 2,000 quizzes.
+-- The signed-in role may not call auth.* inside a function, so the user comes from the inserted rows.
 create function limit_reviews() returns trigger
 language plpgsql set search_path = ''
 as $$
 begin
-  if (select count(*) from public.reviews where user_id = auth.user_id()) > 20000 then
+  if (select count(*) from public.reviews where user_id in (select user_id from added)) > 20000 then
     raise exception 'review limit reached';
   end if;
   return null;
 end $$;
 create trigger reviews_limit after insert on reviews
+  referencing new table as added
   for each statement execute function limit_reviews();
