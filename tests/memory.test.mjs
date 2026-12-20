@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { dailyRatings, dueItems, jstDay, replay, retrievability, TARGET } from "../memory.js";
+import { curve, dailyRatings, dueItems, forecast, jstDay, replay, retrievability, TARGET, unitAverages } from "../memory.js";
 
 const row = (answered_at, correct = true, item_key = "q:aaaa", unit_id = "m1-shape") => ({ item_key, unit_id, correct, answered_at });
 const later = (time, days) => new Date(Date.parse(time) + days * 86400_000).toISOString();
@@ -47,4 +47,31 @@ test("an item answered today leaves today's list, even when answered wrong", () 
   const now = later(start, 30);
   assert.equal(dueItems(replay([row(start, false)]), now).length, 1);
   assert.equal(dueItems(replay([row(start, false), row(now, false)]), now).length, 0);
+});
+
+const mixed = () => replay([row(start, false, "q:bad"), row(start, true, "q:good"), row(later(start, 29), true, "q:fresh", "m1-add")]);
+
+test("forecast: today matches the due list and each later day adds only newly due items", () => {
+  const items = mixed(), now = later(start, 3);
+  const days = forecast(items, now, 30);
+  assert.equal(days.length, 31);
+  assert.equal(days[0].count, dueItems(items, now, Infinity).length);
+  const total = days.reduce((n, d) => n + d.count, 0);
+  const end = Date.parse(`${jstDay(now)}T23:59:59+09:00`) + 30 * 86400_000;
+  assert.equal(total, [...items.values()].filter(i => retrievability(i, end) < TARGET).length);
+});
+
+test("unit bars are the average of their items", () => {
+  const items = mixed(), now = later(start, 40);
+  const shape = unitAverages(items, now).find(u => u.unit_id === "m1-shape");
+  assert.equal(shape.n, 2);
+  assert.equal(shape.r, (retrievability(items.get("q:bad"), now) + retrievability(items.get("q:good"), now)) / 2);
+});
+
+test("the curve starts at the last review and agrees with the calculated chance today", () => {
+  const item = mixed().get("q:good"), now = later(start, 50);
+  const points = curve(item, now);
+  assert.equal(points[0].r, 1);
+  assert.equal(points.length, 65);
+  assert.equal(points[50].r, retrievability(item, now));
 });

@@ -121,3 +121,24 @@ dialog.account .note{color:var(--mute);font-size:.85em}
 .policy h2{margin-top:28px}
 
 .today{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0;padding:12px 14px;border-radius:14px;background:var(--card);color:var(--ink);border:2px solid var(--line)}
+
+.mem h2{margin:28px 0 8px}
+.mem,.cols,.bars{--viz:light-dark(#2a78d6,#3987e5)}
+.cols{display:flex;align-items:flex-end;gap:2px;list-style:none;margin:0;padding:0;max-width:520px}
+.cols li{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:13px}
+.col{width:min(24px,80%);background:var(--viz);border-radius:4px 4px 0 0}
+.bars{list-style:none;margin:0;padding:0}
+.bars.items{padding-inline-start:18px}
+.bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,35%) 3.2em;gap:10px;align-items:center;width:100%;min-height:44px;padding:6px 0;background:none;border:0;border-bottom:1px solid var(--line);text-align:start}
+.bar-row b{text-align:end;font-variant-numeric:tabular-nums}
+.meter{height:10px;background:var(--line)}
+.meter span{display:block;height:100%;background:var(--viz);border-radius:0 4px 4px 0}
+.curve{display:block;width:100%;max-width:520px;margin-top:10px;touch-action:pan-y}
+.curve text{fill:var(--mute);font-size:11px}
+.curve .grid{stroke:var(--line)}
+.curve .target{stroke:var(--mute);stroke-dasharray:4 4}
+.curve polyline{fill:none;stroke:var(--viz);stroke-width:2;stroke-linejoin:round}
+.curve circle{fill:var(--viz);stroke:var(--bg);stroke-width:2}
+.curve .cross{stroke:var(--ink)}
+.readout{margin:4px 0;font-weight:700}
+.mem table{border-collapse:collapse;margin-top:8px}.mem td,.mem th{padding:2px 14px 2px 0;text-align:start}

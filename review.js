@@ -1,5 +1,5 @@
-// "Today's review": turns the answer log into the list of questions that are due. app.js shows it.
-import { dueItems, replay } from "./memory.js";
+// "Today's review" and "My memory": turns the answer log into what is due and how well it is remembered. app.js shows both.
+import { curve, dueItems, forecast, replay, retrievability, unitAverages } from "./memory.js";
 
 const fixed = new Map(); // item_key -> question, for every unit with fixed questions
 let ready = false, latest = 0;
@@ -18,16 +18,27 @@ async function update() {
   if (call !== latest) return; // a newer log arrived meanwhile
   const rows = window.ER_SYNC.history();
   const unit = Object.fromEntries(window.UNITS.map(u => [u.id, u]));
-  // items whose unit or question has since changed cannot be asked, so they are dropped before the limit
-  const due = rows && dueItems(replay(rows), new Date(), Infinity)
-    .map(({ item_key, unit_id }) => {
-      if (!item_key.startsWith("gen:")) return fixed.has(item_key) ? { question: fixed.get(item_key) } : null;
+  if (!rows) { window.ER_REVIEW = { due: null, memory: null }; }
+  else {
+    // items whose unit or question has since changed cannot be asked, so they are left out of everything
+    const items = replay(rows), asks = new Map();
+    for (const [key, { unit_id }] of items) {
       const u = unit[unit_id];
-      return u?.gen && item_key === `gen:${u.id}:${u.gen}` ? { unit: u.id, gen: u.gen } : null;
-    })
-    .filter(Boolean)
-    .slice(0, 10);
-  window.ER_REVIEW = { due };
+      if (!key.startsWith("gen:") && fixed.has(key)) asks.set(key, { question: fixed.get(key) });
+      else if (u?.gen && key === `gen:${u.id}:${u.gen}`) asks.set(key, { unit: u.id, gen: u.gen });
+      else items.delete(key);
+    }
+    const now = new Date();
+    window.ER_REVIEW = {
+      due: dueItems(items, now).map(d => asks.get(d.item_key)),
+      memory: {
+        forecast: forecast(items, now),
+        units: unitAverages(items, now),
+        items: [...items].map(([key, item]) => ({ key, unit_id: item.unit_id, label: asks.get(key).question?.q ?? "Calculation practice", r: retrievability(item, now) })).sort((a, b) => a.r - b.r),
+        curve: key => curve(items.get(key), now),
+      },
+    };
+  }
   document.dispatchEvent(new CustomEvent("er:review"));
 }
 

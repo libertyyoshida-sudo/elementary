@@ -53,3 +53,38 @@ export function dueItems(items, now, limit = 10) {
     .sort((a, b) => a.r - b.r || a.item_key.localeCompare(b.item_key))
     .slice(0, limit);
 }
+
+const DAY = 86400_000;
+
+/** Number of items that become due today and on each of the next `days` Japanese days, if nothing is reviewed */
+export function forecast(items, now, days = 7) {
+  const counted = new Set(dueItems(items, now, Infinity).map(d => d.item_key));
+  const end = Date.parse(`${jstDay(now)}T23:59:59+09:00`);
+  const out = [{ day: jstDay(now), count: counted.size }];
+  for (let i = 1; i <= days; i++) {
+    let count = 0;
+    for (const [key, item] of items)
+      if (!counted.has(key) && retrievability(item, end + i * DAY) < TARGET) { counted.add(key); count++; }
+    out.push({ day: jstDay(end + i * DAY), count });
+  }
+  return out;
+}
+
+/** Average chance of remembering per unit, over the items answered so far, weakest first */
+export function unitAverages(items, now) {
+  const units = new Map();
+  for (const item of items.values()) {
+    const u = units.get(item.unit_id) ?? { unit_id: item.unit_id, sum: 0, n: 0 };
+    u.sum += retrievability(item, now); u.n++;
+    units.set(item.unit_id, u);
+  }
+  return [...units.values()].map(u => ({ unit_id: u.unit_id, r: u.sum / u.n, n: u.n }))
+    .sort((a, b) => a.r - b.r || a.unit_id.localeCompare(b.unit_id));
+}
+
+/** Forgetting curve since the last review, one point per day, at least 30 days and 14 days past now */
+export function curve(item, now) {
+  const last = item.card.last_review.getTime();
+  const length = Math.max(30, Math.floor((new Date(now).getTime() - last) / DAY) + 14);
+  return Array.from({ length: length + 1 }, (_, day) => ({ day, date: jstDay(last + day * DAY), r: retrievability(item, last + day * DAY) }));
+}

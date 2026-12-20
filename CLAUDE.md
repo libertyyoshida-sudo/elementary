@@ -4,7 +4,7 @@
 暗記ではなく「自分で考え、組み立て、話す」ことがゴール。計画と優先順位は docs/ROADMAP.md。
 
 ## 現在の構成（プロトタイプ）
-- `index.html` / `style.css` / `loader.js` / `app.js` / `mascot.js` / `auth.js`（ログイン）/ `sync.js`（解答ログ送信）/ `config.js`（公開URL）/ `vendor/*.js`（Neon SDK・ts-fsrs。手で編集せず `npm run vendor`）/ `memory.js`（記憶の計算、テストは `tests/`）/ `review.js`（今日の復習）。外部サイトの JavaScript は読み込まない：ビルド不要の静的アプリ
+- `index.html` / `style.css` / `loader.js` / `app.js` / `mascot.js` / `auth.js`（ログイン）/ `sync.js`（解答ログ送信）/ `config.js`（公開URL）/ `vendor/*.js`（Neon SDK・ts-fsrs。手で編集せず `npm run vendor`）/ `memory.js`（記憶の計算と「My memory」の値、テストは `tests/`）/ `review.js`（今日の復習）。外部サイトの JavaScript は読み込まない：ビルド不要の静的アプリ
 - `content/units/<id>.json`：1単元1ファイル（形式は `content/schema/unit.schema.json`）。表示順と教科は `content/index.json`。算数は `app.js` の `GEN` で自動出題
 - `mascot.js`：マスコット「Hoot」(SVG、表情 happy/think/cheer/oops)
 - 本番構成へ移行するときも、問題データの形式と Hoot は引き継ぐ
