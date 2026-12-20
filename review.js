@@ -32,6 +32,8 @@ async function update() {
 }
 
 document.addEventListener("er:history", () => update().catch(e => console.warn(e)));
+// logging in or out switches between the account's log and this browser's own
+document.addEventListener("er:data", () => update().catch(e => console.warn(e)));
 // a tab left open overnight gets the new day's list
 document.addEventListener("visibilitychange", () => { if (!document.hidden && window.ER_REVIEW) update().catch(e => console.warn(e)); });
 if (window.ER_SYNC?.history()) update().catch(e => console.warn(e));
