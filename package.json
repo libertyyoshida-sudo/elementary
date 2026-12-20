@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/serve.mjs",
+    "quality": "node scripts/quality.mjs",
     "catalog": "node scripts/build-catalog.mjs",
     "ids": "node scripts/add-question-ids.mjs",
     "coverage": "node scripts/coverage.mjs",
