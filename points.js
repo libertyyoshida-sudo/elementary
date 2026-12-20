@@ -4,6 +4,7 @@ import { jstDay, replay, retrievability, TARGET } from "./memory.js";
 export const GOAL = 10; // answers in a day
 export const XP = { correct: 10, review: 5, goal: 50, streak: 5 };
 export const STREAK_CAP = 7, GEN_DAILY = 20;
+export const COSTUME_XP = [500, 1500, 4000, 10000]; // Hoot gets one more item at each
 export const MASTER_DAYS = 3, MASTER_ANSWERS = 5, MASTER_SHARE = 0.8;
 
 const dayNumber = day => Date.parse(day) / 86400_000; // "2026-12-20" -> whole days since 1970
@@ -85,6 +86,8 @@ export function progress(rows, units, now, carry = null) {
   const count = answered.get(today) ?? 0;
   return {
     xp,
+    costume: COSTUME_XP.filter(at => xp >= at).length,
+    nextCostumeAt: COSTUME_XP.find(at => xp < at) ?? null,
     streak: streak.current,
     restUsed: streak.restUsed,
     today: { answered: count, goal: GOAL, done: count >= GOAL },
@@ -109,11 +112,12 @@ export function carryOver(all, kept, previous = null) {
  * @param {ReturnType<typeof progress> | null} after
  */
 export function newAwards(before, after) {
-  /** @type {{type: "goal"} | {type: "unit", id: string} | {type: "subject", id: string, rank: string}} */
+  /** @type {{type: "goal"} | {type: "costume", level: number} | {type: "unit", id: string} | {type: "subject", id: string, rank: string}} */
   let award;
   const out = /** @type {typeof award[]} */ ([]);
   if (!before || !after) return out;
   if (after.today.done && !before.today.done) out.push({ type: "goal" });
+  if (after.costume > before.costume) out.push({ type: "costume", level: after.costume });
   for (const id of after.masters) if (!before.masters.includes(id)) out.push({ type: "unit", id });
   for (const [id, rank] of Object.entries(after.subjects)) if (before.subjects[id] !== rank) out.push({ type: "subject", id, rank });
   return out;

@@ -187,7 +187,8 @@ function speak(t) {
 
 // ───────── views ─────────
 const line = (k, i) => HOOT_LINES[k][i % HOOT_LINES[k].length];
-const hoot = (mood, text, burst = "") => `<div class="hootrow ${mood}">${mascot(mood)}<p class="bubble">${esc(text)}</p>${burst ? `<span class="burst">${esc(burst)}</span>` : ""}</div>`;
+const costume = () => window.ER_REVIEW?.points?.costume ?? 0;
+const hoot = (mood, text, burst = "") => `<div class="hootrow ${mood}">${mascot(mood, costume())}<p class="bubble">${esc(text)}</p>${burst ? `<span class="burst">${esc(burst)}</span>` : ""}</div>`;
 
 const stars = p => p == null ? "" : `<span class="stars" aria-label="best ${p}%">${"★".repeat(p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0)}${"☆".repeat(3 - (p >= 90 ? 3 : p >= 70 ? 2 : p >= 40 ? 1 : 0))}</span>`;
 
@@ -203,6 +204,7 @@ function todaysGoal() {
     <span class="streak">🔥 <b>${p.streak}</b> day${p.streak === 1 ? "" : "s"} in a row${ja("連続")}</span>
     <span class="xp">⭐ <b>${p.xp.toLocaleString("en-US")}</b> XP</span>
     <small>${p.restUsed ? `Rest ticket used this week.${ja("おやすみ券は今週使いました")}` : `1 rest ticket left this week.${ja("おやすみ券は今週あと1回")}`}</small>
+    ${outfit(p)}
     ${badges(p)}
   </div>`;
 }
@@ -210,6 +212,11 @@ function todaysGoal() {
 // badges: unit master and subject ranks, plus Hoot's one-time celebration
 const MEDAL = { bronze: "🥉", silver: "🥈", gold: "🥇" };
 const isMaster = id => window.ER_REVIEW?.points?.masters.includes(id);
+
+function outfit(p) {
+  const at = p.nextCostumeAt, next = HOOT_COSTUMES[p.costume], ja = t => hints ? ` <small>${t}</small>` : "";
+  return `<span class="outfit">🦉 ${next ? `${next[0]} for Hoot in <b>${(at - p.xp).toLocaleString("en-US")}</b> XP${ja(`あと${(at - p.xp).toLocaleString("en-US")} XPで${next[1]}`)}` : `Hoot has every item!${ja("衣装を全部そろえた")}`}</span>`;
+}
 
 function badges(p) {
   const ja = t => hints ? ` <small>${t}</small>` : "";
@@ -222,11 +229,12 @@ function badges(p) {
 let partyTimer;
 document.addEventListener("er:award", e => {
   const lines = /** @type {CustomEvent} */ (e).detail.map(a => a.type === "goal" ? "Today's goal is done!"
+    : a.type === "costume" ? `Hoot got a new item: ${HOOT_COSTUMES[a.level - 1][0]}!`
     : a.type === "unit" ? `🏅 Unit master: ${UNIT[a.id]?.t ?? a.id}` : `${MEDAL[a.rank]} ${SUB[a.id].t}: ${a.rank} badge!`);
   let box = $(".party");
   if (!box) { box = document.createElement("div"); box.className = "party cheer"; box.setAttribute("role", "status"); document.body.append(box); }
   else lines.unshift(...[...box.querySelectorAll("li")].map(li => li.textContent));
-  box.innerHTML = `${mascot("cheer")}<ul>${lines.map(t => `<li>${esc(t)}</li>`).join("")}</ul><button class="link" data-party aria-label="Close">✕</button>`;
+  box.innerHTML = `${mascot("cheer", costume())}<ul>${lines.map(t => `<li>${esc(t)}</li>`).join("")}</ul><button class="link" data-party aria-label="Close">✕</button>`;
   clearTimeout(partyTimer);
   partyTimer = setTimeout(() => box.remove(), 8000);
 });

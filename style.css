@@ -152,3 +152,4 @@ dialog.account .note{color:var(--mute);font-size:.85em}
 .party .hoot{width:72px}
 .party ul{flex:1;margin:0;padding:0;list-style:none;font-weight:800}
 .party .link{min-width:44px;min-height:44px}
+.outfit{flex-basis:100%}
