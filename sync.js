@@ -4,7 +4,7 @@
 // Without login, answers are kept in this browser only (for today's review) and are never sent.
 (() => {
   const KEY = "er-queue", MAX = 2000, BATCH = 500;
-  const LOCAL = "er-local-log", LOCAL_MAX = 5000;
+  const LOCAL = "er-local-log", CARRY = "er-local-carry", LOCAL_MAX = 5000, LOCAL_KEEP = 4500;
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
   const save = q => { try { localStorage.setItem(KEY, JSON.stringify(q.slice(-MAX))); } catch {} };
 
@@ -127,7 +127,14 @@
     const answered_at = new Date().toISOString();
     if (!userId) {
       adding = adding.then(async () => {
-        write(LOCAL, [...read(LOCAL, []), { unit_id: unitId, item_key: await itemKey(unitId, gen, question), correct, answered_at }].slice(-LOCAL_MAX));
+        let rows = [...read(LOCAL, []), { unit_id: unitId, item_key: await itemKey(unitId, gen, question), correct, answered_at }];
+        if (rows.length > LOCAL_MAX) { // drop a block of old rows, keeping the XP and badges they earned
+          const kept = rows.slice(-LOCAL_KEEP);
+          const { carryOver } = await import("./points.js");
+          write(CARRY, carryOver(rows, kept, read(CARRY, null)));
+          rows = kept;
+        }
+        write(LOCAL, rows);
         changed();
       }).catch(err => console.warn(err));
       return;

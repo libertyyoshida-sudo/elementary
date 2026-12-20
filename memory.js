@@ -29,10 +29,16 @@ export function dailyRatings(rows) {
   }));
 }
 
-/** @returns {Map<string, {unit_id: string, card: import("ts-fsrs").Card}>} by item_key */
-export function replay(rows) {
+/**
+ * @param {(rating: ReturnType<typeof dailyRatings>[number], prior: {unit_id: string, card: import("ts-fsrs").Card} | undefined) => void} [onRating]
+ *   called in time order with the state the item had before that day
+ * @returns {Map<string, {unit_id: string, card: import("ts-fsrs").Card}>} by item_key
+ */
+export function replay(rows, onRating) {
   const items = new Map();
-  for (const { item_key, unit_id, time, remembered } of dailyRatings(rows)) {
+  for (const rating of dailyRatings(rows)) {
+    const { item_key, unit_id, time, remembered } = rating;
+    onRating?.(rating, items.get(item_key));
     const at = new Date(time);
     const card = items.get(item_key)?.card ?? createEmptyCard(at);
     items.set(item_key, { unit_id, card: scheduler.next(card, at, remembered ? Rating.Good : Rating.Again).card });
