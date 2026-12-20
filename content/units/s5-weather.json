@@ -4,6 +4,7 @@
   "s": "science",
   "t": "Weather changes and typhoons",
   "ja": "天気の変化・台風",
+  "status": "unreviewed",
   "words": [
     ["typhoon","台風"],
     ["cloud","雲"],

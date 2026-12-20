@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Area of rectangles",
   "ja": "面積",
+  "status": "unreviewed",
   "gen": "areaRect",
   "words": [
     ["area","面積"],

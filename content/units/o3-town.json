@@ -4,6 +4,7 @@
   "s": "social",
   "t": "My town and maps",
   "ja": "わたしたちのまち・地図",
+  "status": "unreviewed",
   "words": [
     ["map","地図"],
     ["map symbol","地図記号"],

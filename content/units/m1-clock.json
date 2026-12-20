@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Telling time",
   "ja": "とけい",
+  "status": "unreviewed",
   "gen": "clock",
   "words": [
     ["o'clock","〜時"],

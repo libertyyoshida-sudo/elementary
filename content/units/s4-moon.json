@@ -4,6 +4,7 @@
   "s": "science",
   "t": "Moon and stars",
   "ja": "月と星",
+  "status": "unreviewed",
   "words": [
     ["moon","月"],
     ["star","星"],

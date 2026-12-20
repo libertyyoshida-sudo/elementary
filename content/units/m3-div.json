@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Division",
   "ja": "わり算",
+  "status": "unreviewed",
   "gen": "div",
   "words": [
     ["divide","わる"],

@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Long division",
   "ja": "わり算の筆算",
+  "status": "unreviewed",
   "gen": "longdiv",
   "words": [
     ["long division","わり算の筆算"],

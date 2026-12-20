@@ -4,6 +4,7 @@
   "s": "japanese",
   "t": "Subject and predicate",
   "ja": "主語と述語",
+  "status": "unreviewed",
   "words": [
     ["subject","主語"],
     ["predicate","述語"],

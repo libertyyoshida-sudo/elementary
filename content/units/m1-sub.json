@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Subtraction up to 20",
   "ja": "ひき算",
+  "status": "unreviewed",
   "gen": "sub20",
   "words": [
     ["subtract","ひく"],

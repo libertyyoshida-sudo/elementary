@@ -4,6 +4,7 @@
   "s": "science",
   "t": "Series and parallel circuits",
   "ja": "電流のはたらき",
+  "status": "unreviewed",
   "words": [
     ["series circuit","直列つなぎ"],
     ["parallel circuit","へい列つなぎ"],

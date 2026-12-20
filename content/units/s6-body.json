@@ -4,6 +4,7 @@
   "s": "science",
   "t": "The human body",
   "ja": "体のつくりとはたらき",
+  "status": "unreviewed",
   "words": [
     ["lungs","肺"],
     ["heart","心臓"],

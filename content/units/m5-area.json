@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Area of triangles and parallelograms",
   "ja": "三角形・平行四辺形の面積",
+  "status": "unreviewed",
   "gen": "areaTri",
   "words": [
     ["base","底辺"],

@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Length: cm and mm",
   "ja": "長さ（cm・mm・m）",
+  "status": "unreviewed",
   "gen": "length",
   "words": [
     ["centimeter","センチメートル"],

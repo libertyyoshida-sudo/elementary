@@ -4,6 +4,7 @@
   "s": "japanese",
   "t": "Hiragana and katakana",
   "ja": "ひらがな・カタカナ",
+  "status": "unreviewed",
   "words": [
     ["hiragana","ひらがな"],
     ["katakana","カタカナ"],

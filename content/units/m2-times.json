@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Times tables (1–9)",
   "ja": "九九",
+  "status": "unreviewed",
   "gen": "times",
   "words": [
     ["times","かける"],

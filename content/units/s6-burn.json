@@ -4,6 +4,7 @@
   "s": "science",
   "t": "Burning and air",
   "ja": "ものの燃え方",
+  "status": "unreviewed",
   "words": [
     ["oxygen","酸素"],
     ["carbon dioxide","二酸化炭素"],

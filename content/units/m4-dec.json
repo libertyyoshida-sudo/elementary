@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Decimals: add and subtract",
   "ja": "小数のたし算・ひき算",
+  "status": "unreviewed",
   "gen": "decAdd",
   "words": [
     ["decimal","小数"],

@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Addition up to 20",
   "ja": "たし算",
+  "status": "unreviewed",
   "gen": "add20",
   "words": [
     ["add","たす"],

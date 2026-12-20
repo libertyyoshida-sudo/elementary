@@ -4,6 +4,7 @@
   "s": "math",
   "t": "Multiplying and dividing fractions",
   "ja": "分数のかけ算・わり算",
+  "status": "unreviewed",
   "gen": "fracMulDiv",
   "words": [
     ["reciprocal","逆数"],

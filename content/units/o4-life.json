@@ -4,6 +4,7 @@
   "s": "social",
   "t": "Water, waste and disasters",
   "ja": "水・ごみ・自然災害",
+  "status": "unreviewed",
   "words": [
     ["water treatment plant","浄水場"],
     ["dam","ダム"],
