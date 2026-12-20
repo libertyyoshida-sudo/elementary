@@ -4,6 +4,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
+import { formatCatalog } from "./lib/catalog.mjs";
 
 const dir = fileURLToPath(new URL("..", import.meta.url));
 const read = f => fs.readFileSync(dir + f, "utf8");
@@ -40,15 +41,19 @@ const app = read("app.js").replace(/\}\s*$/, ";globalThis.GEN=GEN;globalThis.CH=
 const html = { innerHTML: "" };
 const ctx = {
   console, Math, JSON, Set, Object, Array, String, Number, Date,
-  SUBJECTS: subjects, UNITS: units,
+  SUBJECTS: subjects, UNITS: units.map(u => ({ ...u, nw: u.words.length, n: u.qs?.length ?? 0 })),
   document: { querySelector: s => (s === "#app" ? html : { setAttribute() {}, focus() {} }), addEventListener() {}, querySelectorAll: () => [] },
-  localStorage: { getItem: () => null, setItem() {} }, window: {}, scrollTo() {},
+  localStorage: { getItem: () => null, setItem() {} }, window: { ER_UNITS: { load: async id => units.find(u => u.id === id) } }, scrollTo() {},
 };
 ctx.globalThis = ctx;
 vm.createContext(ctx);
 vm.runInContext(read("mascot.js") + "\n" + app, ctx);
 
 const subj = new Set(subjects.map(s => s.id));
+
+// content/catalog.json is what the app loads first; it must match the unit files
+if (index && files.length === listed.length && fs.existsSync(dir + "content/catalog.json") && read("content/catalog.json") !== formatCatalog(index, units)) errs.push("content/catalog.json is out of date (run npm run catalog)");
+else if (!fs.existsSync(dir + "content/catalog.json")) errs.push("content/catalog.json is missing (run npm run catalog)");
 
 // fixed questions: an id each, never shared (editing a question keeps its id; npm run ids adds missing ones)
 const seenIds = new Map();

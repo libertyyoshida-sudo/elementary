@@ -12,7 +12,7 @@
   // Without one (an older saved mistake), the id is looked up by the wording, and only then worked out from it as before.
   async function itemKey(unitId, gen, question, id) {
     if (gen) return `gen:${unitId}:${gen}`;
-    id ??= window.UNITS?.find(u => u.id === unitId)?.qs?.find(q => q[0] === question)?.[4];
+    if (!id) { await window.ER_UNITS?.load(unitId).catch(() => {}); id = window.UNITS?.find(u => u.id === unitId)?.qs?.find(q => q[0] === question)?.[4]; }
     if (id) return `q:${id}`;
     const hash = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${unitId}\n${question}`)));
     return "q:" + Array.from(hash.slice(0, 8), b => b.toString(16).padStart(2, "0")).join("");
@@ -83,15 +83,17 @@
     const scored = {};
     for (const quiz of quizzes.values()) {
       const id = quiz[0].unit_id, u = unit[id];
-      if (!u || quiz.some(r => r.unit_id !== id) || quiz.length !== (u.gen ? 10 : Math.min(10, u.qs.length))) continue;
+      if (!u || quiz.some(r => r.unit_id !== id) || quiz.length !== (u.gen ? 10 : Math.min(10, u.n))) continue;
       scored[id] = Math.max(scored[id] ?? 0, Math.round(quiz.filter(r => r.correct).length / quiz.length * 100));
     }
 
     // Fixed questions can be rebuilt from their key; random math questions cannot
     const latest = new Map(rows.map(r => [r.item_key, r.correct]));
     const known = new Map();
-    for (const id of new Set([...rows.map(r => r.unit_id), ...read(`er-miss:${userId}`, []).map(m => m.u)]))
+    for (const id of new Set([...rows.map(r => r.unit_id), ...read(`er-miss:${userId}`, []).map(m => m.u)])) {
+      if (unit[id] && !unit[id].gen) await window.ER_UNITS.load(id).catch(e => console.warn(e));
       for (const [q, a, w, x, qid] of (!unit[id]?.gen && unit[id]?.qs) || []) known.set(await itemKey(id, null, q, qid), { q, a, w, x, id: qid, u: id });
+    }
 
     if (window.ER_AUTH.userId() !== userId) return; // logged out meanwhile
     const solved = new Set([...known].filter(([key]) => latest.get(key) === true).map(([, m]) => m.u + m.q));
