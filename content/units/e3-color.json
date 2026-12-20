@@ -15,10 +15,10 @@
     ["heart","ハート"]
   ],
   "qs": [
-    ["What color is a banana?","yellow",["blue","purple","black"],"Bananas are yellow."],
-    ["What number is \"fifteen\"?","15",["50","5","16"],"fif-TEEN = 15. FIF-ty = 50."],
-    ["What number is \"twelve\"?","12",["20","2","11"],"twelve = 12."],
-    ["What is 赤 in English?","red",["pink","orange","brown"],"赤 = red."],
-    ["\"What color do you like?\" Answer:","I like blue.",["I'm blue years old.","It's Monday.","Yes, I do."],"I like + color."]
+    ["What color is a banana?","yellow",["blue","purple","black"],"Bananas are yellow.","66b03aee903b2add"],
+    ["What number is \"fifteen\"?","15",["50","5","16"],"fif-TEEN = 15. FIF-ty = 50.","8bdff7d5c5c6be4f"],
+    ["What number is \"twelve\"?","12",["20","2","11"],"twelve = 12.","e908aeb865adcdff"],
+    ["What is 赤 in English?","red",["pink","orange","brown"],"赤 = red.","f4cf494b066a4174"],
+    ["\"What color do you like?\" Answer:","I like blue.",["I'm blue years old.","It's Monday.","Yes, I do."],"I like + color.","31e65441ef198ff5"]
   ]
 }

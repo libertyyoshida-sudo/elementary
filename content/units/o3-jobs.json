@@ -12,10 +12,10 @@
     ["police","警察"]
   ],
   "qs": [
-    ["In Japan, call ___ for a fire or ambulance.","119",["110","117","911"],"119 = fire and ambulance."],
-    ["In Japan, call ___ for the police.","110",["119","177","999"],"110 = police."],
-    ["A police box in a neighborhood is called a…","koban",["bento","dojo","sento"],"交番 = koban."],
-    ["Why do supermarkets show where food comes from?","So shoppers feel safe buying it.",["To make it heavy.","It is a game.","To hide the price."],"Labels show the origin (産地)."],
-    ["Fire hydrants (消火せん) are used to…","get water to fight fires",["drink water","water plants","wash cars"],"Firefighters connect hoses to them."]
+    ["In Japan, call ___ for a fire or ambulance.","119",["110","117","911"],"119 = fire and ambulance.","86834da98d75f0a9"],
+    ["In Japan, call ___ for the police.","110",["119","177","999"],"110 = police.","c303a7a0a42b8eeb"],
+    ["A police box in a neighborhood is called a…","koban",["bento","dojo","sento"],"交番 = koban.","9a339083b1fff9b9"],
+    ["Why do supermarkets show where food comes from?","So shoppers feel safe buying it.",["To make it heavy.","It is a game.","To hide the price."],"Labels show the origin (産地).","e974d2d620f609cc"],
+    ["Fire hydrants (消火せん) are used to…","get water to fight fires",["drink water","water plants","wash cars"],"Firefighters connect hoses to them.","2e5b2efa670676d4"]
   ]
 }

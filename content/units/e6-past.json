@@ -12,10 +12,10 @@
     ["was","〜だった"]
   ],
   "qs": [
-    ["\"I ___ to the sea last summer.\"","went",["go","going","goes"],"go → went."],
-    ["\"I ___ watermelon.\" (食べた)","ate",["eat","eats","eated"],"eat → ate."],
-    ["\"It ___ fun.\" (楽しかった)","was",["is","were","be"],"is → was."],
-    ["\"I enjoyed fishing.\" means…","釣りを楽しんだ",["釣りをしたい","釣りができる","釣りが好きだ"],"enjoyed = 楽しんだ."],
-    ["Which is the past form of \"see\"?","saw",["seed","seen","sees"],"see → saw."]
+    ["\"I ___ to the sea last summer.\"","went",["go","going","goes"],"go → went.","05af98a7bf27faca"],
+    ["\"I ___ watermelon.\" (食べた)","ate",["eat","eats","eated"],"eat → ate.","4a2cb3e60c89dbb8"],
+    ["\"It ___ fun.\" (楽しかった)","was",["is","were","be"],"is → was.","88288784c10453e7"],
+    ["\"I enjoyed fishing.\" means…","釣りを楽しんだ",["釣りをしたい","釣りができる","釣りが好きだ"],"enjoyed = 楽しんだ.","0311fb5cc8c654f7"],
+    ["Which is the past form of \"see\"?","saw",["seed","seen","sees"],"see → saw.","d0f0f2206f73dadb"]
   ]
 }

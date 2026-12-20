@@ -13,10 +13,10 @@
     ["leaf","は"]
   ],
   "qs": [
-    ["Cherry blossoms bloom in…","spring",["summer","autumn","winter"],"Sakura bloom in spring (March–April)."],
-    ["Leaves turn red and yellow in…","autumn",["spring","summer","winter"],"Momiji in autumn."],
-    ["Which season has snow?","winter",["summer","spring","autumn"],"In many places it snows in winter."],
-    ["What does a morning glory need to grow?","water and sunlight",["candy","darkness","ice"],"Water it every day!"],
-    ["Cicadas sing loudly in…","summer",["winter","spring","autumn"],"Semi sing in summer."]
+    ["Cherry blossoms bloom in…","spring",["summer","autumn","winter"],"Sakura bloom in spring (March–April).","f3a1c484508c3da6"],
+    ["Leaves turn red and yellow in…","autumn",["spring","summer","winter"],"Momiji in autumn.","5a20466b7a8f8937"],
+    ["Which season has snow?","winter",["summer","spring","autumn"],"In many places it snows in winter.","dc7d05e86c833f40"],
+    ["What does a morning glory need to grow?","water and sunlight",["candy","darkness","ice"],"Water it every day!","90268e8323e2df01"],
+    ["Cicadas sing loudly in…","summer",["winter","spring","autumn"],"Semi sing in summer.","00e6c5b9d20d8266"]
   ]
 }

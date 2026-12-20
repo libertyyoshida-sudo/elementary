@@ -10,7 +10,7 @@ async function questions() {
   while (!window.UNITS || !window.ER_SYNC) await new Promise(r => setTimeout(r, 100));
   if (ready) return;
   for (const u of window.UNITS)
-    if (!u.gen) for (const [q, a, w, x] of u.qs) fixed.set(await window.ER_SYNC.itemKey(u.id, null, q), { q, a, w, x, u: u.id });
+    if (!u.gen) for (const [q, a, w, x, id] of u.qs) fixed.set(`q:${id}`, { q, a, w, x, id, u: u.id });
   ready = true;
 }
 

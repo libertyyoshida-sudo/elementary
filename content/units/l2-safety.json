@@ -11,10 +11,10 @@
     ["thank you","ありがとう"]
   ],
   "qs": [
-    ["Red traffic light means…","stop",["go","run","dance"],"Red = stop. Green = go."],
-    ["Where should you cross the road?","at the crosswalk",["between cars","anywhere","on the train tracks"],"Look right, left, and right again."],
-    ["A stranger says \"Come with me.\" You should…","say no and run to a safe adult",["go with them","give your address","get in the car"],"Remember いかのおすし."],
-    ["When you visit a shop for town exploring, first you say…","Hello. May I ask some questions?",["Give me candy.","Goodbye.","Nothing."],"Greet people politely."],
-    ["When you get home, you say…","I'm home! (ただいま)",["Good night.","See you.","Nice to meet you."],"ただいま = I'm home."]
+    ["Red traffic light means…","stop",["go","run","dance"],"Red = stop. Green = go.","7d29474f97469ac1"],
+    ["Where should you cross the road?","at the crosswalk",["between cars","anywhere","on the train tracks"],"Look right, left, and right again.","b57d44a71a2a3f1f"],
+    ["A stranger says \"Come with me.\" You should…","say no and run to a safe adult",["go with them","give your address","get in the car"],"Remember いかのおすし.","40a4196dec44bfa9"],
+    ["When you visit a shop for town exploring, first you say…","Hello. May I ask some questions?",["Give me candy.","Goodbye.","Nothing."],"Greet people politely.","05a3284e91905177"],
+    ["When you get home, you say…","I'm home! (ただいま)",["Good night.","See you.","Nice to meet you."],"ただいま = I'm home.","e52c23951ba376a8"]
   ]
 }

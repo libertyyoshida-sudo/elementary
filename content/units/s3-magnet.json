@@ -12,10 +12,10 @@
     ["conductor","電気を通すもの"]
   ],
   "qs": [
-    ["Which object does a magnet attract?","an iron nail",["a plastic cup","an aluminum can","a wooden pencil"],"Magnets attract iron."],
-    ["N pole and S pole will…","attract each other",["push each other away","do nothing","melt"],"Different poles attract. Same poles repel."],
-    ["N pole and N pole will…","repel (push away)",["attract","stick together","change color"],"Same poles push each other away."],
-    ["Which material lets electricity pass?","metal (copper)",["rubber","paper","glass"],"Metals are conductors."],
-    ["To light a bulb, the circuit must be…","a complete loop",["cut in the middle","made of paper","wet"],"Electricity flows only around a closed loop."]
+    ["Which object does a magnet attract?","an iron nail",["a plastic cup","an aluminum can","a wooden pencil"],"Magnets attract iron.","1274dc90d82f8084"],
+    ["N pole and S pole will…","attract each other",["push each other away","do nothing","melt"],"Different poles attract. Same poles repel.","c6489f8406efda02"],
+    ["N pole and N pole will…","repel (push away)",["attract","stick together","change color"],"Same poles push each other away.","755277b84b100303"],
+    ["Which material lets electricity pass?","metal (copper)",["rubber","paper","glass"],"Metals are conductors.","fb3c2a55b49d10ed"],
+    ["To light a bulb, the circuit must be…","a complete loop",["cut in the middle","made of paper","wet"],"Electricity flows only around a closed loop.","b92a69e4c4aceef8"]
   ]
 }

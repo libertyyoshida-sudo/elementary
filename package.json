@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/serve.mjs",
+    "ids": "node scripts/add-question-ids.mjs",
     "coverage": "node scripts/coverage.mjs",
     "check": "node scripts/check.mjs",
     "typecheck": "tsc -p .",

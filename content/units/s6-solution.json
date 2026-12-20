@@ -13,11 +13,11 @@
     ["fulcrum","支点"]
   ],
   "qs": [
-    ["Acid turns blue litmus paper…","red",["blue","green","white"],"Acid: blue → red. Alkaline: red → blue."],
-    ["Alkaline solutions turn red litmus paper…","blue",["red","yellow","black"],"Ammonia water is alkaline."],
-    ["Salt water is…","neutral",["acidic","alkaline","a gas"],"No change in either litmus paper."],
-    ["Lemon juice and vinegar are…","acidic",["alkaline","neutral","solid"],"They taste sour."],
-    ["The point a lever turns on is the…","fulcrum",["load","effort","handle"],"支点 = fulcrum."],
-    ["A lever balances when weight × distance is…","equal on both sides",["zero","bigger on the left","not important"],"Left weight×distance = right weight×distance."]
+    ["Acid turns blue litmus paper…","red",["blue","green","white"],"Acid: blue → red. Alkaline: red → blue.","c3d0ac7255611598"],
+    ["Alkaline solutions turn red litmus paper…","blue",["red","yellow","black"],"Ammonia water is alkaline.","a76bb25c4af45317"],
+    ["Salt water is…","neutral",["acidic","alkaline","a gas"],"No change in either litmus paper.","2ebb703cd9af7ba9"],
+    ["Lemon juice and vinegar are…","acidic",["alkaline","neutral","solid"],"They taste sour.","080066709277a08c"],
+    ["The point a lever turns on is the…","fulcrum",["load","effort","handle"],"支点 = fulcrum.","fa1838a61e32a163"],
+    ["A lever balances when weight × distance is…","equal on both sides",["zero","bigger on the left","not important"],"Left weight×distance = right weight×distance.","77831d9dc4f798b8"]
   ]
 }

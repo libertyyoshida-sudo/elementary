@@ -11,6 +11,7 @@
 
 ## コマンド
 - `npm run check`：スキーマ検証＋データとジェネレータの自己チェック（失敗だけ表示）。変更のたびに必ず通す
+- `npm run ids`：新しい固定問題に、変わらない ID を付ける（問題文を直しても学習履歴が切れない）。ID は直さない
 - `npm run coverage`：`content/curriculum.json`（小1〜中3の単元一覧）に対する、単元ファイルの有無（教科×学年）
 - `npm run typecheck`：tsc で JS を型チェック。`npm test` で両方。CI でも同じものが走る
 - 画面確認：`npm start` → http://localhost:3000/（`file://` では JSON を読めない）

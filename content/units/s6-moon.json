@@ -12,10 +12,10 @@
     ["earthquake","地震"]
   ],
   "qs": [
-    ["The moon shines because it…","reflects sunlight",["burns","has lights","is a star"],"The moon has no light of its own."],
-    ["When the moon is on the same side as the sun, we see…","a new moon",["a full moon","a half moon","two moons"],"The lit side faces away from us."],
-    ["Layers of sand, mud and gravel are called…","strata (地層)",["fossils","lava","roots"],"They form in water over a long time."],
-    ["Remains of ancient life in rocks are…","fossils",["crystals","magnets","batteries"],"化石 = fossils."],
-    ["Volcanoes and earthquakes can change the…","shape of the land",["color of the sky forever","length of a year","number of stars"],"They create mountains and faults."]
+    ["The moon shines because it…","reflects sunlight",["burns","has lights","is a star"],"The moon has no light of its own.","7c91e98c6983391f"],
+    ["When the moon is on the same side as the sun, we see…","a new moon",["a full moon","a half moon","two moons"],"The lit side faces away from us.","dcf0f43f8adf75a0"],
+    ["Layers of sand, mud and gravel are called…","strata (地層)",["fossils","lava","roots"],"They form in water over a long time.","8dd9c74515b7cc7b"],
+    ["Remains of ancient life in rocks are…","fossils",["crystals","magnets","batteries"],"化石 = fossils.","9764ff974f36ff9d"],
+    ["Volcanoes and earthquakes can change the…","shape of the land",["color of the sky forever","length of a year","number of stars"],"They create mountains and faults.","992804ebd48cfe7e"]
   ]
 }

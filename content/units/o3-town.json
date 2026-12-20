@@ -11,11 +11,11 @@
     ["compass","方位じしん"]
   ],
   "qs": [
-    ["On most maps, the top is…","north",["south","east","west"],"North is up."],
-    ["The four directions are north, south, east and…","west",["up","right","center"],"東西南北."],
-    ["The map symbol 〒 means…","post office",["school","hospital","temple"],"〒 = 郵便局."],
-    ["The map symbol 卍 in Japan means…","temple",["shrine","school","factory"],"卍 = 寺 (Buddhist temple)."],
-    ["The map symbol ⛩ (torii) means…","shrine",["temple","park","station"],"Shinto shrine = 神社."],
-    ["The map symbol 文 means…","school",["library","city hall","police box"],"文 = 学校 (elementary/junior high)."]
+    ["On most maps, the top is…","north",["south","east","west"],"North is up.","d1c8d5646bf015e0"],
+    ["The four directions are north, south, east and…","west",["up","right","center"],"東西南北.","beacdd90500ed76a"],
+    ["The map symbol 〒 means…","post office",["school","hospital","temple"],"〒 = 郵便局.","a6f14ad79deae904"],
+    ["The map symbol 卍 in Japan means…","temple",["shrine","school","factory"],"卍 = 寺 (Buddhist temple).","0ac6fa8324478e58"],
+    ["The map symbol ⛩ (torii) means…","shrine",["temple","park","station"],"Shinto shrine = 神社.","69e554e8ac914cae"],
+    ["The map symbol 文 means…","school",["library","city hall","police box"],"文 = 学校 (elementary/junior high).","9ada4084aedea1db"]
   ]
 }

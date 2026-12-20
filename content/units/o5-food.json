@@ -11,10 +11,10 @@
     ["self-sufficiency rate","食料自給率"]
   ],
   "qs": [
-    ["Which prefecture grows the most rice?","Niigata",["Okinawa","Tokyo","Kagawa"],"Niigata is famous for rice."],
-    ["Japan's food self-sufficiency rate (calories) is about…","38%",["90%","10%","100%"],"Japan imports much of its food."],
-    ["Raising fish from eggs and releasing them is…","stock enhancement (さいばい漁業)",["deep-sea fishing","rice farming","recycling"],"Cultivating young fish to release into the sea."],
-    ["Raising fish in nets until they are sold is…","aquaculture (養しょく業)",["hunting","mining","forestry"],"For example, yellowtail or oysters."],
-    ["Food miles means…","the distance food travels",["the price of food","how tasty food is","how heavy food is"],"Eating local can lower food miles."]
+    ["Which prefecture grows the most rice?","Niigata",["Okinawa","Tokyo","Kagawa"],"Niigata is famous for rice.","e0dc24aaa4315d2c"],
+    ["Japan's food self-sufficiency rate (calories) is about…","38%",["90%","10%","100%"],"Japan imports much of its food.","6ff3ba1cee74dc4a"],
+    ["Raising fish from eggs and releasing them is…","stock enhancement (さいばい漁業)",["deep-sea fishing","rice farming","recycling"],"Cultivating young fish to release into the sea.","15c5f21abfaf0a37"],
+    ["Raising fish in nets until they are sold is…","aquaculture (養しょく業)",["hunting","mining","forestry"],"For example, yellowtail or oysters.","ae51dc6cb4a1f93d"],
+    ["Food miles means…","the distance food travels",["the price of food","how tasty food is","how heavy food is"],"Eating local can lower food miles.","61eb89bd0452d789"]
   ]
 }

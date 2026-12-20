@@ -12,10 +12,10 @@
     ["evacuation","ひなん"]
   ],
   "qs": [
-    ["Water is cleaned to drink at a…","water treatment plant",["dam","fire station","factory"],"浄水場."],
-    ["Forests are called 'green dams' because they…","store rainwater",["are green","make electricity","stop people"],"Forest soil holds water like a dam."],
-    ["The 3Rs are reduce, reuse and…","recycle",["replace","remove","return"],"Cut waste, use again, make into new things."],
-    ["Where should you go when there is a big disaster?","an evacuation site",["the beach","a tall tree","under a car"],"避難場所 decided by your town."],
-    ["After a big earthquake near the sea, beware of…","a tsunami",["a typhoon","snow","pollen"],"Go to high ground quickly."]
+    ["Water is cleaned to drink at a…","water treatment plant",["dam","fire station","factory"],"浄水場.","bc6a1c18b7af1ecd"],
+    ["Forests are called 'green dams' because they…","store rainwater",["are green","make electricity","stop people"],"Forest soil holds water like a dam.","f70bc535bd5cd713"],
+    ["The 3Rs are reduce, reuse and…","recycle",["replace","remove","return"],"Cut waste, use again, make into new things.","fef474d45c2c04c7"],
+    ["Where should you go when there is a big disaster?","an evacuation site",["the beach","a tall tree","under a car"],"避難場所 decided by your town.","eec2a25abbbf2a3d"],
+    ["After a big earthquake near the sea, beware of…","a tsunami",["a typhoon","snow","pollen"],"Go to high ground quickly.","d69f1dc6825178e6"]
   ]
 }

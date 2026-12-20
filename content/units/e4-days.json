@@ -16,10 +16,10 @@
     ["sunny","晴れ"]
   ],
   "qs": [
-    ["What day comes after Tuesday?","Wednesday",["Monday","Thursday","Sunday"],"Mon, Tue, Wed…"],
-    ["土曜日 in English is…","Saturday",["Sunday","Friday","Thursday"],"土曜日 = Saturday."],
-    ["\"What time is it?\" — \"It's 7:30.\" means…","seven thirty",["seventeen thirty","three seventy","seven thirteen"],"7:30 = seven thirty."],
-    ["\"How's the weather?\" It's raining. You say…","It's rainy.",["It's Monday.","It's red.","I'm rainy."],"It's sunny / cloudy / rainy / snowy."],
-    ["How many days are in a week?","seven",["five","ten","twelve"],"7 days a week."]
+    ["What day comes after Tuesday?","Wednesday",["Monday","Thursday","Sunday"],"Mon, Tue, Wed…","4a02e76d48876967"],
+    ["土曜日 in English is…","Saturday",["Sunday","Friday","Thursday"],"土曜日 = Saturday.","4c00a3b67e69bddf"],
+    ["\"What time is it?\" — \"It's 7:30.\" means…","seven thirty",["seventeen thirty","three seventy","seven thirteen"],"7:30 = seven thirty.","9bad72f337b67a06"],
+    ["\"How's the weather?\" It's raining. You say…","It's rainy.",["It's Monday.","It's red.","I'm rainy."],"It's sunny / cloudy / rainy / snowy.","26839fb2ba060239"],
+    ["How many days are in a week?","seven",["five","ten","twelve"],"7 days a week.","ebf62ce957a17d7a"]
   ]
 }

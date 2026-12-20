@@ -8,8 +8,12 @@
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
   const save = q => { try { localStorage.setItem(KEY, JSON.stringify(q.slice(-MAX))); } catch {} };
 
-  async function itemKey(unitId, gen, question) {
+  // A fixed question is named by its id in the unit file, which stays when the wording is edited.
+  // Without one (an older saved mistake), the id is looked up by the wording, and only then worked out from it as before.
+  async function itemKey(unitId, gen, question, id) {
     if (gen) return `gen:${unitId}:${gen}`;
+    id ??= window.UNITS?.find(u => u.id === unitId)?.qs?.find(q => q[0] === question)?.[4];
+    if (id) return `q:${id}`;
     const hash = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${unitId}\n${question}`)));
     return "q:" + Array.from(hash.slice(0, 8), b => b.toString(16).padStart(2, "0")).join("");
   }
@@ -87,7 +91,7 @@
     const latest = new Map(rows.map(r => [r.item_key, r.correct]));
     const known = new Map();
     for (const id of new Set([...rows.map(r => r.unit_id), ...read(`er-miss:${userId}`, []).map(m => m.u)]))
-      for (const [q, a, w, x] of (!unit[id]?.gen && unit[id]?.qs) || []) known.set(await itemKey(id, null, q), { q, a, w, x, u: id });
+      for (const [q, a, w, x, qid] of (!unit[id]?.gen && unit[id]?.qs) || []) known.set(await itemKey(id, null, q, qid), { q, a, w, x, id: qid, u: id });
 
     if (window.ER_AUTH.userId() !== userId) return; // logged out meanwhile
     const solved = new Set([...known].filter(([key]) => latest.get(key) === true).map(([, m]) => m.u + m.q));
@@ -123,11 +127,11 @@
   document.addEventListener("er:quizstart", () => { quizId = null; });
   document.addEventListener("er:answer", e => {
     const userId = window.ER_AUTH.userId();
-    const { unitId, gen, question, correct } = /** @type {CustomEvent} */ (e).detail;
+    const { unitId, gen, question, id, correct } = /** @type {CustomEvent} */ (e).detail;
     const answered_at = new Date().toISOString();
     if (!userId) {
       adding = adding.then(async () => {
-        let rows = [...read(LOCAL, []), { unit_id: unitId, item_key: await itemKey(unitId, gen, question), correct, answered_at }];
+        let rows = [...read(LOCAL, []), { unit_id: unitId, item_key: await itemKey(unitId, gen, question, id), correct, answered_at }];
         if (rows.length > LOCAL_MAX) { // drop a block of old rows, keeping the XP and badges they earned
           const kept = rows.slice(-LOCAL_KEEP);
           const { carryOver } = await import("./points.js");
@@ -141,7 +145,7 @@
     }
     const row = { id: crypto.randomUUID(), user_id: userId, quiz_id: quizId ??= crypto.randomUUID(), unit_id: unitId, correct, answered_at };
     adding = adding.then(async () => {
-      const full = { ...row, item_key: await itemKey(unitId, gen, question) };
+      const full = { ...row, item_key: await itemKey(unitId, gen, question, id) };
       save([...load(), full]);
       added.push(full);
       changed();

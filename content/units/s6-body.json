@@ -13,11 +13,11 @@
     ["liver","かん臓"]
   ],
   "qs": [
-    ["Which organ takes in oxygen from the air?","the lungs",["the stomach","the liver","the kidneys"],"Lungs exchange oxygen and CO₂."],
-    ["Which organ pumps blood around the body?","the heart",["the lungs","the brain","the stomach"],"The heart is a pump."],
-    ["Most nutrients are absorbed in the…","small intestine",["mouth","large intestine","esophagus"],"Villi in the small intestine absorb nutrients."],
-    ["Saliva changes starch into…","sugar",["protein","fat","water"],"Saliva digests starch."],
-    ["Which organ cleans the blood and makes urine?","the kidneys",["the heart","the lungs","the liver"],"Kidneys filter waste."],
-    ["Which organ stores nutrients?","the liver",["the kidneys","the stomach","the heart"],"The liver stores and changes nutrients."]
+    ["Which organ takes in oxygen from the air?","the lungs",["the stomach","the liver","the kidneys"],"Lungs exchange oxygen and CO₂.","51f64861f4c88394"],
+    ["Which organ pumps blood around the body?","the heart",["the lungs","the brain","the stomach"],"The heart is a pump.","3b5d77fd9eb1a7cb"],
+    ["Most nutrients are absorbed in the…","small intestine",["mouth","large intestine","esophagus"],"Villi in the small intestine absorb nutrients.","442055dbadaecb5d"],
+    ["Saliva changes starch into…","sugar",["protein","fat","water"],"Saliva digests starch.","6a3d4e605a1153ae"],
+    ["Which organ cleans the blood and makes urine?","the kidneys",["the heart","the lungs","the liver"],"Kidneys filter waste.","dc38dbf8929c34bc"],
+    ["Which organ stores nutrients?","the liver",["the kidneys","the stomach","the heart"],"The liver stores and changes nutrients.","3f4f99c3c0d46ac0"]
   ]
 }

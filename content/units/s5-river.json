@@ -11,9 +11,9 @@
     ["river","川"]
   ],
   "qs": [
-    ["Water wearing away land is called…","erosion",["deposition","evaporation","germination"],"しん食 = erosion."],
-    ["Water dropping sand and rocks is called…","deposition",["erosion","transport","melting"],"たい積 = deposition."],
-    ["At a river bend, the outside flow is…","faster and deeper",["slower and shallower","frozen","stopped"],"The outside bend is eroded more."],
-    ["Stones near the river mouth are…","small and round",["big and sharp","square","the same as in the mountains"],"They roll and break on the way down."]
+    ["Water wearing away land is called…","erosion",["deposition","evaporation","germination"],"しん食 = erosion.","adc2ad87c4715e97"],
+    ["Water dropping sand and rocks is called…","deposition",["erosion","transport","melting"],"たい積 = deposition.","6baa894b27c8af87"],
+    ["At a river bend, the outside flow is…","faster and deeper",["slower and shallower","frozen","stopped"],"The outside bend is eroded more.","156121246459c32a"],
+    ["Stones near the river mouth are…","small and round",["big and sharp","square","the same as in the mountains"],"They roll and break on the way down.","3e44c3612844dc4f"]
   ]
 }

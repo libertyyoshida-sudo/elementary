@@ -12,6 +12,6 @@ For each unit you are given:
 3. Include at least two "why" or "how" questions, not only facts to memorize.
 4. Add 8 or more key words as [English, Japanese] pairs (for Japan-specific terms, the usual English and a short explanation), and the Japanese unit name in `ja`.
 5. Use only facts found in Japanese textbooks for that grade. If you are not sure of a fact, leave the question out.
-6. Run `npm run check` and fix only what fails.
+6. Run `npm run ids` (gives each new question an id that never changes), then `npm run check`, and fix only what fails.
 
 Reply with the unit ids you added and anything you left out because you were unsure. Nothing else.

@@ -13,10 +13,10 @@
     ["hungry","おなかがすいた"]
   ],
   "qs": [
-    ["Someone says \"How are you?\" You can say…","I'm good, thank you.",["I'm ten.","My name is Ken.","It's blue."],"Answer with how you feel."],
-    ["Which word means おなかがすいた?","hungry",["happy","sleepy","angry"],"I'm hungry."],
-    ["In the morning you say…","Good morning.",["Good night.","Good evening.","Goodbye."],"Good morning!"],
-    ["\"Nice to meet you.\" The answer is…","Nice to meet you, too.",["See you.","I'm sorry.","You're welcome."],"Say 'too' at the end."],
-    ["\"Thank you.\" The answer is…","You're welcome.",["Me too.","Good night.","I'm fine."],"どういたしまして."]
+    ["Someone says \"How are you?\" You can say…","I'm good, thank you.",["I'm ten.","My name is Ken.","It's blue."],"Answer with how you feel.","8ed398eed84fd34d"],
+    ["Which word means おなかがすいた?","hungry",["happy","sleepy","angry"],"I'm hungry.","5b1fec59b265626f"],
+    ["In the morning you say…","Good morning.",["Good night.","Good evening.","Goodbye."],"Good morning!","b3b8612425c2d882"],
+    ["\"Nice to meet you.\" The answer is…","Nice to meet you, too.",["See you.","I'm sorry.","You're welcome."],"Say 'too' at the end.","912da58b3284786a"],
+    ["\"Thank you.\" The answer is…","You're welcome.",["Me too.","Good night.","I'm fine."],"どういたしまして.","215e4cb702fb2a0c"]
   ]
 }

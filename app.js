@@ -168,7 +168,7 @@ function questionsFor(u, n = QN) {
     for (let i = 0; i < 60 && out.length < n; i++) { const q = GEN[u.gen](); const k = q.q + q.a; if (!seen.has(k)) { seen.add(k); out.push({ ...q, u: u.id }); } }
     return out;
   }
-  return shuffle(u.qs).slice(0, n).map(([q, a, w, x]) => ({ q, a, w, x, u: u.id }));
+  return shuffle(u.qs).slice(0, n).map(([q, a, w, x, id]) => ({ q, a, w, x, id, u: u.id }));
 }
 const fillW = q => { const w = [...new Set(q.w.filter(x => x !== q.a))]; for (let k = 2; w.length < 3; k++) { const c = /\//.test(q.a) ? q.a.replace(/\d+$/, m => +m + k) : `${k}/${k + 1}`; if (c !== q.a && !w.includes(c)) w.push(c); } return w; };
 const choices = q => shuffle([q.a, ...fillW(q).slice(0, 3)]);
@@ -412,9 +412,9 @@ function render() {
 function answer(i) {
   const z = S.quiz; if (z.picked != null) return;
   const q = z.qs[z.i]; z.picked = i;
-  document.dispatchEvent(new CustomEvent("er:answer", { detail: { unitId: q.u, gen: UNIT[q.u].gen, question: q.q, correct: q.c[i] === q.a } }));
+  document.dispatchEvent(new CustomEvent("er:answer", { detail: { unitId: q.u, gen: UNIT[q.u].gen, question: q.q, id: q.id, correct: q.c[i] === q.a } }));
   if (q.c[i] === q.a) { z.score++; miss = miss.filter(m => m.q + m.a !== q.q + q.a); }
-  else { z.wrong.push(q); if (!miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
+  else { z.wrong.push(q); if (!miss.some(m => m.q + m.a === q.q + q.a)) miss.push({ q: q.q, a: q.a, w: q.w, x: q.x, id: q.id, u: q.u, svg: q.svg }); miss = miss.slice(-100); }
   store.set(recordKey("er-miss"), miss);
   render();
 }
