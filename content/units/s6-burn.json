@@ -4,17 +4,42 @@
   "s": "science",
   "t": "Burning and air",
   "ja": "ものの燃え方",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["oxygen","酸素"],
     ["carbon dioxide","二酸化炭素"],
     ["nitrogen","ちっ素"],
-    ["limewater","石灰水"]
+    ["limewater","石灰水"],
+    ["air","空気"],
+    ["burn","燃える"],
+    ["gas jar","集気びん（ものを燃やす実験に使うガラスのびん）"],
+    ["gas detector tube","気体検知管（空気中の気体の量を調べる道具）"],
+    ["ventilation","換気（空気を入れかえること）"],
+    ["burning incense stick","火のついた線香（酸素の確認に使う）"],
+    ["cloudy","白くにごる"],
+    ["exhaled air","はいた空気"],
+    ["fair test","公正な実験（条件をそろえる）"]
   ],
   "qs": [
     ["Things need ___ to burn.","oxygen",["nitrogen","carbon dioxide","water"],"Burning uses oxygen.","4d85be2ba024c5fa"],
     ["About 78% of air is…","nitrogen",["oxygen","carbon dioxide","hydrogen"],"Air: nitrogen 78%, oxygen 21%.","50b4201ea12f6295"],
     ["After a candle, wood or paper burns, the air has more…","carbon dioxide",["oxygen","nitrogen only","water only"],"Burning things that contain carbon makes carbon dioxide.","0b6be5d4af75e179"],
-    ["Limewater turns cloudy with…","carbon dioxide",["oxygen","nitrogen","salt"],"This is how we test for CO₂.","cf6c2050185563fe"]
+    ["Limewater turns cloudy with…","carbon dioxide",["oxygen","nitrogen","salt"],"This is how we test for CO₂.","cf6c2050185563fe"],
+    ["Air is mostly a mixture of which two gases?","nitrogen and oxygen",["carbon dioxide and hydrogen","oxygen and carbon dioxide","nitrogen and carbon dioxide"],"Nitrogen is about 78% and oxygen is about 21% of air.","1799244ae4e1e57e"],
+    ["Which of these gases is the smallest part of the air?","carbon dioxide",["oxygen","nitrogen","water vapor"],"Carbon dioxide is only about 0.04% of the air.","78523182b7d0115e"],
+    ["How can you test whether a gas is oxygen?","put a burning incense stick (火のついた線香) into it and see if it burns more brightly",["pour limewater into it and see if it turns cloudy","feel whether the gas is warm","check whether the gas has a strong smell"],"Oxygen makes a burning incense stick burn more brightly, so that is the test.","de17e98f54c21333"],
+    ["Why does a candle go out in a closed glass jar?","because the oxygen in the jar is used up",["because nitrogen puts out the flame","because the jar becomes too cold","because the wax turns into water only"],"Burning uses oxygen, so when the oxygen runs out, the flame goes out.","26bc823417ab0458"],
+    ["Why does a fire need air to keep burning?","because the oxygen in the air is needed for burning",["because air cools the fire down","because air adds nitrogen to the fire","because air makes the fuel wet"],"Burning uses oxygen from the air, so a fire needs a supply of air.","4027262b745cb4fc"],
+    ["What is a gas detector tube (気体検知管) used for?","measuring how much of a gas is in the air",["making limewater cloudy","heating a candle","filtering sand from water"],"A gas detector tube changes color to show how much of a gas is in the air.","3da32ced0e697de8"],
+    ["Why does breathed-out air make limewater cloudy?","because it has more carbon dioxide than the air",["because it has more oxygen than the air","because it is warmer than the air","because it has more nitrogen than the air"],"Breathed-out air contains more carbon dioxide, which turns limewater cloudy.","088677229e4858b8"],
+    ["Why should we open a window when we use a gas stove indoors?","to bring in fresh air with oxygen",["to make the flame go out","to remove nitrogen from the room","to cool the stove down"],"Burning uses oxygen, so fresh air (ventilation) is needed for the flame.","c4edb1bf85c674e1"],
+    ["When a candle burns in a closed jar, what happens to the carbon dioxide in the jar?","it increases",["it decreases to zero","it stays exactly the same","it turns into oxygen"],"Burning makes carbon dioxide, so the amount in the jar goes up.","d6036bbf317244c9"],
+    ["Which bottle with a lid do we use to burn a candle in a closed space?","a gas jar (集気びん)",["a beaker","a test tube","a measuring cylinder"],"A gas jar is the bottle used to hold gas in burning experiments.","79b4856f311f7a1c"],
+    ["Which gas increases in the air when we burn fuels such as gas and oil?","carbon dioxide",["oxygen","nitrogen","hydrogen"],"Burning fuels makes carbon dioxide, which goes into the air.","f0bf370d08e5f5a2"],
+    ["After a candle burns in a closed jar, which gas stays about the same?","nitrogen",["oxygen","carbon dioxide","hydrogen"],"Nitrogen does not burn or get used up, so its amount stays about the same.","d0097bac2f4002a5"],
+    ["After a candle burns in a closed jar, what happens to the amount of oxygen?","it gets smaller",["it gets bigger","it stays exactly the same","it turns into nitrogen"],"Burning uses oxygen, so less oxygen is left in the jar.","81f5a147d0bdcb8a"],
+    ["In burning tests with different jars, why must the candles be the same size?","so the results can be compared fairly",["so the candles burn faster","so the jars get hotter","so more nitrogen is made"],"Using the same size keeps the test a fair test.","2d02107c443292dd"],
+    ["Which gas does NOT make limewater cloudy?","oxygen",["carbon dioxide","exhaled air","the air after a candle burns in a closed jar"],"Only carbon dioxide makes limewater cloudy; oxygen does not.","a6944804377a95b0"],
+    ["When something burns, what is released as well as new gases?","heat and light",["sound only","salt","nothing at all"],"Burning gives out heat and light, as a candle or a fire does.","1fafe3c5b9022cd2"]
   ]
 }
