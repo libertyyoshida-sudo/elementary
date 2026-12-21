@@ -1,0 +1,43 @@
+{
+  "id": "j5-origin",
+  "g": 5,
+  "s": "japanese",
+  "t": "How kanji are made (six types)",
+  "ja": "漢字の成り立ち",
+  "status": "beta",
+  "words": [
+    ["pictograph (picture of a thing)","象形"],
+    ["indicative (idea shown with a mark)","指事"],
+    ["compound ideas (two kanji joined)","会意"],
+    ["sound and meaning combined","形声"],
+    ["radical (part that shows meaning)","部首"],
+    ["sound part","音を表す部分"],
+    ["mountain","山"],
+    ["above, top","上"],
+    ["sun and moon, bright","明"],
+    ["metal","銅"]
+  ],
+  "qs": [
+    ["What type of kanji is 「山」(mountain)?","象形 (pictograph)",["指事 (indicative)","会意 (compound ideas)","形声 (sound and meaning)"],"山 was made by drawing the shape of a mountain.","e056dac79e391c41"],
+    ["What type of kanji is 「上」(above)?","指事 (indicative)",["象形 (pictograph)","会意 (compound ideas)","形声 (sound and meaning)"],"上 uses a short line above a base line to show the idea of 'above'.","5d6acf232231b13a"],
+    ["What type of kanji is 「休」(rest)?","会意 (compound ideas)",["象形 (pictograph)","指事 (indicative)","形声 (sound and meaning)"],"休 joins 人 (a person) and 木 (a tree), showing a person resting by a tree.","38bae86b88b0056e"],
+    ["What type of kanji is 「銅」(copper)?","形声 (sound and meaning)",["象形 (pictograph)","会意 (compound ideas)","指事 (indicative)"],"銅 has a meaning part 金 (metal) and a sound part 同 (どう).","61b847d9faaa75a8"],
+    ["In 「銅」, which part shows the meaning (metal)?","金",["同","日","木"],"金 means metal, so it tells you the kanji is about metal.","63371342f2934d7d"],
+    ["In 「銅」, which part gives the sound (どう)?","同",["金","日","木"],"同 gives the sound どう, which is the reading of 銅 in the sound part.","9b39264f7a7dd2bb"],
+    ["What type of kanji is 「林」(forest, small)?","会意 (compound ideas)",["象形 (pictograph)","指事 (indicative)","形声 (sound and meaning)"],"林 joins two 木 (trees) to make the idea of a small forest.","cecee34748243322"],
+    ["What type of kanji is 「本」(origin, base)?","指事 (indicative)",["象形 (pictograph)","会意 (compound ideas)","形声 (sound and meaning)"],"本 is a tree (木) with a mark at its root to show the base.","c9225ab49a656e45"],
+    ["Which kanji has 艹 (plant) as its meaning part and 化 as its sound part?","花",["化","明","休"],"花 has the plant radical 艹 as its meaning part, and 化 as its sound part.","2ba92e29ba0e6b1f"],
+    ["Which two parts make up 「明」(bright)?","日 and 月",["木 and 月","日 and 目","月 and 目"],"明 joins 日 (sun) and 月 (moon) to show brightness.","dfd3896686bec731"],
+    ["What type of kanji is 「森」(a forest)?","会意 (compound ideas)",["象形 (pictograph)","形声 (sound and meaning)","指事 (indicative)"],"森 joins three 木 (trees) to show a forest.","3a17b9412654c3c2"],
+    ["Why is 「森」 a 会意 kanji?","Because three 木 (trees) are joined to show a forest.",["Because it draws the shape of a forest.","Because it has a sound part 木.","Because a line marks the top of the forest."],"会意 kanji join two or more kanji to make a new idea.","7087aa7bf836e74c"],
+    ["What type of kanji is 「川」(river)?","象形 (pictograph)",["指事 (indicative)","会意 (compound ideas)","形声 (sound and meaning)"],"川 was made by drawing the lines of flowing water.","c71738a933ebf450"],
+    ["Which kanji has 日 (sun or day) as its meaning part and 青 as its sound part?","晴",["青","月","水"],"晴 uses 日 to show weather and sun, and 青 gives the sound せい.","7a272f35e2270eef"],
+    ["Why is 「銅」 a 形声 kanji and not a 象形 kanji?","Because one part shows the meaning and the other part gives the sound.",["Because it is a picture of copper.","Because it is made of two trees.","Because it is only a symbol with one line."],"形声 kanji have a meaning part and a sound part, so 銅 is a 形声 kanji.","8240cc094e56ab55"],
+    ["How does 指事 differ from 象形?","指事 uses a mark or sign for an idea, while 象形 draws the shape of a thing.",["指事 draws the shape of a thing, and 象形 uses a mark.","Both only show sounds.","Both always join two kanji together."],"象形 are pictures of things, and 指事 are marks that show ideas like 上 and 下.","42fc758042008b1c"],
+    ["What does 象形 mean?","Drawing the shape of a thing.",["Showing an idea with a mark.","Joining two meanings together.","Adding a sound part to a meaning part."],"象形 means that the kanji is a drawing of the thing it names.","1963f2993fec4d0d"],
+    ["What does 指事 mean?","Using a mark or sign to show an idea.",["Drawing a picture of the thing.","Joining two kanji to make a new meaning.","Adding a sound part to a meaning part."],"指事 kanji show an idea with a mark, such as a line above a base line for 上.","76079b39f71d8262"],
+    ["What does 会意 mean?","Joining two or more kanji to make a new meaning.",["Drawing a picture of the thing.","Using a mark to show an idea.","Combining a meaning part and a sound part."],"会意 kanji join parts that each have meaning, such as 休 (人 + 木).","e92d28a8bc53d152"],
+    ["How does 「上」 show the idea of 'above'?","A short line is placed above a base line.",["A picture of a hand is drawn.","Two trees stand side by side.","A sound part and a meaning part are joined."],"上 is a 指事 kanji: a mark above a base line shows 'above'.","f8420cf2549447be"],
+    ["Why are 象形 kanji easy to understand at first?","Because they look like a picture of the thing they mean.",["Because they have no strokes.","Because they are only used in English.","Because they always have a sound part."],"A 象形 kanji looks like the thing it names, so it is easy to remember.","f13c8b7f96a727b6"]
+  ]
+}

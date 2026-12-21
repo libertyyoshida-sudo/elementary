@@ -1,0 +1,42 @@
+{
+  "id": "j6-classic",
+  "g": 6,
+  "s": "japanese",
+  "t": "Classic texts and kanbun",
+  "ja": "古典・漢文",
+  "status": "beta",
+  "words": [
+    ["classical text","古典"],
+    ["classical Chinese (kanbun)","漢文"],
+    ["The Tale of the Heike","平家物語"],
+    ["Essays in Idleness (Tsurezuregusa)","徒然草"],
+    ["The Narrow Road to the Deep North","奥の細道"],
+    ["kaeriten (reading marks in kanbun)","返り点"],
+    ["impermanence (things always change)","無常"],
+    ["Spring Dawn (a Chinese poem)","春暁"]
+  ],
+  "qs": [
+    ["Which work begins with 「祇園精舎（ぎおんしょうじゃ）の鐘の声」?","平家物語 (The Tale of the Heike)",["奥の細道 (The Narrow Road to the Deep North)","徒然草 (Essays in Idleness)","枕草子 (The Pillow Book)"],"This is the opening line of 平家物語, which describes the sound of a temple bell.","995cefa4e10e3895"],
+    ["「諸行無常（しょぎょうむじょう）」 means…","Everything in the world keeps changing.",["Everything stays the same forever.","Only gold lasts for a long time.","Monks never speak in temples."],"「諸行無常」 means that all things are always changing and nothing lasts forever.","f9c6eb481a98f11b"],
+    ["「盛者必衰（じょうしゃひっすい）」 means…","People who are powerful will certainly decline.",["Powerful people always win in the end.","Strong people must learn to swim.","Flowers bloom only in spring."],"「盛者必衰」 means that those who are powerful will one day fall.","be1876ae35ecd080"],
+    ["Why does 平家物語 begin with the sound of a bell and the color of flowers?","To show that all things change and nothing lasts forever.",["To tell readers what time of day it is.","To advertise a famous flower shop.","To describe a school trip to a temple."],"The bell and the flowers are symbols that show everything in the world changes.","f254b1f9818286a4"],
+    ["「おごれる人も久しからず」 means…","Proud people do not last long.",["Proud people are always loved.","Old people never become proud.","Proud people become teachers."],"「おごれる」 means proud or arrogant, and 「久しからず」 means not lasting long.","75f2c1125b13cc53"],
+    ["In 「唯春の夜の夢のごとし」, what is human life compared to?","A dream on a spring night, which passes quickly.",["A bright sun in summer.","A loud storm in autumn.","A snow that never melts."],"The text compares life to a short dream on a spring night, which fades quickly.","b49dd38008362289"],
+    ["Who wrote 徒然草 (Essays in Idleness)?","吉田兼好 (Yoshida Kenkō)",["松尾芭蕉 (Matsuo Bashō)","紫式部 (Murasaki Shikibu)","清少納言 (Sei Shōnagon)"],"徒然草 is a collection of essays about everyday life and thoughts, written by 吉田兼好.","fcf639ad75fe31a0"],
+    ["「つれづれなるままに」 means…","Having nothing special to do, feeling quiet and a little bored.",["In a great hurry to finish work.","Very angry about something.","Happy with many new friends."],"「つれづれ」 means having nothing to do, and it is the opening phrase of 徒然草.","c5473bf9547b68a2"],
+    ["Who wrote 奥の細道 (The Narrow Road to the Deep North)?","松尾芭蕉 (Matsuo Bashō)",["吉田兼好 (Yoshida Kenkō)","紀貫之 (Ki no Tsurayuki)","鴨長明 (Kamo no Chōmei)"],"奥の細道 is a travel diary by 松尾芭蕉 about his journey to the north of Japan.","58448c4eebe1c7e2"],
+    ["In 「月日は百代の過客にして」, what are 月日 (days and months) compared to?","Travelers who keep passing through time forever.",["Stars that never move.","Farmers working in the fields.","Soldiers marching to war."],"The writer says that days and months are like travelers who keep moving on.","c28fc00513107919"],
+    ["Why does 松尾芭蕉 call time and people 'travelers' in the opening of 奥の細道?","Because life and time keep moving on and never stay in one place.",["Because he wanted to become a tour guide.","Because he hated staying at home.","Because he was a soldier on a trip."],"Calling life a journey shows that everything keeps moving, which is why Bashō set out on his trip.","feeb114c9b0d5e03"],
+    ["Who wrote the Chinese poem 春暁 (Spring Dawn)?","孟浩然 (Meng Haoran)",["李白 (Li Bai)","杜甫 (Du Fu)","紫式部 (Murasaki Shikibu)"],"春暁 is a famous Tang poem by the Chinese poet 孟浩然.","fbfce51a5e439723"],
+    ["「春眠暁を覚えず」 means…","In spring, you sleep so deeply that you do not notice dawn.",["Spring is too short to sleep in.","Mornings in spring are always cold.","People should go to bed earlier in spring."],"「春眠」 means spring sleep and 「暁」 means dawn, so the line says spring sleep is so pleasant you do not wake at dawn.","ca58e231d75c01f9"],
+    ["「処処に啼鳥を聞く」（しょしょにていちょうをきく）means…","Everywhere I hear birds singing.",["Birds never sing in the morning.","Everywhere I see many flowers.","The birds fly away and never return."],"「処処」 means everywhere and 「啼鳥」 means singing birds.","92affd12e8d4ddae"],
+    ["What does 「花落知多少」 (from 春暁) mean?","I wonder how many flowers have fallen.",["Flowers bloom all year round.","Flowers can be counted easily every day.","Flowers never fall in the spring rain."],"The poet hears the rain and wonders how many flowers were blown down during the night.","fbbd5e33cb1ca108"],
+    ["「学びて時に之を習ふ、亦説ばしからずや」（論語） means…","Is it not a joy to practice what you learned at the right time?",["Learning is useless if you never practice.","Study alone in a quiet room only.","Forget what you learned yesterday."],"This line from 論語 says that practicing what you learn brings joy.","647e6e74fc53a624"],
+    ["Whose sayings are recorded in 論語 (Analects)?","孔子 (Confucius)",["紫式部 (Murasaki Shikibu)","松尾芭蕉 (Matsuo Bashō)","李白 (Li Bai)"],"論語 records the sayings of 孔子 and his students.","ac899f524709fbc8"],
+    ["How do you read 「盛者必衰」 in Japanese?","じょうしゃひっすい",["せいしゃひっすい","せいじゃひっすい","じょうじゃひっすい"],"In 盛者必衰, 盛 is read じょう, and 必衰 is read ひっすい.","3aa2c5281f7227ef"],
+    ["What does レ点 (re-ten) in kanbun tell you to do?","Read the next character first, then go back to the marked one.",["Skip the character and never read it.","Read the whole line twice.","Stop reading at this character."],"レ点 marks a character that is read after the next one, so you go back to it.","5bcea9752d384c8e"],
+    ["Why do we need 返り点 (kaeriten) when reading 漢文 in Japanese?","Because Chinese word order is different from Japanese word order.",["Because 漢文 has no grammar at all.","Because 漢文 was written in Japanese.","Because 漢文 uses only numbers."],"Kanbun follows Chinese word order, so 返り点 help Japanese readers read it in Japanese order.","3311cb2232f06468"],
+    ["In what language was 漢文 originally written?","Classical Chinese.",["Old Japanese.","English.","Korean."],"漢文 is written in classical Chinese, and Japanese people read it with 返り点 and kana added.","6b6fefc1ec1d016a"],
+    ["Which work tells the story of the rise and fall of the Taira family?","平家物語 (The Tale of the Heike)",["奥の細道 (The Narrow Road to the Deep North)","枕草子 (The Pillow Book)","徒然草 (Essays in Idleness)"],"平家物語 tells the story of the Taira family's rise and fall.","cac93677c3de13eb"]
+  ]
+}

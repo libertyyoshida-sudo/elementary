@@ -1,0 +1,43 @@
+{
+  "id": "j5-story",
+  "g": 5,
+  "s": "japanese",
+  "t": "Reading stories: feelings and themes",
+  "ja": "物語を読む",
+  "status": "beta",
+  "words": [
+    ["story (物語)","物語"],
+    ["feeling, mood","気持ち"],
+    ["change in feelings","心の変化"],
+    ["theme (lesson of the story)","テーマ"],
+    ["kindness","親切"],
+    ["to lend","貸す"],
+    ["frustrated, disappointed","くやしい"],
+    ["carelessly, by mistake","うっかり"],
+    ["to step back","後ずさり"],
+    ["to be scared","こわい"],
+    ["to feel safe, relieved","安心する"]
+  ],
+  "qs": [
+    ["Read the story: 「ゆうとさんは、大切にしていた絵の具を、うっかり水の中に落としてしまいました。そのとき、友だちのさくらさんが、自分の絵の具を貸してくれました。ゆうとさんは、うれしくて、なみだが出そうになりました。」 How did Yuto feel when Sakura lent him her paints?","Happy, and he almost cried.",["Angry at Sakura.","Bored.","Sleepy."],"Yuto felt grateful and happy, which is why he almost cried.","7df55d97f3f8e00c"],
+    ["Read the story: 「ゆうとさんは、大切にしていた絵の具を、うっかり水の中に落としてしまいました。そのとき、友だちのさくらさんが、自分の絵の具を貸してくれました。ゆうとさんは、うれしくて、なみだが出そうになりました。」 Why did Yuto almost cry?","Because Sakura's kindness made him very happy and grateful.",["Because the teacher scolded him.","Because the water was cold.","Because the paints were too expensive to buy."],"The story says he was happy because Sakura shared her paints.","31ae80f8f7c816d0"],
+    ["Read the story: 「ゆうとさんは、大切にしていた絵の具を、うっかり水の中に落としてしまいました。そのとき、友だちのさくらさんが、自分の絵の具を貸してくれました。ゆうとさんは、うれしくて、なみだが出そうになりました。」 What does 「うっかり」 mean?","Without thinking, by mistake.",["On purpose.","Very slowly.","With great care."],"うっかり means you did something by accident because you were not paying attention.","d4f2d6b482fc57e1"],
+    ["Read the story: 「ゆうとさんは、大切にしていた絵の具を、うっかり水の中に落としてしまいました。そのとき、友だちのさくらさんが、自分の絵の具を貸してくれました。ゆうとさんは、うれしくて、なみだが出そうになりました。」 What did Sakura do?","She lent Yuto her paints.",["She took Yuto's paints.","She threw paints into the water.","She went home early."],"The story says Sakura lent Yuto her own paints.","4fffb4d9e12cb391"],
+    ["Read the story: 「ゆうとさんは、大切にしていた絵の具を、うっかり水の中に落としてしまいました。そのとき、友だちのさくらさんが、自分の絵の具を貸してくれました。ゆうとさんは、うれしくて、なみだが出そうになりました。」 What is the theme of this story?","Kindness from a friend can help in a hard moment.",["Never lend things to others.","Paints should never be used.","Teachers are very strict."],"The theme is about how a friend's kindness helps when something goes wrong.","068f4a5832f9a9d1"],
+    ["Read the story: 「まことは、かけっこでびりになりました。くやしくて、くつひもを何度もむすび直しました。そのとき、先生が『がんばったね。ゴールまで走れたのがすごいよ』と言いました。まことは、少し顔を上げました。」 How did Makoto feel after finishing last?","Frustrated (くやしい).",["Happy and proud.","Hungry.","Excited to run again."],"Makoto felt くやしい, which means he was frustrated and disappointed.","87aee7d8a5f49c56"],
+    ["Read the story: 「まことは、かけっこでびりになりました。くやしくて、くつひもを何度もむすび直しました。そのとき、先生が『がんばったね。ゴールまで走れたのがすごいよ』と言いました。まことは、少し顔を上げました。」 Why did Makoto tie his shoelaces many times?","Because he was upset (くやしくて).",["Because his shoes were new.","Because he wanted to be late.","Because he was practicing knots for a contest."],"The story says he was くやしい, so he kept fixing his shoelaces while he felt upset.","8eff59a7bb741c52"],
+    ["Read the story: 「まことは、かけっこでびりになりました。くやしくて、くつひもを何度もむすび直しました。そのとき、先生が『がんばったね。ゴールまで走れたのがすごいよ』と言いました。まことは、少し顔を上げました。」 What did the teacher praise?","That Makoto ran all the way to the goal.",["That Makoto was the fastest.","That Makoto won the race.","That Makoto's shoes were clean."],"The teacher praised his effort: he kept running to the goal.","2a3fc0cba0465c85"],
+    ["Read the story: 「まことは、かけっこでびりになりました。くやしくて、くつひもを何度もむすび直しました。そのとき、先生が『がんばったね。ゴールまで走れたのがすごいよ』と言いました。まことは、少し顔を上げました。」 How did Makoto's feelings change at the end?","He lifted his head and felt a little better.",["He became even sadder.","He decided to quit running.","He stayed angry."],"The last sentence shows that his feelings became a little more positive.","dfb830aa1d609d0a"],
+    ["Read the story: 「まことは、かけっこでびりになりました。くやしくて、くつひもを何度もむすび直しました。そのとき、先生が『がんばったね。ゴールまで走れたのがすごいよ』と言いました。まことは、少し顔を上げました。」 What lesson does this story show?","Effort and finishing matter, even if you are not first.",["Speed is the only thing that matters.","Never race again.","Teachers should not praise students."],"The story shows that effort is worth praising, even when you do not win.","8c824548f281635c"],
+    ["Read the story: 「ひろしは、おばあちゃんの家で、こむぎという子犬と初めて会いました。こむぎはすぐにしっぽをふって近づいてきましたが、ひろしは少しこわくて、後ずさりしました。おばあちゃんは『ゆっくり手を出してごらん』と言いました。」 Why did Hiroshi step back?","He was a little scared of the puppy.",["He was angry at the puppy.","He wanted to leave the house.","He did not like the name Komugi."],"The story says he was a little scared, so he stepped back.","37b01904369498dd"],
+    ["Read the story: 「ひろしは、おばあちゃんの家で、こむぎという子犬と初めて会いました。こむぎはすぐにしっぽをふって近づいてきましたが、ひろしは少しこわくて、後ずさりしました。おばあちゃんは『ゆっくり手を出してごらん』と言いました。」 How did Grandma help Hiroshi?","She told him to slowly put out his hand.",["She gave him a toy to throw.","She told him to run away.","She scolded him for being scared."],"Grandma gave calm advice: put out your hand slowly.","d9635949f9fd979a"],
+    ["Read the story: 「ひろしは、おばあちゃんの家で、こむぎという子犬と初めて会いました。こむぎはすぐにしっぽをふって近づいてきましたが、ひろしは少しこわくて、後ずさりしました。おばあちゃんは『ゆっくり手を出してごらん』と言いました。」 What does 「後ずさり」 mean?","Stepping backward.",["Running forward.","Jumping up.","Sitting down quickly."],"後ずさり means stepping backward, away from something.","b82ffcec55c8a639"],
+    ["Read the story: 「ひろしは、おばあちゃんの家で、こむぎという子犬と初めて会いました。こむぎはすぐにしっぽをふって近づいてきましたが、ひろしは少しこわくて、後ずさりしました。おばあちゃんは『ゆっくり手を出してごらん』と言いました。」 What did the puppy do first?","It wagged its tail and came close.",["It barked and ran away.","It hid under the bed.","It bit Hiroshi's hand."],"The story says Komugi quickly wagged its tail and came near.","f58f1f6a66a9b6c0"],
+    ["Read the story: 「ひろしは、おばあちゃんの家で、こむぎという子犬と初めて会いました。こむぎはすぐにしっぽをふって近づいてきましたが、ひろしは少しこわくて、後ずさりしました。おばあちゃんは『ゆっくり手を出してごらん』と言いました。」 What does this story show?","A calm, slow approach can help when something new feels scary.",["Puppies should never be touched.","Grandma does not like dogs.","Fear is always wrong."],"Grandma gave calm advice: put out your hand slowly when you meet something new.","a665b6c2f24a1f19"],
+    ["Read the story: 「さやかは、夏休みに初めて海へ行きました。波が大きくて、足が少しふるえました。でも、お父さんが手をにぎってくれたので、だんだん安心して、最後には波の中で大きな声で笑いました。」 How did Sayaka feel when she first saw the big waves?","A little scared.",["Very bored.","Hungry.","Angry at the sea."],"Her legs shook a little, which shows she was scared.","25ef709ef3384b22"],
+    ["Read the story: 「さやかは、夏休みに初めて海へ行きました。波が大きくて、足が少しふるえました。でも、お父さんが手をにぎってくれたので、だんだん安心して、最後には波の中で大きな声で笑いました。」 What helped Sayaka feel safe?","Her father held her hand.",["She ate a big lunch.","The waves stopped.","She put on a mask."],"The story says her father held her hand, and she slowly felt safe.","dcf72ca796242d81"],
+    ["Read the story: 「さやかは、夏休みに初めて海へ行きました。波が大きくて、足が少しふるえました。でも、お父さんが手をにぎってくれたので、だんだん安心して、最後には波の中で大きな声で笑いました。」 How did her feelings change?","From scared to happy and relaxed.",["From happy to sad.","From calm to angry.","From tired to sleepy."],"She began scared, and by the end she was laughing loudly.","e360d0391b7b04f2"],
+    ["Read the story: 「さやかは、夏休みに初めて海へ行きました。波が大きくて、足が少しふるえました。でも、お父さんが手をにぎってくれたので、だんだん安心して、最後には波の中で大きな声で笑いました。」 Why did Sayaka laugh loudly at the end?","Because she felt safe and was enjoying the sea.",["Because the waves tickled her only.","Because her father told a funny story only.","Because she was late for lunch."],"Her laugh shows that she felt safe and enjoyed the sea.","8e19e14768fffa9f"],
+    ["Read the story: 「さやかは、夏休みに初めて海へ行きました。波が大きくて、足が少しふるえました。でも、お父さんが手をにぎってくれたので、だんだん安心して、最後には波の中で大きな声で笑いました。」 What is the main idea of this story?","Support from someone close can help you face something new.",["The sea is always dangerous.","Summer vacations are boring.","Waves are only for adults."],"The story shows how a father's support helped Sayaka face something new.","4f23f97078dfcf75"]
+  ]
+}
