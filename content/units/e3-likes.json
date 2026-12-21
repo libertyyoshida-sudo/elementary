@@ -1,0 +1,42 @@
+{
+  "id": "e3-likes",
+  "g": 3,
+  "s": "english",
+  "t": "Likes and favorite foods",
+  "ja": "好きなもの・食べ物",
+  "status": "beta",
+  "words": [
+    ["like","好き"],
+    ["don't like","好きではない"],
+    ["food","食べ物"],
+    ["fruit","くだもの"],
+    ["apples","りんご"],
+    ["grapes","ぶどう"],
+    ["rice","ごはん"],
+    ["sushi","寿司（日本の食べ物）"],
+    ["soccer","サッカー"],
+    ["baseball","野球"]
+  ],
+  "qs": [
+    ["Your friend asks, \"Do you like dogs?\" You like dogs. What do you say?","Yes, I do.",["Yes, I am.","Yes, I like.","No, I am not."],"Answer a do-question with Yes, I do or No, I don't.","7623380e6cbea077"],
+    ["Your friend asks, \"Do you like bananas?\" You don't. What do you say?","No, I don't.",["No, I am not.","Yes, I don't.","No, I like."],"Say No, I don't to answer a do-question.","81b696db205b2270"],
+    ["\"What food do you like?\" Which answer is correct?","I like rice.",["I like soccer.","It's a dog.","I'm ten."],"Say I like and then the food you like.","31af488e778cee5b"],
+    ["\"What fruit do you like?\" Which answer is correct?","I like apples.",["I like red.","I'm hungry.","I play soccer."],"Say I like and then the name of a fruit.","20457f118daf6bcd"],
+    ["\"What sport do you like?\" Which answer is correct?","I like baseball.",["I like yellow.","I'm ten.","Yes, I do."],"Say I like and then the name of a sport.","13f25fac304edd54"],
+    ["Which animal do you like? Choose the correct answer.","I like cats.",["I like apples.","I like soccer.","I like pizza."],"Say I like and then the name of an animal.","48518bac072543f1"],
+    ["Which sentence means you do not like it?","I don't like it.",["I like it.","I do like it.","I am like it."],"Use don't before like to say you do not like something.","aa8f7f6916f20ddb"],
+    ["Your friend says \"I like pizza.\" You like pizza too. What do you say?","I like pizza, too.",["I don't like pizza.","I like sushi, too.","No, I don't."],"Say too to show you like the same thing.","2904f06f39343c6e"],
+    ["Which one is a fruit?","grapes",["pizza","cats","baseball"],"Grapes are a fruit.","9d0c03a132e6f768"],
+    ["Which one is a sport?","soccer",["sushi","dog","apples"],"Soccer is a sport.","2759f73add50a9bf"],
+    ["Which one is a food?","pizza",["dogs","soccer","blue"],"Pizza is a food you can eat.","8a8f73bea61b4bf1"],
+    ["Which one is an animal?","cat",["grapes","soccer","pizza"],"A cat is an animal.","7976b3f88e830380"],
+    ["How do you ask a friend about a favorite fruit?","What fruit do you like?",["Do you fruit like?","What is your fruit?","Like you fruit what?"],"Use What fruit do you like? to ask about a fruit.","f35f90e33cc3154b"],
+    ["Which food is from Japan?","sushi",["pizza","hamburgers","pasta"],"Sushi is a famous food from Japan (寿司).","f087a6829b6dfb65"],
+    ["Which sport uses a bat and a ball?","baseball",["soccer","tennis","swimming"],"Baseball is played with a bat and a ball (野球).","b1fb97db8b30be31"],
+    ["You don't like soccer. Which sentence is correct?","I don't like soccer.",["I not like soccer.","I no like soccer.","I don't likes soccer."],"Use don't with the basic form like.","bde48c33bb2c3fec"],
+    ["How do you ask a friend if they like cats?","Do you like cats?",["Like you cats?","Are you like cats?","Do you cats like?"],"Start with Do you like to ask a yes or no question.","fba27ab5616fab97"],
+    ["In \"I don't like it.\" which word means not?","don't",["like","it","I"],"Don't means do not.","292c8492336b4cc4"],
+    ["In \"I like soccer.\" which word means you enjoy it?","like",["don't","soccer","I"],"Like means you enjoy something.","b32eb8e4e21d8013"],
+    ["Which sentence is a question?","Do you like apples?",["I like apples.","Yes, I do.","I don't like apples."],"A question like this starts with Do and ends with a question mark.","888361c7e3aeae38"]
+  ]
+}

@@ -4,20 +4,40 @@
   "s": "life",
   "t": "Seasons and nature",
   "ja": "きせつとしぜん",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["spring","はる"],
     ["summer","なつ"],
     ["autumn / fall","あき"],
     ["winter","ふゆ"],
-    ["morning glory","あさがお"],
-    ["leaf","は"]
+    ["cherry blossom","桜"],
+    ["cicada","セミ"],
+    ["morning glory","朝顔"],
+    ["acorn","どんぐり"],
+    ["moon viewing","お月見"],
+    ["shaved ice","かき氷"],
+    ["swallow","ツバメ"]
   ],
   "qs": [
-    ["Cherry blossoms bloom in…","spring",["summer","autumn","winter"],"Sakura bloom in spring (March–April).","f3a1c484508c3da6"],
-    ["Leaves turn red and yellow in…","autumn",["spring","summer","winter"],"Momiji in autumn.","5a20466b7a8f8937"],
-    ["Which season has snow?","winter",["summer","spring","autumn"],"In many places it snows in winter.","dc7d05e86c833f40"],
-    ["What does a morning glory need to grow?","water and sunlight",["candy","darkness","ice"],"Water it every day!","90268e8323e2df01"],
-    ["Cicadas sing loudly in…","summer",["winter","spring","autumn"],"Semi sing in summer.","00e6c5b9d20d8266"]
+    ["Cherry blossoms (sakura, 桜) bloom in…","spring",["summer","autumn","winter"],"Cherry blossoms bloom in spring, when the weather becomes warm.","f3a1c484508c3da6"],
+    ["Leaves turn red and yellow in…","autumn",["spring","summer","winter"],"In autumn, leaves change color (紅葉), and many people enjoy looking at them.","5a20466b7a8f8937"],
+    ["Which season has snow in many parts of Japan?","winter",["summer","spring","autumn"],"Snow falls in many parts of Japan in winter, when it is cold.","dc7d05e86c833f40"],
+    ["What does a morning glory (asagao, 朝顔) need to grow well?","water and sunlight",["only darkness","salty sea water","only cold snow"],"A morning glory needs water and sunlight, so we water it and keep it in the sun.","90268e8323e2df01"],
+    ["Cicadas (semi, セミ) sing loudly in…","summer",["winter","spring","autumn"],"Cicadas sing loudly in summer, when the weather is hot.","00e6c5b9d20d8266"],
+    ["Which season comes after summer?","autumn",["spring","winter","the rainy season"],"After summer comes autumn, and the weather becomes cooler.","42ec20afe11283c2"],
+    ["Why do people wear a hat on a sunny summer day?","to protect their heads from strong sunlight",["to look taller","to keep their heads warm","to make the sun come out"],"A hat protects our heads and faces from strong sunlight in summer.","108b522fe7ff6f9f"],
+    ["Moon viewing (otsukimi, お月見) is held in which season?","autumn",["spring","summer","winter"],"Moon viewing is an autumn event, when families look at the bright moon.","e668635cd8211714"],
+    ["Summer festivals (natsu matsuri, 夏祭り) are held in which season?","summer",["winter","spring","autumn"],"Summer festivals are held in summer, when the evenings are warm.","77521a5be7f67ca0"],
+    ["What is a small brown nut that falls from oak trees in autumn?","acorn (donguri, どんぐり)",["cherry blossom petal","snowflake","watermelon seed"],"Acorns (donguri, どんぐり) fall from oak trees in autumn, and children often collect them.","735ecb8383c9b3a3"],
+    ["What should you do on a hot summer day to stay safe?","drink water and rest in the shade",["play in the sun all afternoon","wear a heavy winter coat","stay outside without any water"],"On hot days we drink water and rest in the shade to avoid heatstroke (熱中症).","6bc1113dbc15c2cd"],
+    ["What should you wear on a cold, snowy winter day?","a warm coat, hat, and gloves",["a T-shirt and shorts","no coat, so we can be strong","a thin summer dress"],"Warm clothes like a coat, hat, and gloves keep our bodies warm in the snow.","862506e55d178789"],
+    ["Morning glory (asagao, 朝顔) flowers open in the…","morning",["noon","evening","afternoon"],"Morning glory flowers open in the morning and close later in the day.","5ad8e4410deddb58"],
+    ["Why do we write down the weather every day in a weather diary?","to see how the weather changes over days",["because the weather never changes","to decide which day is a holiday","to make the weather change"],"A weather diary helps us notice how the weather changes from day to day.","745c6db17fccdf1c"],
+    ["Which flower blooms in spring in Japan?","tulip (チューリップ)",["sunflower (ヒマワリ)","morning glory (朝顔)","cosmos (コスモス)"],"Tulips (チューリップ) bloom in spring, while sunflowers and morning glories bloom in summer.","e347fc4026e5c9b8"],
+    ["Which animal is a sign that spring has come in Japan?","swallow (tsubame, ツバメ)",["cicada (semi, セミ)","dragonfly (tombo, トンボ)","cricket (korogi, コオロギ)"],"Swallows (ツバメ) come back to Japan from warmer places in spring.","5879bd5e3892812c"],
+    ["Why do families eat hot pot (nabe, 鍋) in winter?","to keep their bodies warm",["to eat cold food in the snow","to make the room colder","to save money for summer"],"Hot pot dishes (鍋) are warm meals that help families stay warm in winter.","0e2dc8ba4df6c20c"],
+    ["What do people throw in early February at the festival called Setsubun (節分)?","beans (mame, 豆)",["paper planes","water balloons","rice cakes"],"At setsubun (節分) in early February, people throw beans to chase away bad luck.","818cdee1ec642009"],
+    ["What should you do when it rains on the way to school?","use an umbrella or raincoat and walk carefully",["run across the road without looking","wear only shorts and sandals","walk fast in the middle of the road"],"On rainy days, use an umbrella or raincoat and walk carefully so you are safe.","a063dfe2fc83522a"],
+    ["Shaved ice (kakigori, かき氷) is a cool treat that people enjoy in which season?","summer",["winter","spring","autumn"],"Shaved ice (かき氷) is a cool summer treat that helps us feel refreshed in the heat.","a0fe96d6be8bf9a3"]
   ]
 }
