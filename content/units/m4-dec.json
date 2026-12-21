@@ -5,10 +5,15 @@
   "t": "Decimals: add and subtract",
   "ja": "小数のたし算・ひき算",
   "status": "unreviewed",
-  "gen": "decAdd",
+  "gen": "decAdd2",
   "words": [
     ["decimal","小数"],
     ["decimal point","小数点"],
-    ["tenths","10分の1の位"]
+    ["tenths place","10分の1の位"],
+    ["hundredths place","100分の1の位"],
+    ["line up","そろえる"],
+    ["sum","和"],
+    ["difference","差"],
+    ["digit","けた"]
   ]
 }

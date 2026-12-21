@@ -1,0 +1,19 @@
+{
+  "id": "m4-order",
+  "g": 4,
+  "s": "math",
+  "t": "Order of operations",
+  "ja": "式と計算の順序",
+  "status": "beta",
+  "gen": "order",
+  "words": [
+    ["brackets","かっこ"],
+    ["multiply","かける"],
+    ["divide","わる"],
+    ["order of operations","計算の順序"],
+    ["expression","式"],
+    ["calculate","計算する"],
+    ["answer","答え"],
+    ["first","先に"]
+  ]
+}
