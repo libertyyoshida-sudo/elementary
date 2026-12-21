@@ -4,17 +4,43 @@
   "s": "science",
   "t": "Flowing water",
   "ja": "流れる水のはたらき",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["erosion","しん食"],
     ["transport","運ぱん"],
     ["deposition","たい積"],
-    ["river","川"]
+    ["river","川"],
+    ["upper stream","上流"],
+    ["lower stream","下流"],
+    ["river mouth","河口"],
+    ["river bend","川の曲がったところ"],
+    ["flood","洪水"],
+    ["dam","ダム（水をためて流れを調節する施設）"],
+    ["gravel","れき（小石）"],
+    ["mud","泥"],
+    ["embankment","堤防（川のそばの土手。洪水を防ぐ）"]
   ],
   "qs": [
-    ["Water wearing away land is called…","erosion",["deposition","evaporation","germination"],"しん食 = erosion.","adc2ad87c4715e97"],
-    ["Water dropping sand and rocks is called…","deposition",["erosion","transport","melting"],"たい積 = deposition.","6baa894b27c8af87"],
+    ["Water wearing away land is called…","erosion",["deposition","evaporation","germination"],"Erosion is when flowing water wears away the land.","adc2ad87c4715e97"],
+    ["Water dropping sand and rocks is called…","deposition",["erosion","transport","melting"],"Deposition is when flowing water drops sand and stones it was carrying.","6baa894b27c8af87"],
     ["At a river bend, the outside flow is…","faster and deeper",["slower and shallower","frozen","stopped"],"The outside bend is eroded more.","156121246459c32a"],
-    ["Stones near the river mouth are…","small and round",["big and sharp","square","the same as in the mountains"],"They roll and break on the way down.","3e44c3612844dc4f"]
+    ["Stones near the river mouth are…","small and round",["big and sharp","square","the same as in the mountains"],"They roll and break on the way down.","3e44c3612844dc4f"],
+    ["Where does a river erode the land the most?","in the upper stream",["at the river mouth","on flat plains near the sea","in the sea"],"Upper streams flow fast on steep slopes, so they cut into the land the most.","161dea6858b8b62b"],
+    ["What shape does a river valley usually have in the upper stream?","a V shape",["a flat shape","a square shape","a round shape"],"Water cuts deep into the land in the upper stream, which makes a V-shaped valley.","c4cbe28e1af3c977"],
+    ["Why are the stones in the upper stream large and sharp?","because they have not been worn down much yet",["because they are made of sea water","because they grow bigger every day","because they are washed up from the sea"],"Stones are rubbed and broken as they travel downstream, so upper-stream stones stay large and sharp.","8d97e01fc7f1c80d"],
+    ["What is transport in a river?","carrying sand and stones downstream",["washing soil off the riverbanks","dropping sand on the riverbed","freezing the river water"],"Transport means flowing water carries sand and stones along the river.","5a3c5229197ce05c"],
+    ["Where does deposition happen most?","near the river mouth and on flat plains",["on steep mountain slopes","only at the top of waterfalls","in the upper stream"],"Deposition happens where the river slows down, such as near the river mouth.","0d53e5ad4a1fe0a8"],
+    ["What do rivers usually deposit near the river mouth?","fine sand and mud",["large sharp rocks","snow and ice","dry leaves"],"Small, light particles like sand and mud settle near the river mouth, where the water is slow.","cc4e3985c311f9d3"],
+    ["Where does deposition happen at a river bend?","on the inside of the bend",["on the outside of the bend","in the middle of the riverbed only","there is no deposition at bends"],"The inside of a bend has slower water, so sand and stones settle there.","7845e030482ccab4"],
+    ["Why do floods happen in rivers?","heavy rain makes more water than the river can carry",["the river water becomes salty","the river dries up in summer","the riverbed freezes in winter"],"After heavy rain, the water level rises and can overflow the riverbanks.","df772378845e9572"],
+    ["How does a dam help prevent floods?","it stores water when the river is high",["it makes the river flow faster","it lets all the water out at once","it turns the river into the sea"],"A dam holds back extra water during heavy rain and lets it out slowly.","593bb0c30584ec1a"],
+    ["What is the long bank built along a river to stop floods called?","an embankment",["a dam","a bridge","a waterfall"],"An embankment is a bank along a river that holds back flood water.","dbcc811a12db2f40"],
+    ["What is the river mouth?","the place where a river flows into the sea",["the place where a river starts","the top of a mountain","the middle of a lake"],"The river mouth is where the river meets the sea.","0d0060adb5c96ed6"],
+    ["Why does water flow fast in the upper stream?","because the riverbed is steep",["because the water is warm","because the sea pulls it","because the riverbed is flat"],"A steep slope makes water flow faster downhill.","cf127de05c838287"],
+    ["Why do stones become round as they move downstream?","because they bump and rub against each other",["because they grow bigger","because they are made of water","because they dissolve in the river"],"Stones are worn down and become round as they bump together while being carried.","713dc5d54bb86d43"],
+    ["Besides preventing floods, what is one use of a dam?","to store water that people can use",["to make the river flow faster","to stop all rain from falling","to make the sea salty"],"Dams store water that people can use, for example for drinking and farming.","050d68bf87fc74ec"],
+    ["What is a flood?","water spilling over the riverbanks onto the land",["a river that dries up in summer","a river that flows backward","ice covering the river"],"A flood happens when a river overflows and covers the land near it.","9c2f6a4aea099b2b"],
+    ["Which part of a river is called the lower stream?","the part near the river mouth",["the part near the source","the part on top of mountains","the part with waterfalls"],"The lower stream is the part of a river closest to the sea.","b04608f5a07ef5c7"],
+    ["Why does the river slow down on flat land in the lower stream?","because the slope is gentle",["because the water is colder","because the river is deeper","because the riverbed is steeper"],"A gentle slope makes water flow more slowly.","d1eb0bdb3dcc6c08"]
   ]
 }

@@ -4,17 +4,39 @@
   "s": "science",
   "t": "Dissolving",
   "ja": "もののとけ方",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["dissolve","とける"],
     ["solution","水よう液"],
+    ["saturated","とけきった（これ以上とけない状態）"],
+    ["crystal","結しょう"],
+    ["alum","ミョウバン"],
     ["filtration","ろ過"],
-    ["crystal","結しょう"]
+    ["filter paper","ろ紙"],
+    ["evaporation","蒸発"],
+    ["stir","かきまぜる"],
+    ["weight","重さ"]
   ],
   "qs": [
     ["When salt dissolves in water, the total weight…","stays the same",["becomes zero","gets lighter","doubles"],"Water weight + salt weight = solution weight.","a978c522dbe87549"],
     ["To dissolve more alum (ミョウバン), you can…","heat the water",["cool the water","add sand","shake a stone"],"Alum dissolves much more in hot water.","96f6ec689479f2d6"],
     ["Heating water does NOT help much for dissolving…","salt",["alum","sugar","boric acid"],"Salt dissolves about the same at any temperature.","12a47661457d487c"],
-    ["Separating sand from water with filter paper is called…","filtration",["evaporation","melting","freezing"],"ろ過 = filtration.","d96defc116dd41d8"]
+    ["Separating sand from water with filter paper is called…","filtration",["evaporation","melting","freezing"],"Filtration (ろ過) separates sand from water using filter paper.","d96defc116dd41d8"],
+    ["A liquid in which something has dissolved is called a…","solution (水よう液)",["crystal","filter paper","sand"],"A solution is a clear liquid in which a substance has dissolved, such as salt water.","eb819b5b2e003c55"],
+    ["When sugar dissolves in water, where does the sugar go?","it is still in the water, spread out evenly",["it turns into a gas and leaves","it sinks to the bottom","it is destroyed by the water"],"Dissolved sugar is still in the water, just too small to see.","b81560f9c2e71cf7"],
+    ["Why does the total weight stay the same when salt dissolves in water?","because the salt is still in the water",["because the salt disappears completely","because the water becomes lighter","because heat is added to the salt"],"The salt has not disappeared, so the total weight stays the same.","126815693003ae50"],
+    ["When no more salt can dissolve in water, the solution is called…","saturated (とけきった)",["boiling","frozen","filtered"],"A saturated solution cannot dissolve any more of the substance at that temperature.","c4d56249883e6190"],
+    ["Why does salt stop dissolving when the water is saturated?","the water cannot hold more salt at that temperature",["the salt becomes heavier","the water turns into ice","the salt turns into a gas"],"There is a limit to how much salt water can dissolve at one temperature.","fd8c6723e973bdd3"],
+    ["When a saturated hot alum solution is cooled, what appears?","crystals (結晶)",["bubbles of gas","more water","sand"],"Cooling makes the solution hold less alum, so crystals come out.","9236488cbd6b1e81"],
+    ["Why do we use filter paper in filtration?","to let the water pass through and catch the solid bits",["to heat the water","to make the water colored","to dissolve the sand"],"Filter paper lets liquid pass through but keeps solid bits behind.","657b0f8733002bdf"],
+    ["Why does dissolved salt pass through filter paper?","because dissolved salt particles are very small",["because salt is lighter than sand","because the filter paper is wet","because the salt is heated"],"Dissolved salt is too small to be caught by filter paper.","c6a20b928b6e3b38"],
+    ["Which tool is used for filtration?","filter paper (ろ紙)",["a thermometer","a balance","a magnet"],"Filter paper is used to separate solids from liquids.","ab178e088d8fbe3c"],
+    ["Which method separates salt from salt water?","evaporation (蒸発)",["filtration","shaking the cup","pulling with a magnet"],"Heating salt water evaporates the water, and the salt is left behind.","9df1b5b70b5214ce"],
+    ["Which makes salt dissolve faster in water?","stirring the water",["putting the cup in a freezer","covering the cup with a lid","keeping the cup still"],"Stirring brings fresh water to the salt, so it dissolves faster.","6fcc3924eaaeeb14"],
+    ["When 10 g of sugar dissolves completely in 100 g of water, what is the total weight of the sugar water?","110 g",["100 g","10 g","90 g"],"The total weight stays the same: 100 g + 10 g = 110 g.","d0d7e0a05de84f7c"],
+    ["Which of these does NOT dissolve in water?","sand",["salt","sugar","alum (ミョウバン)"],"Sand stays as solid bits in water, but salt, sugar and alum dissolve.","fc905647e8d51489"],
+    ["Which of these is a solution?","salt water",["sand in water","pebbles in water","rice in water"],"A solution is a clear mix in which a substance has dissolved.","984dae315dcfb47f"],
+    ["In a test of how much salt dissolves, why should we use the same amount of water in each cup?","so the results can be compared fairly",["so the salt dissolves faster","so the water stays cold","so the salt becomes heavier"],"Keeping the water amount the same lets us compare the results fairly.","9c23a32b9d1fcb75"],
+    ["If we want to dissolve more salt in water, what should we do?","add more water",["use a smaller cup","break the salt into bigger pieces","put the cup in a freezer"],"More water can dissolve more salt; heating hardly changes how much salt dissolves.","9ec796f63c6cd509"]
   ]
 }
