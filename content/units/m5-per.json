@@ -1,0 +1,19 @@
+{
+  "id": "m5-per",
+  "g": 5,
+  "s": "math",
+  "t": "Quantity per unit",
+  "ja": "単位量あたりの大きさ",
+  "status": "beta",
+  "gen": "per",
+  "words": [
+    ["per","あたり"],
+    ["density","混みぐあい"],
+    ["speed","速さ"],
+    ["average","平均"],
+    ["kilometers per liter","1Lあたりの道のり"],
+    ["people per square meter","1平方メートルあたりの人数"],
+    ["total","合計"],
+    ["divide","わる"]
+  ]
+}

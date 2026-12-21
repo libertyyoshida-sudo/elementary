@@ -1,0 +1,19 @@
+{
+  "id": "m4-decmd",
+  "g": 4,
+  "s": "math",
+  "t": "Decimals × and ÷ whole numbers",
+  "ja": "小数×整数・小数÷整数",
+  "status": "beta",
+  "gen": "decMulDiv",
+  "words": [
+    ["decimal","小数"],
+    ["decimal point","小数点"],
+    ["multiply","かける"],
+    ["divide","わる"],
+    ["product","積"],
+    ["quotient","商"],
+    ["whole number","整数"],
+    ["hundredths","100分の1"]
+  ]
+}

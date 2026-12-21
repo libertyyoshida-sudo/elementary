@@ -171,3 +171,37 @@
 5,000 回の乱数出題で次を直した：m6-speed（車が時速4km、「1 hours」）、m5-avg（負の数）、m3-div（余りが割る数以上）、m5-area（台形の上底が下底より長い）、m4-round（不自然な誤答）、m5-decmul、m5-percent（200円のシャツ）、m6-ratio（同じ比）、m4-angle（小5の内角和を、角の合計に変更）。m5-fracadd（同じ分母）。
 - 未対応：m4-dec（小3の内容）と m6-volume（小5の内容）は、学年の入れ替えが要る。m6-circle の誤答。m3-time の 24 時間表記
 - **人の抜き取り（無作為10問）の誤り率：未記入**
+
+## 5B バッチ5：算数（新規10＋入れ替え2）・英語 小3〜6（18）・生活 小1〜2（11）
+いずれも `beta`。`content-writer`（Haiku）の下書き → `npm run check` → `reviewer`（Sonnet）→ 修正。
+
+### 方針：英語の単元の選択肢
+- 選択肢は英語にする。日本語は括弧内の対訳だけ。日本語の選択肢の訳問題は、英語の選択肢に書き換えた。国語の単元は従来どおり除外
+
+### reviewer の結果（修正前）
+| 範囲 | 単元数 | 誤り | 要修正 | 改善 |
+|---|---|---|---|---|
+| 英語 小6（past / future / japan / hero） | 4 | 0 | 4 | 1 |
+| 英語 小3（alphabet / likes / greet / color） | 4 | 4 | 1 | 9 |
+| 英語 小4＋e5-self | 5 | 0 | 1 | 14 |
+| 英語 小5（daily / shopping / event / month / can） | 5 | 0 | 1 | 10 |
+| 生活 小2 | 6 | 1 | 5 | 10 |
+| 生活 小1 | 5 | 1 | 12 | 13 |
+
+- **事実・正答の誤り**：e3-color の「次の数」3問（「after nine」は十九・二十も正しい）、e3-alphabet の B の読み（bi）、l2-safety の歩道の左右（日本の規則では歩道に指定はなく、歩道のない道は右側）、l1-season のコオロギ（kirigirisu はキリギリス）
+- **要修正（抜粋）**：問題文が答えを漏らす（l1-family の門松、l1-play のどんぐりごま）、循環した問題（おせち）、学年超過の語（受粉・friction・force）、答えになり得る誤答（Christmas Eve、janken、壁当て）
+- 修正した問題は ID を保ったので、学習履歴は切れない
+- **改善のうち未対応**：同じ形式の問題の偏り（e3-color の「What number is X」、e4-days の曜日の順）、重複ぎみの問題（e5-can Q4/Q6・Q3/Q12、e3-greet の数問）、l1-season の夏の問題が多い点
+
+### 算数
+- 新しいジェネレータ：decAdd2・decMulDiv・decDiv・order・unknown・integer・fracRed・per・letter・volume2（各5,000回の乱数出題で、重複する選択肢・負の数・NaN がないことを確認）
+- 新規 m3-dec / m3-unknown / m4-order / m4-decmd / m5-integer / m5-fracred / m5-decdiv / m5-per / m5-volume / m6-letter。m4-dec は小数第二位に、m6-volume は角柱・円柱に入れ替えた（m4-dec は `unreviewed` のまま）
+
+### 要確認
+- l1-plants：アサガオの種を一晩水に浸す・種まきの時期・第一葉の形（教科書で確認）
+- l1-school：黄色い帽子（学校による）
+- e5-event：お盆の時期（地域差。解説に「多くの地域で8月中旬」と書いた）
+- e5-daily：「twenty past six」の読み方は We Can! 1 の範囲より上
+- e5-month の「home economics」（小6の教科）
+
+- **人の抜き取り（無作為10問）の誤り率：未記入**

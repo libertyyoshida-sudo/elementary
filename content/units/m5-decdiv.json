@@ -1,0 +1,19 @@
+{
+  "id": "m5-decdiv",
+  "g": 5,
+  "s": "math",
+  "t": "Dividing decimals",
+  "ja": "小数のわり算",
+  "status": "beta",
+  "gen": "decDiv",
+  "words": [
+    ["decimal","小数"],
+    ["divide","わる"],
+    ["quotient","商"],
+    ["decimal point","小数点"],
+    ["multiply by 10","10倍する"],
+    ["round","四捨五入する"],
+    ["remainder","あまり"],
+    ["whole number","整数"]
+  ]
+}

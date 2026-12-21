@@ -4,18 +4,39 @@
   "s": "english",
   "t": "Dreams and junior high school",
   "ja": "将来の夢・中学校生活",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["I want to be…","〜になりたい"],
     ["doctor","医者"],
     ["teacher","先生"],
+    ["athlete","選手"],
     ["club activity","部活動"],
-    ["join","入る"]
+    ["join","入る"],
+    ["sports day","運動会"],
+    ["chorus contest","合唱コンクール"],
+    ["school trip","修学旅行"],
+    ["look forward to","楽しみにする"]
   ],
   "qs": [
-    ["\"What do you want to be?\" — \"I want to be a ___.\"","vet",["swimming","blue","Monday"],"Use a job: vet, nurse, pilot…","9995b93a29c379d9"],
-    ["\"I want to join the soccer team.\" means…","サッカー部に入りたい",["サッカーを見た","サッカーができる","サッカーがきらい"],"join = 入る.","8fae936358b58a1f"],
-    ["Someone who cooks in a restaurant is a…","chef",["pilot","farmer","florist"],"chef = 料理人.","1d1b7631c2adcc2f"],
-    ["\"My best memory is our school trip.\" means…","一番の思い出は修学旅行です",["修学旅行に行きたい","修学旅行はきらい","修学旅行は明日です"],"best memory = 一番の思い出.","e69beb4de08335eb"]
+    ["\"What do you want to be?\" — \"I want to be a ___.\"","vet",["swim","soccer","study"],"Use a job name such as vet, which means an animal doctor.","9995b93a29c379d9"],
+    ["\"I want to join the soccer team.\" What does it mean?","I want to be a member of the soccer team.",["I watched a soccer game yesterday.","I can play soccer very well.","I do not like soccer."],"Join means to become a member of a group.","8fae936358b58a1f"],
+    ["Someone who cooks in a restaurant is a…","chef",["pilot","farmer","florist"],"A chef is a cook who works in a restaurant.","1d1b7631c2adcc2f"],
+    ["\"My best memory is our school trip.\" What does it mean?","The school trip is the event I remember best.",["I want to go on a school trip.","The school trip is tomorrow.","I did not enjoy the school trip."],"Best memory means the event you remember most happily.","e69beb4de08335eb"],
+    ["Which sentence about future plans is correct?","I want to study English at junior high school.",["I want studies English at junior high school.","I want studying English at junior high school.","I want to studied English at junior high school."],"After want to, we use the basic form of the verb: study.","e51735e9b27d88d3"],
+    ["\"I ___ study hard next year.\" (がんばる)","will",["was","did","wants"],"Will is used for the future, and it is followed by the basic verb.","f377cae8c4fd84f3"],
+    ["Which English phrase means the after-school club activities (部活動)?","club activities",["school lunch","homework","study group"],"Club activities are after-school sports or culture groups at school.","97f476ccc4e01012"],
+    ["Which school event is a trip with your classmates?","school trip",["sports day","chorus contest","birthday party"],"A school trip is an event where a class travels together to learn.","575167f56463c6d1"],
+    ["Which school event has races and games for the whole school?","sports day",["school trip","chorus contest","art show"],"Sports day is a school event with races and games.","b064082bfc6f0ded"],
+    ["Which school event is a singing contest between classes?","chorus contest",["sports day","school trip","art show"],"A chorus contest is a singing competition in which classes sing together.","3681e44b809c2e5c"],
+    ["Which verb means \"to become a member of a club\"?","join",["leave","quit","watch"],"Join means to become a member; leave and quit mean the opposite.","0d4e4b4a69c86385"],
+    ["\"Why do you want to be a vet?\" Which reply is best?","Because I love animals.",["Because I hate animals.","Because it is Monday.","Because I ate lunch."],"A good why-answer gives a reason with because.","366e344e95fa10af"],
+    ["Which person teaches students at school?","teacher",["pilot","chef","farmer"],"A teacher helps students learn at school.","0b3abddb32574bec"],
+    ["Which person flies an airplane?","pilot",["farmer","florist","singer"],"A pilot flies airplanes for an airline.","e1a521a3b5e90fa5"],
+    ["Someone who trains hard to win races and games is an ___.","athlete",["doctor","farmer","pilot"],"An athlete is a person who trains and competes in sports.","68fb836b539e4320"],
+    ["A person who does experiments in a lab is a ___.","scientist",["athlete","singer","florist"],"A scientist studies nature by testing ideas with experiments.","2f1bd3b078ac8988"],
+    ["Which phrase means \"to wait happily for something in the future\"?","look forward to",["look for","look at","look after"],"Look forward to is used when you are excited about a future event.","3ea820e4e2d9b8ea"],
+    ["How do you ask a friend what job they want?","What do you want to be?",["Where do you want to go?","What did you want to be?","What do you want to eat?"],"Use want to be with what to ask about a future job.","90cd629455360b7e"],
+    ["\"What's your best memory?\" Which answer fits?","My best memory is the sports day.",["I want to be a singer.","I will join the club.","I will go to the sea next summer."],"A best-memory answer names a past event you remember well.","8ab574aad923623d"],
+    ["Which grades are in junior high school in Japan?","Grades 7 to 9",["Grades 1 to 3","Grades 4 to 6","Grades 10 to 12"],"Junior high school in Japan is the three grades after elementary school.","585c8d38c8188dad"]
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "id": "e6-hero",
+  "g": 6,
+  "s": "english",
+  "t": "My hero",
+  "ja": "尊敬する人",
+  "status": "beta",
+  "words": [
+    ["hero","尊敬する人・ヒーロー"],
+    ["respect","尊敬する"],
+    ["because","〜だから"],
+    ["doctor","医者"],
+    ["scientist","科学者"],
+    ["teacher","先生"],
+    ["athlete","選手"],
+    ["brave","勇敢な"],
+    ["kind","親切な"],
+    ["she","彼女は"],
+    ["he","彼は"]
+  ],
+  "qs": [
+    ["\"Who is your hero?\" Which answer is correct?","My hero is my grandmother.",["I am your hero.","My hero are my parents.","My hero is Tokyo."],"Use My hero is plus a person when you name someone you admire.","9b672519007f5dbe"],
+    ["\"She ___ a doctor.\"","is",["are","am","be"],"Use is with she, because she means one person.","79ef058f5afc74dd"],
+    ["\"He ___ run very fast.\"","can",["cans","to can","canned"],"Can is followed by the basic verb and does not change for he.","fb7954e47e6a0f7e"],
+    ["\"My hero ___ a nurse when she was young.\"","was",["is","were","be"],"Was is the past form of is for one person.","5b5c513016c84556"],
+    ["\"I respect her ___ she helps people.\"","because",["but","although","then"],"Because gives the reason, so it fits before the reason.","f57c3a0a62f33a5e"],
+    ["Which is the best reason to respect someone?","Because she never gives up and helps others.",["Because I want a new bag.","Because it is Monday.","Because I ate lunch."],"A good reason describes what the person does well.","80f75b38b7d297d6"],
+    ["Which job teaches students at school?","teacher",["pilot","chef","scientist"],"A teacher helps students learn in a school.","e77985badb4caa88"],
+    ["Which person does experiments in a lab?","scientist",["athlete","singer","florist"],"A scientist tests ideas with experiments.","36dfc069ef14e874"],
+    ["Which person trains hard to win races and games?","athlete",["doctor","farmer","pilot"],"An athlete is a person who trains and competes in sports.","e392651360457c37"],
+    ["\"She ___ at a hospital.\"","works",["work","working","is work"],"With she, add -s to the verb: works.","3384148f7ea76963"],
+    ["Which pronoun do we use for a girl?","she",["he","it","they"],"She is used for a girl or woman; he is used for a boy or man.","7c4e2dc32bf4df42"],
+    ["What does \"respect\" mean?","to admire someone and think they are good",["to hate someone","to forget someone","to copy someone"],"Respect means you think someone is good and admire them.","ec7cb5843f339221"],
+    ["Which question asks who someone admires?","Who is your hero?",["Where is your hero?","When is your hero?","Why is your hero?"],"Who asks about a person, so it fits a question about a hero.","d93ff86311780422"],
+    ["\"She can ___ three languages.\"","speak",["speaks","spoke","speaking"],"After can, use the basic verb speak.","86b85ebafd525484"],
+    ["\"My hero is ___ athlete.\"","an",["a","some","two"],"Use an before a word that starts with a vowel sound, like athlete.","3504786dfb8223aa"],
+    ["What does \"hero\" mean?","a person you admire very much",["a person who is always sad","a person who is very old","a person who sells food"],"A hero is someone you look up to and admire.","e0916ebc5b5af7b7"],
+    ["How do you ask about someone's job?","What does she do?",["What is she do?","What do she does?","Where does she do?"],"Use What does plus he or she plus do to ask about a job.","a80cc302163d2b4f"],
+    ["Which adjective means \"not afraid\"?","brave",["shy","lazy","angry"],"Brave describes a person who does not fear danger.","5ca333940643da13"],
+    ["Which adjective means \"friendly and caring to others\"?","kind",["cold","noisy","tall"],"Kind describes someone who is friendly and helpful.","6ce72cb11865d3cf"],
+    ["Which sentence about respect is correct?","I respect him because he is kind.",["I respect because he is kind him.","I respect him because kind he is.","I respect him because is kind."],"Put the reason after because, and keep the subject before the verb.","726a1feb80ad3772"]
+  ]
+}

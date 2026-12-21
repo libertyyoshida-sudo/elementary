@@ -1,0 +1,20 @@
+{
+  "id": "m3-unknown",
+  "g": 3,
+  "s": "math",
+  "t": "Equations with a box",
+  "ja": "□を使った式",
+  "status": "beta",
+  "gen": "unknown",
+  "words": [
+    ["unknown number","わからない数"],
+    ["equation","式"],
+    ["add","たす"],
+    ["subtract","ひく"],
+    ["multiply","かける"],
+    ["divide","わる"],
+    ["answer","答え"],
+    ["check","確かめる"],
+    ["total","合計"]
+  ]
+}

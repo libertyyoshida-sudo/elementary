@@ -1,0 +1,20 @@
+{
+  "id": "m5-integer",
+  "g": 5,
+  "s": "math",
+  "t": "Multiples and divisors",
+  "ja": "偶数・奇数・倍数・約数",
+  "status": "beta",
+  "gen": "integer",
+  "words": [
+    ["multiple","倍数"],
+    ["divisor","約数"],
+    ["common multiple","公倍数"],
+    ["common divisor","公約数"],
+    ["least common multiple","最小公倍数"],
+    ["greatest common divisor","最大公約数"],
+    ["even number","偶数"],
+    ["odd number","奇数"],
+    ["prime number","素数"]
+  ]
+}

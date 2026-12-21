@@ -4,7 +4,7 @@
   "s": "english",
   "t": "Days, time and weather",
   "ja": "曜日・時こく・天気",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["Monday","月曜日"],
     ["Tuesday","火曜日"],
@@ -13,14 +13,36 @@
     ["Friday","金曜日"],
     ["Saturday","土曜日"],
     ["Sunday","日曜日"],
+    ["week","週"],
+    ["weather","天気"],
+    ["sunny","晴れ"],
     ["rainy","雨"],
-    ["sunny","晴れ"]
+    ["cloudy","くもり"],
+    ["snowy","雪が降る"],
+    ["windy","風が強い"],
+    ["o'clock","〜時（ちょうど）"],
+    ["get up","起きる"]
   ],
   "qs": [
-    ["What day comes after Tuesday?","Wednesday",["Monday","Thursday","Sunday"],"Mon, Tue, Wed…","4a02e76d48876967"],
-    ["土曜日 in English is…","Saturday",["Sunday","Friday","Thursday"],"土曜日 = Saturday.","4c00a3b67e69bddf"],
-    ["\"What time is it?\" — \"It's 7:30.\" means…","seven thirty",["seventeen thirty","three seventy","seven thirteen"],"7:30 = seven thirty.","9bad72f337b67a06"],
-    ["\"How's the weather?\" It's raining. You say…","It's rainy.",["It's Monday.","It's red.","I'm rainy."],"It's sunny / cloudy / rainy / snowy.","26839fb2ba060239"],
-    ["How many days are in a week?","seven",["five","ten","twelve"],"7 days a week.","ebf62ce957a17d7a"]
+    ["What day comes after Tuesday?","Wednesday",["Monday","Thursday","Sunday"],"Tuesday is followed by Wednesday.","4a02e76d48876967"],
+    ["Which English day is the doyobi (土曜日)?","Saturday",["Sunday","Friday","Thursday"],"doyobi (土曜日) means Saturday.","4c00a3b67e69bddf"],
+    ["How do you say 7:30 in English?","seven thirty",["seventeen thirty","three seventy","seven thirteen"],"7:30 is read as seven thirty.","9bad72f337b67a06"],
+    ["Which weather word describes a day with rain?","rainy",["sunny","windy","snowy"],"rainy means it is raining.","26839fb2ba060239"],
+    ["How many days are in a week?","seven",["five","ten","twelve"],"A week has seven days.","ebf62ce957a17d7a"],
+    ["Today is the day after Sunday. A friend asks, \"What day is it today?\" Which answer is right?","It's Monday.",["It's Sunday.","It's Saturday.","It's Wednesday."],"The day after Sunday is Monday.","a0eb88ab8c800b15"],
+    ["Which day comes right before Friday?","Thursday",["Saturday","Sunday","Wednesday"],"Thursday is the day just before Friday.","3be8063accfa1eef"],
+    ["Which two days make up the weekend?","Saturday and Sunday",["Friday and Saturday","Sunday and Monday","Monday and Tuesday"],"The weekend is Saturday and Sunday.","41a428a63055cb75"],
+    ["Which question asks the time?","What time is it?",["What day is it today?","How is the weather?","How many days are there?"],"What time is it? asks for the clock time.","1e141d7c3102f784"],
+    ["Which question asks about the weather?","How's the weather?",["What time is it?","What day is it today?","How old are you?"],"How's the weather? asks what the weather is like.","5622f0775f25251f"],
+    ["How do you say 9:00 in English?","nine o'clock",["nine clock","nine hours","ninth clock"],"o'clock is used for an exact hour.","9768865a77245887"],
+    ["A friend asks, \"What time do you get up?\" Which answer is right?","I get up at six thirty.",["I get up on Monday.","I get up very sunny.","I get up in the rainy."],"Answer a time question with a clock time.","6701fbf3c3ebb446"],
+    ["Which word goes before a clock time, like \"___ seven thirty\"?","at",["on","in","to"],"We say at seven thirty.","cbabc6bf113407c7"],
+    ["Which word goes before a day name, like \"___ Friday\"?","on",["at","in","to"],"We say on Friday.","5556ed789df1aca6"],
+    ["The sun is shining and there are no clouds. Someone asks, \"How's the weather?\" Which answer is best?","It's sunny.",["It's Sunday.","I'm sunny.","It's red."],"Use It's with a weather word.","6ddb9ea168eb27aa"],
+    ["Strong wind is blowing. Which weather word fits?","windy",["sunny","snowy","hot"],"windy means there is a lot of wind.","7e4f632a9845dfe1"],
+    ["Which word means the sky has many clouds?","cloudy",["sunny","windy","hot"],"cloudy means clouds cover the sky.","17de00b7a267048f"],
+    ["Which word describes a day when snow falls?","snowy",["rainy","windy","sunny"],"snowy means snow is falling.","64e2a34c3bc5f56c"],
+    ["Why do we say \"It's sunny\" and not \"I'm sunny\"?","Weather is described with It, not I.",["Because the sun is a person.","Because sunny is a verb.","Because I'm is only used for time."],"It's is used to describe the weather.","4824936fd54f46b6"],
+    ["Which question asks about the day of the week?","What day is it today?",["What time is it?","How is the weather?","How many days are there?"],"What day is it today? asks for the day.","aa71002e184a81b2"]
   ]
 }

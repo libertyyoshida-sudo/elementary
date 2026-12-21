@@ -1,0 +1,19 @@
+{
+  "id": "m5-fracred",
+  "g": 5,
+  "s": "math",
+  "t": "Reducing and common denominators",
+  "ja": "約分・通分",
+  "status": "beta",
+  "gen": "fracRed",
+  "words": [
+    ["reduce","約分する"],
+    ["lowest terms","最も簡単な分数"],
+    ["common denominator","共通の分母"],
+    ["numerator","分子"],
+    ["denominator","分母"],
+    ["fraction","分数"],
+    ["common multiple","公倍数"],
+    ["divide","わる"]
+  ]
+}

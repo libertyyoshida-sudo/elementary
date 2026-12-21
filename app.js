@@ -147,6 +147,65 @@ const GEN = {
     if (k === 1) return Q(`A train goes ${d} km in ${t} hours. What is its speed per hour?`, s, `Speed = distance ÷ time = ${d} ÷ ${t} = ${s} km per hour.`, " km/h", [s + t]);
     { const o = Q(`You walk ${d} km at ${s} km per hour. How many hours does it take?`, t, `Time = distance ÷ speed = ${d} ÷ ${s} = ${t} hours.`, " hours", [t + 1, t + 2, t * 2]); return { ...o, w: o.w.map(v => v.replace(/^1 hours$/, "1 hour")) }; }
   },
+  decAdd2() {
+    const A = r(101, 999), B = r(11, 999), d = x => num(x / 100);
+    if (Math.random() < .5) return Q(`What is ${d(A)} + ${d(B)}?`, (A + B) / 100, `Line up the decimal points: ${d(A)} + ${d(B)} = ${d((A + B))}.`, "", [(A + B) / 10, (A + B) / 1000]);
+    const [x, y] = A > B ? [A, B] : [B, A]; return Q(`What is ${d(x)} − ${d(y)}?`, (x - y) / 100, `Line up the decimal points: ${d(x)} − ${d(y)} = ${d(x - y)}.`, "", [(x - y) / 10, (x - y) / 1000]);
+  },
+  decMulDiv() {
+    if (Math.random() < .5) { let a = r(11, 99); while (a % 10 === 0) a = r(11, 99); const b = r(2, 9); return Q(`What is ${num(a / 10)} × ${b}?`, a * b / 10, `${a} × ${b} = ${a * b}, then move the decimal point 1 place to the left: ${num(a * b / 10)}.`, "", [a * b / 100, a * b]); }
+    let q = r(11, 99); while (q % 10 === 0) q = r(11, 99); const d = r(2, 9);
+    return Q(`What is ${num(q * d / 10)} ÷ ${d}?`, q / 10, `${num(q * d / 10)} ÷ ${d} = ${num(q / 10)}, because ${num(q / 10)} × ${d} = ${num(q * d / 10)}.`, "", [q / 100, q]);
+  },
+  decDiv() {
+    if (Math.random() < .5) { const q = r(2, 12), b = r(2, 9); return Q(`What is ${num(q * b / 10)} ÷ ${num(b / 10)}?`, q, `Multiply both numbers by 10: ${q * b} ÷ ${b} = ${q}.`, "", [q / 10, q * 10]); }
+    const b = pick([2, 5]), n = r(2, 20), a = n * 10 / b; return Q(`What is ${n} ÷ ${num(b / 10)}?`, a, `Multiply both numbers by 10: ${n * 10} ÷ ${b} = ${a}.`, "", [a / 10, a * 10]);
+  },
+  order() {
+    const t = r(0, 2);
+    if (t === 0) { const a = r(2, 9), b = r(2, 9), c = r(2, 9); return Q(`What is ${a} + ${b} × ${c}?`, a + b * c, `Multiply first: ${b} × ${c} = ${b * c}. Then ${a} + ${b * c} = ${a + b * c}.`, "", [(a + b) * c]); }
+    if (t === 1) { const a = r(2, 9), b = r(2, 9), c = r(2, 9); return Q(`What is (${a} + ${b}) × ${c}?`, (a + b) * c, `Do the brackets first: ${a} + ${b} = ${a + b}. Then ${a + b} × ${c} = ${(a + b) * c}.`, "", [a + b * c]); }
+    const d = r(2, 9), q = r(2, 9), a = d * q + r(1, 20); return Q(`What is ${a} − ${d} × ${q}?`, a - d * q, `Multiply first: ${d} × ${q} = ${d * q}. Then ${a} − ${d * q} = ${a - d * q}.`, "", [(a - d) * q]);
+  },
+  unknown() {
+    const t = r(0, 3), a = r(2, 9), b = r(10, 60);
+    if (t === 0) return Q(`□ + ${a} = ${b}. What is □?`, b - a, `□ = ${b} − ${a} = ${b - a}.`, "", [b + a]);
+    if (t === 1) return Q(`${b} − □ = ${a}. What is □?`, b - a, `□ = ${b} − ${a} = ${b - a}.`, "", [b + a]);
+    const m = r(2, 9), p = r(2, 9);
+    if (t === 2) return Q(`□ × ${m} = ${m * p}. What is □?`, p, `□ = ${m * p} ÷ ${m} = ${p}.`, "", [m * p * m]);
+    return Q(`□ ÷ ${m} = ${p}. What is □?`, m * p, `□ = ${p} × ${m} = ${m * p}.`, "", [p / m < 1 ? p + m : p / m]);
+  },
+  integer() {
+    const t = r(0, 2); let p = r(2, 9), q = r(2, 9), g = r(2, 6);
+    while (p === q || gcd(p, q) !== 1) { p = r(2, 9); q = r(2, 9); }
+    const a = g * p, b = g * q;
+    if (t === 0) return Q(`What is the greatest common divisor of ${a} and ${b}?`, g, `The biggest number that divides both ${a} and ${b} is ${g}.`, "", [a * b / g, a - b > 0 ? a - b : b - a, 1]);
+    if (t === 1) return Q(`What is the least common multiple of ${a} and ${b}?`, a * b / g, `The smallest number that both ${a} and ${b} divide into is ${a * b / g}.`, "", [a * b, g, a + b]);
+    const k = r(3, 9), m = r(3, 12); return Q(`Which number is the ${m}th multiple of ${k}?`, k * m, `${k} × ${m} = ${k * m}.`, "", [k + m, k * (m + 1), k * m + 1]);
+  },
+  fracRed() {
+    const g = r(2, 6); let A = r(1, 7), B = r(2, 9); while (A >= B || gcd(A, B) !== 1) { A = r(1, 7); B = r(2, 9); }
+    if (Math.random() < .5) { const ans = `${A}/${B}`, w = new Set([`${A + 1}/${B}`, `${A}/${B + 1}`, `${A * g}/${B}`, `${B}/${A}`]); w.delete(ans); return { q: `Reduce ${A * g}/${B * g} to lowest terms.`, a: ans, w: [...w].slice(0, 3), x: `Divide the top and bottom by ${g}: ${A * g}/${B * g} = ${ans}.` }; }
+    let d1 = r(2, 6), d2 = r(2, 6); while (d1 === d2) d2 = r(2, 6);
+    const L = d1 * d2 / gcd(d1, d2), ans = `${L}`; const w = new Set([`${d1 * d2 * 2}`, `${d1 + d2}`, `${gcd(d1, d2)}`, `${L + d1}`]); w.delete(ans); if (L === d1 * d2) w.add(`${d1 * d2 + L}`);
+    return { q: `You add 1/${d1} and 1/${d2}. What is the smallest common denominator?`, a: ans, w: [...w].slice(0, 3), x: `The smallest number that ${d1} and ${d2} both divide into is ${L}.` };
+  },
+  per() {
+    const t = r(0, 1);
+    if (t === 0) { const m = r(2, 9), area = r(4, 12) * m; return Q(`${area} people are in a room of ${area / m} m². How many people per m²?`, m, `${area} ÷ ${area / m} = ${m} people per m².`, " people", [area - area / m, area / m]); }
+    const km = r(2, 9) * 10, L = r(2, 9), a = km * L; return Q(`A car goes ${a} km using ${L} L of gasoline. How many km per L?`, km, `${a} ÷ ${L} = ${km} km per L.`, " km", [L, a - L]);
+  },
+  letter() {
+    const t = r(0, 1), x = r(2, 9), a = r(2, 9), b = r(1, 9);
+    if (t === 0) return Q(`When x = ${x}, what is the value of ${a}x + ${b}?`, a * x + b, `${a} × ${x} + ${b} = ${a * x} + ${b} = ${a * x + b}.`, "", [a + x + b, a * (x + b)]);
+    return Q(`A pencil costs ${a} yen. What is the price of x pencils? When x = ${x}, what is the price?`, a * x, `Price = ${a} × x. When x = ${x}, ${a} × ${x} = ${a * x} yen.`, " yen", [a + x, a * x + a]);
+  },
+  volume2() {
+    const t = r(0, 2), h = r(2, 10);
+    if (t === 0) { const b = r(2, 9), c = r(2, 9); return Q(`A prism has a rectangular base of ${b} cm × ${c} cm. Its height is ${h} cm. What is its volume?`, b * c * h, `Base area × height = ${b} × ${c} × ${h} = ${b * c * h} cm³.`, " cm³", [b * c + h, b * c * h / 2]); }
+    if (t === 1) { const A = r(4, 30), vol = A * h; return Q(`A prism has a base area of ${A} cm² and a height of ${h} cm. What is its volume?`, vol, `Base area × height = ${A} × ${h} = ${vol} cm³.`, " cm³", [A + h, vol * 2]); }
+    const rad = r(2, 6), v = 314 * rad * rad * h / 100; return Q(`A cylinder has a radius of ${rad} cm and a height of ${h} cm. What is its volume? (π = 3.14)`, v, `Base area = 3.14 × ${rad} × ${rad} = ${num(314 * rad * rad / 100)} cm². Volume = ${num(314 * rad * rad / 100)} × ${h} = ${num(v)} cm³.`, " cm³", [314 * rad * h / 100, 314 * rad * 2 * rad * 2 * h / 100]);
+  },
   volume() {
     if (Math.random() < .3) { const a = r(2, 10); return Q(`A cube has edges of ${a} cm. What is its volume?`, a ** 3, `${a} × ${a} × ${a} = ${a ** 3} cm³.`, " cm³", [a * a, a * 12]); }
     const l = r(2, 12), w = r(2, 10), h = r(2, 10); return Q(`A box is ${l} cm × ${w} cm × ${h} cm. What is its volume?`, l * w * h, `Length × width × height = ${l} × ${w} × ${h} = ${l * w * h} cm³.`, " cm³", [l + w + h, l * w]);

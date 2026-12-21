@@ -1,0 +1,19 @@
+{
+  "id": "m5-volume",
+  "g": 5,
+  "s": "math",
+  "t": "Volume of boxes and cubes",
+  "ja": "体積（直方体・立方体）",
+  "status": "beta",
+  "gen": "volume",
+  "words": [
+    ["volume","体積"],
+    ["cube","立方体"],
+    ["cubic centimeter","立方センチメートル"],
+    ["rectangular box","直方体"],
+    ["length","長さ"],
+    ["width","横"],
+    ["height","高さ"],
+    ["unit cube","単位立方体"]
+  ]
+}

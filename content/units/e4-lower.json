@@ -1,0 +1,43 @@
+{
+  "id": "e4-lower",
+  "g": 4,
+  "s": "english",
+  "t": "Lowercase letters and spelling",
+  "ja": "アルファベット（小文字）",
+  "status": "beta",
+  "words": [
+    ["lowercase letter","小文字"],
+    ["capital letter","大文字"],
+    ["alphabet","アルファベット"],
+    ["vowel","母音字（a, e, i, o, u）"],
+    ["consonant","子音字"],
+    ["alphabetical order","アルファベット順"],
+    ["dictionary","辞書"],
+    ["apple","りんご"],
+    ["bird","鳥"],
+    ["milk","牛乳"]
+  ],
+  "qs": [
+    ["Which lowercase letter is the small form of \"A\"?","a",["e","o","q"],"The small letter for A is a.","48f240a4b57e6bba"],
+    ["Which capital letter is the big form of \"g\"?","G",["C","Q","J"],"The capital letter for g is G.","2a75099cd3ca8a1c"],
+    ["How can you tell \"b\" from \"d\"?","The round part of b is on the right, and the round part of d is on the left.",["b has a dot on top and d does not.","b is taller than d.","They are the same letter written two ways."],"Look at which side the round part is on.","9dba388f6d8f29cb"],
+    ["Which word begins with the letter b?","bird",["cat","egg","sun"],"bird starts with the letter b.","24aeb33268e8f76b"],
+    ["Which word begins with the letter m?","milk",["bread","egg","juice"],"milk starts with the letter m.","6c6de34411f08644"],
+    ["Which word begins with the letter s?","star",["tree","moon","cake"],"star starts with the letter s.","1f4ad943d372c8d8"],
+    ["Which word begins with the letter c?","cup",["dog","fish","pen"],"cup starts with the letter c.","bf294e76a3ad3feb"],
+    ["How do you spell \"cat\"?","c-a-t",["k-a-t","c-t-a","c-a-y"],"cat is spelled c, a, t.","ca21ddf40563b25d"],
+    ["How do you spell \"dog\"?","d-o-g",["d-o-b","g-o-d","d-g-o"],"dog is spelled d, o, g.","a40eea06fbfde637"],
+    ["Which is the correct spelling of \"sun\"?","s-u-n",["s-o-n","z-u-n","s-u-m"],"sun is spelled s, u, n; son is a different word.","3e7a46039f14ad77"],
+    ["Which letter comes right after \"k\"?","l",["j","m","n"],"In the alphabet, l comes right after k.","4e3bfb503f186ed0"],
+    ["Which letter comes between \"f\" and \"h\"?","g",["e","i","j"],"The letter between f and h is g.","6093b8162e2e4bd5"],
+    ["Which letter comes right before \"q\"?","p",["r","o","t"],"p comes right before q.","1685b2b38dc40821"],
+    ["Which letter is the fifth letter of the alphabet?","e",["d","f","i"],"The first five letters are a, b, c, d, e.","69e4e8158c783cb6"],
+    ["How many letters are in the English alphabet?","twenty-six",["twenty-four","twenty-five","twenty-eight"],"The English alphabet has 26 letters.","2113aec9feb9578c"],
+    ["Which letter is a vowel?","e",["b","k","s"],"The vowels are a, e, i, o and u.","4eec780ad42806c4"],
+    ["Which letter is a consonant?","t",["a","i","u"],"A consonant is a letter that is not a vowel.","9b8fc87a19874d0c"],
+    ["Why do dictionaries put words in alphabetical order?","So we can find a word quickly by following the letters in order.",["Because longer words always come first.","To show which words are used most in English.","To make the letters look pretty."],"Alphabetical order helps us find words fast.","04e41a4435e46ffe"],
+    ["When do we use a capital letter?","At the start of a sentence and for names.",["For every letter in a word.","Only for the last letter of a word.","Only for numbers."],"Capital letters start sentences and names.","1d5d1f26aa34f1ce"],
+    ["What is the first letter of the alphabet?","a",["b","c","z"],"a is the first letter of the alphabet.","2e4881c5eb33e090"],
+    ["Which letter is the last letter of the alphabet?","z",["y","x","w"],"z is the 26th and last letter.","fb7b2c3b58b22d1f"]
+  ]
+}

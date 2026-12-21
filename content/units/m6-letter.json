@@ -1,0 +1,19 @@
+{
+  "id": "m6-letter",
+  "g": 6,
+  "s": "math",
+  "t": "Letters in expressions",
+  "ja": "文字と式",
+  "status": "beta",
+  "gen": "letter",
+  "words": [
+    ["letter","文字"],
+    ["expression","式"],
+    ["value","値"],
+    ["price","ねだん"],
+    ["unknown","わからない数"],
+    ["substitute","あてはめる"],
+    ["equation","等式"],
+    ["variable","変数"]
+  ]
+}

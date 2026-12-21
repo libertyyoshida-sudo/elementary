@@ -2,14 +2,18 @@
   "id": "m6-volume",
   "g": 6,
   "s": "math",
-  "t": "Volume",
-  "ja": "体積",
-  "status": "unreviewed",
-  "gen": "volume",
+  "t": "Volume of prisms and cylinders",
+  "ja": "角柱・円柱の体積",
+  "status": "beta",
+  "gen": "volume2",
   "words": [
     ["volume","体積"],
-    ["cube","立方体"],
+    ["prism","角柱"],
+    ["cylinder","円柱"],
+    ["base area","底面積"],
+    ["height","高さ"],
+    ["radius","半径"],
     ["cubic centimeter","立方センチメートル"],
-    ["prism","角柱"]
+    ["pi","円周率"]
   ]
 }
