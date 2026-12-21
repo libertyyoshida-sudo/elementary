@@ -4,19 +4,42 @@
   "s": "social",
   "t": "Industry and information",
   "ja": "工業生産・情報",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["industry","工業"],
+    ["industrial zone","工業地帯"],
+    ["Pacific Belt","太平洋ベルト"],
+    ["Keihin Industrial Zone","京浜工業地帯"],
+    ["Chukyo Industrial Zone","中京工業地帯"],
     ["assembly line","流れ作業"],
+    ["robot","ロボット"],
     ["export","輸出"],
     ["import","輸入"],
-    ["media","メディア"]
+    ["raw material","原材料"],
+    ["newspaper","新聞"],
+    ["media","メディア"],
+    ["personal information","個人情報"]
   ],
   "qs": [
-    ["The belt of industry along the Pacific coast is the…","Pacific Belt",["Snow Belt","Rice Belt","Green Belt"],"太平洋ベルト.","00f7cfa965b9dfd0"],
-    ["Which industrial zone has the greatest value of products?","Chukyo (around Nagoya)",["Hanshin","Keihin","Kitakyushu"],"Cars make Chukyo the largest by value of shipments.","22bd1b571337b12e"],
-    ["Selling goods to other countries is…","exporting",["importing","recycling","farming"],"Japan exports cars and machines.","2ac693e564af0bcd"],
+    ["The belt of industry along the Pacific coast is the…","Pacific Belt (太平洋ベルト)",["Snow Belt","Rice Belt","Green Belt"],"The Pacific Belt (太平洋ベルト) is a long line of factories from Tokyo to Kitakyushu.","00f7cfa965b9dfd0"],
+    ["Which industrial zone has the greatest value of products?","Chukyo (中京工業地帯, around Nagoya)",["Hanshin (阪神工業地帯)","Keihin (京浜工業地帯)","Kitakyushu (北九州工業地帯)"],"Cars make Chukyo (中京工業地帯) the largest by value of shipments.","22bd1b571337b12e"],
+    ["Selling goods to other countries is…","exporting",["importing","storing goods","shipping goods inside Japan"],"Japan exports cars and machines.","2ac693e564af0bcd"],
     ["Japan imports almost all of its…","oil",["rice","cars","paper"],"Almost all oil is imported, mostly from the Middle East.","5364febe6da9f772"],
-    ["When you use the internet, you should…","check if information is true",["believe everything","share passwords","post your address"],"Be a careful media user.","c686430b409fa081"]
+    ["Which is the most trustworthy source for a school report?","a book or an official website",["a rumor on social media","a stranger's comment","an ad that promises prizes"],"Check who made the information and why before you use it.","6ddfeb596acaa339"],
+    ["Which industrial zone is around Tokyo and Yokohama?","Keihin (京浜工業地帯)",["Hanshin (阪神工業地帯)","Chukyo (中京工業地帯)","Kitakyushu (北九州工業地帯)"],"The Keihin Industrial Zone (京浜工業地帯) is around Tokyo and Yokohama.","8f1d24706b77bc1d"],
+    ["Which industrial zone is around Osaka and Kobe?","Hanshin (阪神工業地帯)",["Keihin (京浜工業地帯)","Chukyo (中京工業地帯)","Seto Inland Sea (瀬戸内工業地域)"],"The Hanshin Industrial Zone (阪神工業地帯) is around Osaka and Kobe.","b1f1c66412bd1e8f"],
+    ["Which industrial area includes Okayama, Hiroshima and Yamaguchi, along the sea in western Japan?","the Seto Inland Sea area (瀬戸内工業地域)",["Keihin (京浜工業地帯)","Hanshin (阪神工業地帯)","Chukyo (中京工業地帯)"],"The Seto Inland Sea area has oil refining and chemical factories along the coast.","ac7a2b23a19da67b"],
+    ["Which industrial zone is in northern Kyushu?","Kitakyushu (北九州工業地帯)",["Keihin (京浜工業地帯)","Chukyo (中京工業地帯)","Seto Inland Sea (瀬戸内工業地域)"],"The Kitakyushu Industrial Zone (北九州工業地帯) is in northern Kyushu.","7fbb3044143aba45"],
+    ["Why are most of Japan's factories on the Pacific side?","Big cities, ports and flat land are there.",["The Pacific side has more mountains.","The Pacific side has no roads.","The Pacific side has no people."],"Cities, ports and flat land make it easy to make and ship products.","7622a113c067de84"],
+    ["Why do car factories use an assembly line (流れ作業)?","Each worker does one step, so many cars are made quickly.",["Each worker builds a whole car alone.","It makes cars slower to build.","It is used only for paper products."],"An assembly line (流れ作業) splits the work into steps, so each step is done quickly and in order.","6df5129fa16d2106"],
+    ["Why do car factories use robots?","They do heavy or exact work quickly and safely.",["They design the cars.","They sell the cars to customers.","They replace all the managers."],"Robots (ロボット) help with welding and other exact or heavy tasks.","e2156a88a0b764ae"],
+    ["Most factories in Japan are…","small factories",["large factories only","factories run by the government","factories with no workers"],"Many small factories (中小工場) make parts for bigger companies.","ed3bd9f3055de786"],
+    ["Why does Japan import many raw materials (原材料)?","Japan has few natural resources such as oil and iron ore.",["Raw materials are cheaper in Japan.","Japan has too many forests.","Japan does not need raw materials."],"Japan has few natural resources, so it imports raw materials and makes products from them.","abca7cf7f6ea50a8"],
+    ["Japan imports most of its iron ore (鉄鉱石), which is used to make…","steel",["rice","paper","milk"],"Steel is made from iron ore, and Japan imports most of the iron ore it uses.","4e043f2a958aa5b8"],
+    ["Which medium is printed on paper and delivered every morning?","newspaper (新聞)",["television","the internet","radio"],"A newspaper (新聞) is printed on paper. TV, radio and the internet use screens or sound.","909d357698c9ec41"],
+    ["Which medium sends news with moving pictures and sound?","television (テレビ)",["newspaper (新聞)","magazines","books"],"Television (テレビ) uses pictures and sound to show the news.","a22f9012974ed667"],
+    ["Why should you check information from the internet before you trust it?","Anyone can post false information online.",["Internet news is always checked by the government.","Only old news can be false.","The internet never makes mistakes."],"Because anyone can post, false information can spread, so checking is important.","49acbbbbf3cb2acc"],
+    ["Why should you not post your home address online?","Strangers could misuse it and find you.",["It makes your post look more popular.","It helps your computer run faster.","It makes your photos clearer."],"Personal information (個人情報) can be misused, so keep it private.","d26694944774fd7f"],
+    ["Which is a safe way to protect your online account?","Use a strong password and do not share it.",["Use your birthday as your password.","Share your password with friends.","Write your password in a public post."],"A strong, private password helps keep your account safe.","331c141f8506ac25"]
   ]
 }

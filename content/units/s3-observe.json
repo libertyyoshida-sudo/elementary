@@ -1,0 +1,42 @@
+{
+  "id": "s3-observe",
+  "g": 3,
+  "s": "science",
+  "t": "Observing nature around us",
+  "ja": "身近な自然の観察",
+  "status": "beta",
+  "words": [
+    ["observe","観察する"],
+    ["observation","観察"],
+    ["magnifying glass","虫めがね"],
+    ["sketch","スケッチ"],
+    ["record","記録する"],
+    ["pill bug","ダンゴムシ"],
+    ["earthworm","ミミズ"],
+    ["snail","カタツムリ"],
+    ["damp","しめった"],
+    ["ruler","ものさし"]
+  ],
+  "qs": [
+    ["Which tool helps you see the small parts of a plant more clearly?","a magnifying glass (虫めがね)",["a mirror (かがみ)","a ruler (ものさし)","a thermometer (温度計)"],"A magnifying glass makes small things look bigger so you can see details.","1ec718b67f41e63f"],
+    ["Why should you draw a sketch when you observe a plant?","to record its shape and color so you can compare later",["to show that the plant is alive","to make the plant grow faster","to show your drawing skills to others only"],"A sketch keeps a record of what you saw, so you can compare it later.","ae5118878cfea61e"],
+    ["Why must you never look at the sun through a magnifying glass?","The lens gathers strong sunlight and can hurt your eyes.",["The glass becomes too heavy to hold.","The sun turns the lens into a mirror.","The sun becomes too dark to see."],"A magnifying glass gathers sunlight into one spot, which can badly damage your eyes.","ead2cfcad8263a9e"],
+    ["Which sentence is an observation, not a guess?","The leaf is green and has smooth edges.",["The leaf will fall off tomorrow.","The insect is angry at us.","The stone is hungry."],"An observation describes what you can see, hear, smell, or touch.","f91decf56ac3340d"],
+    ["Where would you most likely find a pill bug (ダンゴムシ)?","under a stone or fallen leaves",["on the top of a tall tree in the sun","in the middle of a hot, dry road","in open sand at noon"],"Pill bugs live in cool, damp places under stones and fallen leaves.","c1f4389806ba0c00"],
+    ["Why do small animals often hide under stones or leaves?","They like cool, damp places and stay safe there.",["They want to be seen by birds.","They are looking for light to make food.","They want to grow taller than the stones."],"Cool, damp hiding places keep small animals from drying out and from enemies.","e582e7222c7e3403"],
+    ["Which action is dangerous during an outdoor observation?","putting an unknown plant or berry in your mouth",["drawing the plant in your notebook","looking at a leaf with a magnifying glass","touching a leaf gently with your fingers"],"Some plants are poisonous, so never taste anything you find outside.","623c38827e998e02"],
+    ["Why is it useful to observe the same plant on several days?","to see how it changes over time",["because the first look is always wrong","to finish the observation in one minute","to avoid writing any notes"],"Comparing observations on different days shows changes that one look cannot show.","703d763b0b95b40b"],
+    ["How can you safely smell a flower?","wave the air toward your nose with your hand",["put your nose right on the flower and breathe in hard","crush the flower and sniff it","taste it to check the smell"],"Fanning the air with your hand keeps you from breathing in too much at once.","ac7f3d5c83466c20"],
+    ["What does a pill bug do when it is touched?","rolls into a ball",["flies away quickly","turns into a snail","hides its legs in its tail"],"Pill bugs roll into a ball to protect themselves.","4699f0682af01da3"],
+    ["How do you measure the length of a leaf?","place a ruler from the base of the leaf to the tip",["measure only the widest part","count the veins instead","guess it with your eyes only"],"A ruler gives a fair length when you measure from one end to the other.","79dc81349b87821a"],
+    ["What does observation mean in science?","looking carefully at something to learn about it",["changing something on purpose to see what happens","guessing the answer without looking","buying something to test it"],"Observation means watching closely and recording what you notice, without changing anything.","8a817f4cce868364"],
+    ["Why should you write down what you expect to see before an observation?","to compare your prediction with what you really see",["to make the observation take less time","so the teacher knows your name","to avoid looking at the object"],"Comparing a prediction with the result helps you think about why things happen.","5fcdd3435ddc6f46"],
+    ["Where do earthworms (ミミズ) usually live?","in the soil",["on the tops of tall trees","in clear, deep water","in hot sand at the beach"],"Earthworms live in soil and move through it.","a80753c6dec24871"],
+    ["Where do snails (カタツムリ) usually live?","in damp places such as shady plants and wet ground",["in hot, dry sand in the sun","high in the air","on the top of a bare, dry rock"],"Snails need moist places so their bodies do not dry out.","74f28231cc4f1839"],
+    ["What should a good observation card include?","the date, the weather, and a sketch",["your favorite food","the price of the flower pot","the name of your teacher's car"],"A date, the weather, and a sketch help you compare observations later.","d8de426c1af224ce"],
+    ["Which features of a plant leaf should you observe?","its shape, color, and size",["the price of the seeds","the name of the flower pot","the number of birds nearby"],"Shape, color, and size are good things to compare among leaves.","87cecf3874379853"],
+    ["Why do we share our observations with a group?","to compare different ideas and notice more",["to prove that one person is right","to make the observation shorter","to avoid writing a record"],"Different people often notice different things, so sharing helps everyone learn more.","f3cca841efbda46f"],
+    ["What do pill bugs (ダンゴムシ) eat?","dead leaves",["fresh fish","honey","bread from a bakery"],"Pill bugs eat dead leaves and other plant bits on the ground.","d9ee961e2e9a37af"],
+    ["Which sense do you use to find out whether a leaf is smooth?","touch",["smell","hearing","taste"],"You touch the leaf with your fingers to feel its surface.","998463d46af2069f"]
+  ]
+}

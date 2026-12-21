@@ -4,18 +4,37 @@
   "s": "science",
   "t": "Sun, shadows and light",
   "ja": "太陽とかげ・光",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["shadow","かげ"],
     ["sunlight","日光"],
+    ["shade","日陰（日光が直接当たらない所）"],
+    ["sun","太陽"],
+    ["reflect","反射する"],
     ["mirror","かがみ"],
-    ["magnifying glass","虫めがね"]
+    ["magnifying glass","虫めがね"],
+    ["thermometer","温度計"]
   ],
   "qs": [
-    ["Shadows form on the side ___ the sun.","opposite",["same as","above","inside"],"Light is blocked, so the shadow is on the opposite side.","67da9c6527d2e38f"],
-    ["The sun moves across the sky from…","east to west",["west to east","north to south","south to north"],"It rises in the east, is in the south at noon, sets in the west.","9de9963f0c0edd20"],
-    ["Where is the sun at noon (in Japan)?","in the south",["in the north","in the east","in the west"],"At noon the sun is high in the south.","725a3b0145b17ca6"],
-    ["A magnifying glass can make light…","gather to one bright, hot spot",["disappear","colder","turn into water"],"It collects sunlight into a small spot.","dc21c2f37fc56b4e"],
-    ["Where the sun shines, the ground is…","warmer and drier",["colder and wetter","always the same","darker"],"Sunlight warms the ground.","c509048d585c3133"]
+    ["Shadows form on the side ___ the sun.","opposite",["the same side as","above","inside"],"Light is blocked, so the shadow is on the opposite side.","67da9c6527d2e38f"],
+    ["In Japan, the sun moves across the sky from…","east to west",["west to east","north to south","south to north"],"It rises in the east, is in the south at noon, and sets in the west.","9de9963f0c0edd20"],
+    ["In Japan, where is the sun at noon?","in the south",["in the north","in the east","in the west"],"At noon the sun is high in the south.","725a3b0145b17ca6"],
+    ["What can a magnifying glass do with sunlight?","gather it into one bright, hot spot",["make it disappear","make it colder","turn it into water"],"It collects sunlight into a small spot, so never look at the sun through it.","dc21c2f37fc56b4e"],
+    ["Compared with shade, the ground in the sun is…","warmer and drier",["colder and wetter","always the same","darker"],"Sunlight warms the ground and dries it.","c509048d585c3133"],
+    ["In Japan, which way does a shadow point in the morning?","west",["east","north","south"],"In the morning the sun is in the east, so the shadow points west.","4ee48662d62755e4"],
+    ["Why does a shadow form behind an object?","The object blocks the light from reaching that place.",["The object makes light bend around it.","The ground makes the shadow.","Sunlight turns into darkness."],"Light cannot get past the object, so the place behind it stays dark.","84ba20eea117699e"],
+    ["In Japan, which way does a shadow point at noon?","north",["south","east","west"],"At noon the sun is in the south, so the shadow points north.","9a308e8c93455ff9"],
+    ["When is a shadow shortest on a sunny day?","at noon",["early in the morning","at sunset","at night"],"The sun is highest at noon, so the shadow is shortest.","ec8f0bdb818a1563"],
+    ["Why is a shadow longer in the morning than at noon?","The sun is lower in the sky.",["The sun is hotter in the morning.","The ground is wetter in the morning.","Shadows stop moving in the morning."],"A low sun makes a long shadow, and a high sun makes a short one.","ae9989818c30e183"],
+    ["What does a mirror do with sunlight?","It reflects the light to another place.",["It keeps the light inside the mirror.","It turns the light into a shadow.","It makes the light disappear."],"A mirror reflects light, so it can send sunlight into a shady place.","27242114e2e299c1"],
+    ["Why must you never look directly at the sun?","It can seriously hurt your eyes.",["It only makes the sun look smaller.","It is just bright, so it does no harm.","It makes the sky turn a different color."],"Sunlight is strong enough to damage your eyes, so never look at it.","8425e4e75ca888b9"],
+    ["Light usually travels…","in straight lines",["in curves","only downward","around corners"],"Light moves in straight lines, so a shadow has a clear outline.","fdde999f4f264201"],
+    ["What does the shape of a shadow show?","the outline of the object that blocks the light",["the inside color of the object","the size of the sun","the weight of the object"],"A shadow shows the outline of the object that blocks the light.","84c99fcf0c6dd1fe"],
+    ["What do you call a place where sunlight does not reach directly?","shade",["reflection","lens","sunrise"],"Shade is a place out of direct sunlight, for example under a tree.","8977fbcc856776f6"],
+    ["Why do we compare the ground in the sun with the ground in the shade?","To see how sunlight changes the ground.",["To see how the wind moves the ground.","To find out which ground has more shadows.","To count the stones in the ground."],"Comparing sunny and shady places shows the effect of sunlight on the ground.","40d4b8e77889ddb5"],
+    ["In Japan, which way does a shadow point in the afternoon?","east",["west","north","south"],"In the afternoon the sun is in the west, so the shadow points east.","60febb2210c739bc"],
+    ["What does a magnifying glass do to a small object?","It makes the object look bigger.",["It makes the object look smaller.","It makes the object look darker.","It makes the object move."],"A magnifying glass bends light so that the object looks larger when you look through it.","27c0125f70f004b1"],
+    ["Why does the shadow of an object move during the day?","The sun moves across the sky.",["The ground turns around.","Clouds push the shadow.","The object walks away."],"As the sun moves, the direction of the shadow changes.","c437a363ded79d8c"],
+    ["What is the light from the sun called?","sunlight",["moonlight","shade","reflection"],"Sunlight is the light that comes from the sun.","8dcbd4cdda81c2ff"]
   ]
 }
