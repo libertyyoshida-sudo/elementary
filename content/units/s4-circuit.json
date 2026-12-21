@@ -4,17 +4,42 @@
   "s": "science",
   "t": "Series and parallel circuits",
   "ja": "電流のはたらき",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["series circuit","直列つなぎ"],
     ["parallel circuit","へい列つなぎ"],
     ["electric current","電流"],
-    ["battery","かん電池"]
+    ["battery","かん電池"],
+    ["dry cell","かん電池"],
+    ["motor","モーター"],
+    ["bulb","豆電球"],
+    ["switch","スイッチ"],
+    ["circuit","回路"],
+    ["wire","導線"],
+    ["positive end","+極"],
+    ["negative end","-極"]
   ],
   "qs": [
     ["Two batteries in series make a motor spin…","faster",["slower","the same","backwards only"],"Series batteries give a bigger current.","76e0abb32d96cc8f"],
     ["Two batteries in parallel make a bulb shine…","about the same as one battery",["twice as bright","not at all","red"],"Parallel batteries last longer, but brightness stays similar.","86bda4054d77647e"],
     ["If you switch the + and – of a battery, a motor…","turns the other way",["stops forever","gets hot","turns faster"],"The current flows the other way.","036fa9aae5a7d849"],
-    ["A solar cell makes electricity from…","light",["sound","water","wind only"],"Stronger light, more electricity.","560d3cdf34267366"]
+    ["Why does a bulb go out when the switch is turned off?","The circuit is broken, so current cannot flow",["The batteries are used up at once","The bulb stores the electricity","The switch makes the current stronger"],"When the circuit is open, current stops flowing.","471463ad3db61c5a"],
+    ["In a circuit, current flows out from the + end of a battery and returns to the…","- end (negative end)",["+ end (positive end)","the switch","both ends at once"],"Current flows from the + end, through the wire, and back to the - end.","af15564aded21666"],
+    ["How can you light a bulb with a battery?","Connect the battery, bulb, and wire in a loop",["Connect only the bulb to one end of the battery","Leave a gap in the wire between the bulb and battery","Connect two bulbs with no battery"],"A bulb lights when current flows through a closed loop.","7ff7a119a2dc78de"],
+    ["What does an electric motor change electricity into?","motion (turning)",["light","sound only","heat only"],"A motor turns electricity into turning motion.","c3417eb5a1450383"],
+    ["What is electric current?","the flow of electricity through a circuit",["a kind of battery","the wire itself","the light from a bulb"],"Electric current is the flow of electricity through wires.","ae7e699b4ec2a6bb"],
+    ["Which two marks are on the ends of a dry cell?","+ and - (plus and minus)",["N and S","A and B","1 and 2"],"A dry cell has a + end and a - end.","000648dd69e39eca"],
+    ["Why does a circuit need a closed loop for a bulb to light?","Current can flow only around a complete loop",["Current gets stored in the loop","The loop makes the bulb hotter","A loop makes the battery stronger"],"Current flows only through a closed loop, so the bulb lights.","b3a0e43a7e093ed4"],
+    ["What does a switch do in a circuit?","It opens or closes the loop to stop or let current flow",["It makes the battery stronger","It changes current into light","It stores electricity for later"],"A switch turns the current on or off by opening or closing the loop.","5719f7a1e5bb025c"],
+    ["Two bulbs in series on one battery. Each bulb is…","dimmer than one bulb on the battery alone",["brighter than one bulb alone","exactly the same as one bulb alone","not lit at all"],"The current is smaller in a series circuit, so each bulb is dimmer.","70904dbafaf3a91f"],
+    ["What is the main benefit of connecting two batteries side by side (parallel)?","The batteries last longer",["The motor turns faster","The bulb becomes twice as bright","The current flows backwards"],"Batteries side by side share the work, so they stay useful longer.","5b2263bb82517d90"],
+    ["A hand-held solar cell (光電池) makes electricity when…","light shines on it",["it is put in cold water","it is covered with a metal sheet","it is shaken hard"],"A solar cell changes light into electricity.","1c73877682cfa1f8"],
+    ["If a solar cell gets more light, a motor connected to it…","turns faster",["turns slower","turns backwards","stops at once"],"More light makes a stronger current, so the motor turns faster.","1d784491b82fee27"],
+    ["In a circuit diagram, a battery has a long line and a short line. The long line is the…","+ end",["- end","switch","bulb"],"In a battery symbol, the long line is the + end and the short line is the - end.","28aaf985e7d880e9"],
+    ["A wire comes loose and no longer touches the battery. What happens to the bulb?","It goes out, because the loop is open",["It gets brighter, because the battery is full","It stays on, because the battery keeps current","It lights only in sunlight"],"A loose wire opens the loop, so no current flows and the bulb goes out.","9cf7a0e901541784"],
+    ["What is a bulb holder (ソケット) used for?","To hold the bulb and connect it to the wires",["To store electricity for the bulb","To change the color of the light","To turn the bulb into a motor"],"A socket holds the bulb firmly and connects it to the circuit.","b483da4199f7e832"],
+    ["What does a bulb change electricity into?","light and heat",["sound only","motion only","water"],"A bulb gives off light, and it also gets hot.","9df0dd2885085c0a"],
+    ["What is the job of a dry cell in a circuit?","To supply electricity to the circuit",["To make light by itself","To stop the current","To store heat for the wires"],"A dry cell is the power source that pushes current around the circuit.","5a6873149ff0b084"],
+    ["Which material lets electricity flow easily through a wire?","metal",["rubber","paper","wood"],"Metal lets electricity flow through it easily, so wires are made of metal.","0df77c8566bc98b9"]
   ]
 }

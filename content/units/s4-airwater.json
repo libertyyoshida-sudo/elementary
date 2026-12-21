@@ -1,0 +1,42 @@
+{
+  "id": "s4-airwater",
+  "g": 4,
+  "s": "science",
+  "t": "Properties of air and water",
+  "ja": "空気と水の性質",
+  "status": "beta",
+  "words": [
+    ["air","空気"],
+    ["syringe","注射器"],
+    ["plunger","注射器のおし子（ピストン）"],
+    ["tip","先（注射器の先の口）"],
+    ["compress","圧し縮める（体積を小さくする）"],
+    ["spring back","もとの形・大きさにもどる"],
+    ["air pump","空気ポンプ"],
+    ["air bubble","空気のあわ"],
+    ["take up space","場所をとる"],
+    ["gas","気体"]
+  ],
+  "qs": [
+    ["When you push the plunger of a syringe with its tip closed, what happens to the air inside?","It is squeezed into a smaller space",["It turns into water","It gets bigger","It disappears"],"Air can be squeezed, so it takes up less space when pushed.","5def68df2a31d28d"],
+    ["Why does the plunger move back when you let go of a syringe full of squeezed air?","Because the squeezed air pushes it back",["Because the syringe is magnetic","Because air becomes heavier","Because water pulls the plunger"],"Squeezed air pushes outward, so it springs back when released.","65dc251225da2fed"],
+    ["Why must the tip be closed when we push the plunger of an air syringe?","So the air cannot escape",["So the air turns into water","So the plunger moves faster","So the air becomes heavier"],"If the tip is open, the air escapes and cannot be squeezed.","cb3eb3f1755d5952"],
+    ["Why does the plunger of a syringe full of water hardly move when the tip is closed?","Because water cannot be squeezed much",["Because water is too light to push","Because water turns into air when pushed","Because the syringe is too big"],"Water is hard to squeeze, so the plunger stays almost in place.","388250bad97b4602"],
+    ["If the tip is open and we push the plunger of a syringe full of water, what happens?","Water comes out of the tip",["The plunger cannot move at all","Air rushes in and stops it","The water turns into air"],"With the tip open, the water can escape, so it flows out.","85e7e9699c70a70a"],
+    ["In the glass experiment, why does water not fill an upside-down glass (mouth down) that is pushed straight down into water?","Because the air inside the glass blocks the water",["Because glass is too heavy for water","Because water cannot enter any glass","Because the glass is already full of water"],"Air takes up space inside the glass, so the water cannot get in.","36b98a2c450d01a7"],
+    ["When a glass held upside down in water is tilted, what comes out of the glass?","Air bubbles",["Water vapor only","Ice","Nothing at all"],"The air escapes as bubbles, and water takes its place.","1c38708d1e6348e8"],
+    ["How does a hand pump put air into a ball?","Each push squeezes air through the pump into the ball",["It pumps water into the ball","It removes all the air from the ball","It makes the ball smaller"],"Pushing the pump squeezes air into the ball, so the ball becomes harder.","63d295a881eec562"],
+    ["When air is squeezed more and more, what happens to the push it gives back?","It pushes back harder",["It pushes back less","It stops pushing","It turns into water"],"The more air is squeezed, the stronger it pushes back.","5efa8eb3dfd5cc50"],
+    ["What shape does air take inside a container?","The shape of the container",["Its own round shape","A square shape only","The shape of a solid block"],"Air has no fixed shape and fills the space it is in.","c5361fc24d14520e"],
+    ["What state of matter is air?","Gas",["Solid","Liquid","Both solid and liquid"],"Air is a gas, like water vapor.","aa36b0fb982d6379"],
+    ["How can we know that air exists even though we cannot see it?","We feel it as wind, and blowing fills a balloon with air",["We see it as a white cloud","It has a fixed shape like a box","We can pour it into a cup"],"We feel air as wind, and we can fill a balloon by blowing air into it.","91a80e0d9ff3a817"],
+    ["A bag with its mouth closed is pushed down into water. Why does the water not fill the bag?","Because the air inside the bag takes up space",["Because plastic cannot be pushed under water","Because water cannot pass through any plastic","Because the bag is heavier than the water"],"The air inside the bag takes up space, so the water cannot take its place.","08960994fc580ce2"],
+    ["Why does a ball with more air inside bounce higher?","Because more squeezed air pushes back harder",["Because more air makes the ball heavier","Because the ball holds more water inside","Because air makes the rubber softer"],"A ball with more air is squeezed more, so it pushes back harder when it hits the ground.","c70213b20625fa1e"],
+    ["An air-pump toy gun shoots a cork. What pushes the cork out?","Compressed air pushing it out of the gun",["A magnet pulling the cork forward","Water pushing the cork out of the gun","Heat from a small fire inside the gun"],"Air is squeezed inside the gun, and when it is released it pushes the cork out.","21be869d4339fb97"],
+    ["A rocket toy is launched by air pumped into it. What makes the rocket go up?","Squeezed air pushing out of the rocket",["Ice forming inside the rocket","The rocket being lighter than the air","A magnet under the launch pad"],"Compressed air pushes out of the rocket, and that push sends the rocket up.","e2be805a5a5aa499"],
+    ["If you squeeze a plastic bottle full of air with its cap closed, what do you feel?","The air inside pushes back against your hand",["The bottle is too soft to feel anything","Water comes out through the cap","The bottle turns into water"],"The air inside is squeezed, and it pushes back on your hand.","d4c220ceff4c57ed"],
+    ["Why does a tire feel hard after we pump more air into it?","Because more squeezed air inside pushes back harder",["Because the rubber turns into water","Because the tire becomes lighter","Because pumping cools the air inside"],"More air is squeezed into the tire, so it pushes back harder and feels hard.","01925e8b5eaf0a3a"],
+    ["A plastic bottle full of air is pushed mouth-down into water with its cap off, then tilted. What comes out?","Air bubbles, and water goes into the bottle",["Only water comes out of the bottle","Nothing, because air is too light to leave","Ice forms inside the bottle"],"Air leaves as bubbles, and water takes its place inside the bottle.","2f39a6cddef3d099"],
+    ["Which is easier to squeeze: air or water?","Air, because air can be squeezed much more than water",["Water, because water is softer than air","Both are equally easy to squeeze","Neither can be squeezed at all"],"Air can be squeezed into a much smaller space, while water hardly changes its size.","c2f0d69b74fa8fb2"]
+  ]
+}

@@ -4,19 +4,42 @@
   "s": "science",
   "t": "Moon and stars",
   "ja": "月と星",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["moon","月"],
     ["star","星"],
     ["full moon","満月"],
     ["half moon","半月"],
-    ["constellation","星座"]
+    ["crescent moon","三日月"],
+    ["constellation","星座"],
+    ["Orion","オリオン座"],
+    ["summer triangle","夏の大三角"],
+    ["reflect","反射する"],
+    ["brightness","明るさ"],
+    ["color","色"],
+    ["south","南"],
+    ["pattern","並び方"]
   ],
   "qs": [
     ["The moon moves across the sky like the sun: from…","east to west",["west to east","north to south","it does not move"],"The moon rises in the east and sets in the west.","e91c574df20df4e3"],
     ["Stars have different…","colors and brightness",["shapes like squares","sounds","smells"],"Some stars look red, some white or blue.","45f28bc01f476360"],
-    ["The North Star (Polaris) is…","almost in the same place all night",["moving fast","only seen at noon","the sun"],"Polaris stays near north.","77b4634a2b735765"],
     ["What is the summer triangle made of?","three bright stars",["three moons","three planets","three clouds"],"Vega, Altair and Deneb.","987dd60e367ba727"],
-    ["The shape of the moon changes in about…","one month",["one day","one year","one week"],"About 29.5 days from full moon to full moon.","f6a33b05d436ade8"]
+    ["The shape of the moon changes in about…","one month",["one day","one year","one week"],"The moon goes through its shapes in about one month.","f6a33b05d436ade8"],
+    ["Why does the moon look like different shapes?","We see different parts of its sunlit side",["Its shape really changes every night","Clouds cover part of it","It turns into a new moon each night"],"The moon shines by reflecting sunlight, and the lit part we see changes.","b7cc454dbff022e5"],
+    ["A moon that looks completely round is called a…","full moon (満月)",["half moon (半月)","crescent moon (三日月)","star (星)"],"A full moon is seen when the whole lit side faces us.","204a020beb3d22bf"],
+    ["A thin moon shaped like a curved line is called a…","crescent moon (三日月)",["full moon (満月)","half moon (半月)","star (星)"],"A crescent moon has only a thin lit edge.","301a45ec8f887651"],
+    ["In the evening, a half moon is seen mostly in the…","south (南)",["north (北)","east (東)","west (西)"],"A half moon in the evening is seen in the southern sky.","875266a569161fa2"],
+    ["Why does the moon shine?","It reflects light from the sun",["It makes its own light like the sun","It is a star that glows","It gets light from the earth"],"The moon does not make light; it reflects sunlight.","cd65712a981d65a3"],
+    ["Do stars move across the sky during the night?","Yes, but their pattern stays the same",["No, they never move","Yes, and their pattern changes","Yes, they move closer to the moon"],"Stars move, but the shape of a star group stays the same.","d217f122c3921d0c"],
+    ["In which season is Orion easy to see in the evening?","winter",["summer","spring","autumn"],"Orion is a winter constellation.","e136d1c8ef750c56"],
+    ["Which constellation has three stars in a row in its middle?","Orion (オリオン座)",["Cassiopeia (カシオペヤ座)","the Big Dipper (北斗七星)","the summer triangle (夏の大三角)"],"The three stars in a row are the belt of Orion.","08c432ee977d8cf6"],
+    ["What do we call a group of stars that people have named, like Orion?","constellation (星座)",["galaxy (銀河)","planet (わく星)","comet (ほうき星)"],"A constellation is a group of stars that people have given a name.","2d7a8c7668befe5e"],
+    ["Which one stays almost still in the north sky, so it helps us find north?","the North Star (北極星)",["the Big Dipper (北斗七星)","Orion (オリオン座)","the summer triangle (夏の大三角)"],"The North Star hardly moves, while other stars seem to circle around it.","ff4cb77a307a1611"],
+    ["Which constellation has five stars arranged in a W shape?","Cassiopeia (カシオペヤ座)",["Orion (オリオン座)","the Big Dipper (北斗七星)","the summer triangle (夏の大三角)"],"Cassiopeia has five bright stars arranged in a W shape.","0b2cc97663b200f7"],
+    ["A star that looks very bright is called a…","first-magnitude star (1等星)",["sixth-magnitude star (6等星)","planet (わく星)","comet (ほうき星)"],"Stars are grouped by brightness, and 1st-magnitude stars look the brightest.","5086b1dc39e256b5"],
+    ["In which season are the stars of the summer triangle easy to see in the evening?","summer",["winter","spring","autumn"],"The summer triangle is best seen on summer evenings.","c5c3d08b334acca2"],
+    ["Which of these stars is part of the summer triangle?","Vega (ベガ)",["Rigel (リゲル)","Sirius (シリウス)","Polaris (ポラリス)"],"Vega, Altair and Deneb make up the summer triangle.","304517bb39133c90"],
+    ["Which way do stars seem to move across the sky during the night?","from east to west",["from west to east","from north to south","they do not move at all"],"Stars seem to move from east to west, but the pattern of each group stays the same.","9a7d296027ac6799"],
+    ["When a full moon rises in the east, what time of day is it?","around sunset",["around noon","around midnight","around sunrise"],"A full moon rises in the east at about the time the sun sets.","300cee51f394df00"]
   ]
 }

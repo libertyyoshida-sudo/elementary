@@ -1,0 +1,42 @@
+{
+  "id": "s4-temp",
+  "g": 4,
+  "s": "science",
+  "t": "Metals, water, air and temperature",
+  "ja": "金属・水・空気と温度",
+  "status": "beta",
+  "words": [
+    ["expand","ふくらむ（体積が大きくなる）"],
+    ["shrink","ちぢむ（体積が小さくなる）"],
+    ["heat","熱する"],
+    ["conduct heat","熱を伝える"],
+    ["metal","金属"],
+    ["ring","輪"],
+    ["flask","フラスコ"],
+    ["glass tube","ガラスの管"],
+    ["rise","上がる（上へ動く）"],
+    ["sink","しずむ（下へ動く）"]
+  ],
+  "qs": [
+    ["When a metal ball is heated, it can no longer pass through a metal ring. Why?","Because metal expands when heated",["Because metal shrinks when heated","Because heated metal becomes lighter","Because the ring melts into the ball"],"Heated metal gets bigger, so the ball is too big for the ring.","c17b06bd1db3d208"],
+    ["In a flask with a glass tube, how do we see that air expands when it is heated?","The colored water in the tube moves up",["The colored water in the tube moves down","The flask turns into water","The flask becomes colder"],"Warm air takes up more space and pushes the water up the tube.","007f692f0827d003"],
+    ["When a flask full of water with a glass tube is warmed, what happens to the water level in the tube?","It rises",["It falls","It stays exactly the same","It disappears"],"Water expands when heated, so its level goes up in the tube.","026e2d3fd06bf74d"],
+    ["When water is heated from the bottom of a pot, which water moves up?","The warm water",["The cold water","The water at the top","No water moves"],"Warm water rises, and cool water sinks to take its place.","1babc7e67a1ded27"],
+    ["When one end of a metal rod is heated, wax on the rod melts farther along over time. Why?","Because heat moves through the metal from the heated end",["Because wax moves down the rod by itself","Because metal becomes heavier when heated","Because the air carries the heat along the rod"],"Metal carries heat from the warm end to the other parts.","00e5d41cd14ebe8b"],
+    ["Which material conducts heat best?","Metal",["Wood","Plastic","Cloth"],"Metal carries heat quickly from one part to another.","cdf89efd011d77e8"],
+    ["What happens to a metal ball when it is cooled?","It gets smaller",["It gets bigger","It stays the same size","It becomes heavier"],"Metal shrinks when cooled, so the ball can pass through the ring again.","d6e91fabad43198a"],
+    ["When the air near a heater is warmed, which way does it move?","Upward",["Downward","Sideways only","It does not move"],"Warm air moves up, and cooler air moves down to take its place.","6c75e1078300359d"],
+    ["Which of these expands when it is heated: air, water and metal?","All of them",["Only metal","Only air","None of them"],"Air, water and metal all expand when heated.","534115b8dffa0f83"],
+    ["A balloon is put on a flask, and the flask is warmed in hot water. Why does the balloon get bigger?","Because the air in the flask expands when it is warmed",["Because the flask absorbs water and swells","Because warm air becomes heavier and sinks into the balloon","Because the rubber balloon soaks up hot water and grows"],"Warmed air takes up more space, so it fills the balloon and makes it bigger.","2a53f8bd1c4c517d"],
+    ["A dented ping-pong ball is put into hot water and its round shape comes back. Why?","Because the air inside the ball expands when it is warmed",["Because hot water melts the dent away","Because the ball becomes heavier in hot water","Because the plastic shrinks when it is heated"],"Warm air inside the ball pushes outward, so the dent pops back out.","f4395d6baf020d19"],
+    ["A balloon with air inside is put in a freezer. What happens to the balloon?","It gets smaller, because the air inside shrinks when it is cooled",["It gets bigger, because cold air expands","It floats up, because cold air is lighter","It turns into water inside the freezer"],"Air shrinks when it is cooled, so the balloon gets smaller.","a9589ee7e9715e40"],
+    ["Why does the colored liquid rise in the glass tube of a thermometer when it gets warmer?","Because the liquid expands when it is warmed",["Because the liquid becomes lighter and floats up","Because the glass tube pulls the liquid up","Because the liquid turns into a gas"],"A liquid takes up more space when warmed, so it rises up the thin tube.","21d652899904814a"],
+    ["When a tube of colored water is placed in cold water, what happens to the water level in the tube?","It falls, because the water shrinks when it is cooled",["It rises, because cold water expands","It stays exactly the same, because cold water is heavy","It disappears, because the water freezes into ice"],"Cooled water takes up less space, so its level goes down in the tube.","b57c2b271c265728"],
+    ["A metal ring has a hole in it. The ring is heated. What happens to the hole?","The hole gets a little bigger",["The hole gets smaller","The hole closes up completely","The hole stays exactly the same size"],"Metal expands a little when it is heated, so the hole gets slightly bigger too.","24c7fffeb333ce80"],
+    ["Why does running hot water over a metal jar lid often help us open a tight jar?","Because the heated metal lid expands and turns more easily",["Because hot water makes the lid melt and shrink","Because the lid becomes heavier and turns easily","Because the jar shrinks when it is heated"],"Metal expands when it is heated, so the lid loosens on the jar.","b707535379c5005e"],
+    ["A metal plate has wax dots on it, and its center is heated. Which wax dots melt first?","The dots nearest the heated center",["The dots farthest from the center","All the dots melt at the same time","The dots at the edge, because they are the coldest"],"Heat spreads outward through the metal from the heated center, so the nearest dots melt first.","f0be34a07c25024e"],
+    ["When water is heated at the bottom of a beaker, how can we see that warm water moves up?","Ink or sawdust in the water moves up with the warm water",["The top of the water gets colder","The water level drops at the bottom","The ink stays still at the bottom"],"Ink or sawdust carried upward shows that warm water rises and cool water sinks.","bec62c3aee5da2b3"],
+    ["If water in a tall glass tube is heated only at the top, what happens to the water at the bottom?","It stays cool, because warm water stays at the top",["It warms up at the same speed as the top","It warms up first, because heat sinks","It turns into ice"],"Warm water stays at the top, so the bottom does not get warm quickly.","79fbb91a068be6e2"],
+    ["Metal and wood are both at room temperature. Why does the metal feel colder when we touch it?","Because metal carries heat away from our hand quickly",["Because metal is really colder than wood","Because wood gives heat to our hand","Because metal is heavier than wood"],"Metal takes heat from our hand faster, so it feels colder even at the same temperature.","5af88196837906cc"]
+  ]
+}
