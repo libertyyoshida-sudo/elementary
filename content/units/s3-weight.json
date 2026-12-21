@@ -1,0 +1,43 @@
+{
+  "id": "s3-weight",
+  "g": 3,
+  "s": "science",
+  "t": "Weight of things",
+  "ja": "物と重さ",
+  "status": "beta",
+  "words": [
+    ["weight","重さ"],
+    ["balance","てんびん"],
+    ["scale","はかり"],
+    ["pan","皿（てんびんやはかりの、ものをのせるところ）"],
+    ["pointer","針（はかりの目もりを指す部分）"],
+    ["gram (g)","グラム（重さの単位）"],
+    ["kilogram (kg)","キログラム（1 kg = 1,000 g）"],
+    ["clay","ねんど"],
+    ["material","材料（ものをつくっている材質）"],
+    ["shape","形"]
+  ],
+  "qs": [
+    ["You roll a ball of clay into a long snake. Does its weight change?","No, it stays the same.",["Yes, the snake is heavier.","Yes, the snake is lighter.","It depends on the table."],"Only the shape changes, not the amount of clay, so the weight stays the same.","0e8f7a206602c6b7"],
+    ["How can you compare the weights of two objects?","Put one object on each pan of a balance.",["Hold them and compare their sizes.","Measure each one with a ruler.","Drop both and count the seconds."],"A balance lets you put two objects side by side and see which one is heavier.","d2871c54711d68c5"],
+    ["A metal block and a wooden block are the same size. Which is heavier?","The metal block.",["The wooden block.","They always weigh the same.","The one with the smaller size."],"Objects of the same size can weigh different amounts because of the material.","7744acabfb3ebaf7"],
+    ["A big foam ball and a small iron ball. Which is heavier?","The small iron ball.",["The big foam ball.","They weigh the same.","Neither, because size is the only thing that matters."],"A bigger object is not always heavier; the material also changes the weight.","9223bda9ac8b6b1f"],
+    ["Why must the objects be the same size when we compare materials?","So that only the material is different.",["Because bigger objects are always lighter.","Because a balance works only with small objects.","Because same-size objects always have the same color."],"A fair comparison changes only one thing, so the material is the only difference.","536b2ea37d16b672"],
+    ["Which is heavier: 1 kg of rice or 1 kg of sugar?","They weigh the same.",["The rice, because rice grains are bigger.","The sugar, because sugar is sweeter.","The rice, because it looks heavier in a bag."],"Both are 1 kg, so they have the same weight even though they look different.","937726878c58cebe"],
+    ["Which unit is best for the weight of an eraser?","grams (g)",["kilometers (km)","meters (m)","liters (L)"],"Small objects are weighed in grams (g).","457ac97d9168bd04"],
+    ["How many grams is 1 kg?","1,000 g",["100 g","10 g","10,000 g"],"1 kg = 1,000 g.","dc72bbfc6ee003d9"],
+    ["What does the unit kg stand for?","kilogram",["kilometer","gram","kiloliter"],"kg means kilogram, and 1 kg is 1,000 g.","ee597f9f4a8d3f45"],
+    ["Why can't a ruler show how heavy a bag is?","A ruler measures length, not weight.",["A ruler is too light to lift.","Rulers only work on paper.","A ruler shows only the color of things."],"Weight needs a balance or a scale; a ruler measures how long something is.","e5b99b5bf1e4d463"],
+    ["One pan of a balance holds a 10 g object, and the other pan holds a 10 g object. What happens?","The balance stays level.",["The left pan goes down.","The right pan goes down.","The balance falls over."],"Equal weights balance each other, so both pans stay level.","64195db891ede645"],
+    ["Before you weigh something on a scale, what should you check first?","The pointer is at 0.",["The object is hot.","The pans are wet.","The scale is in the sun."],"Set the pointer to 0 first so that the reading is correct.","812398a072908272"],
+    ["Which is heavier: a bag of 2 kg or a bag of 1,500 g?","The 2 kg bag.",["The 1,500 g bag.","They weigh the same.","We cannot tell, because the bags are different."],"2 kg is 2,000 g, which is more than 1,500 g.","849781e73e1048af"],
+    ["On a balance, which way does the pan with the heavier object move?","Down.",["Up.","It stays level.","It falls off the balance."],"The heavier side moves down.","e2a0c8ccecb39f9b"],
+    ["Which is the lightest: 1 kg, 800 g, or 1,200 g?","800 g",["1 kg","1,200 g","They are all the same."],"800 g is less than 1,000 g, and 1 kg is 1,000 g.","1834418c178f5ef6"],
+    ["You put a notebook into an empty bag. What happens to the weight of the bag?","It becomes heavier.",["It becomes lighter.","It stays the same.","It depends on the color of the bag."],"Adding something adds to the total weight.","07ccfb0ce6171b8b"],
+    ["A 20 g ball of clay is pressed flat. What is its weight now?","20 g",["10 g","40 g","it depends on the shape"],"Pressing clay flat changes its shape but not the amount, so it stays 20 g.","97d62957327037ed"],
+    ["Which is the same as 2 kg?","2,000 g",["200 g","20,000 g","2,500 g"],"1 kg = 1,000 g, so 2 kg = 2,000 g.","dbcbad975ef9344e"],
+    ["Which is the heaviest of these: a pencil, a paper clip, or a full school bag?","a full school bag",["a pencil","a paper clip","they all weigh the same"],"A school bag full of books weighs much more than a pencil or a paper clip.","bc8e9d5bee5a8c74"],
+    ["Why should your eyes be level with the pointer when you read a spring scale?","so you can read the number correctly",["so the object looks bigger","so the scale stays cooler","so the pan stays dry"],"Reading from the side can make the number look different, so read it straight on.","c9af575ba8558f38"],
+    ["Water in a cup is frozen into ice. What happens to its weight?","it stays the same",["it becomes heavier","it becomes lighter","it depends on the cup"],"Freezing changes how water looks, but the amount of water stays the same.","b3c76c215c9f0dff"]
+  ]
+}
