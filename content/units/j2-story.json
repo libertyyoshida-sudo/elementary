@@ -1,0 +1,43 @@
+{
+  "id": "j2-story",
+  "g": 2,
+  "s": "japanese",
+  "t": "Reading stories",
+  "ja": "物語を読む",
+  "status": "beta",
+  "words": [
+    ["story","物語（ものがたり）"],
+    ["character","登場人物（とうじょうじんぶつ）"],
+    ["main character","主人公（しゅじんこう）"],
+    ["feeling","気持ち（きもち）"],
+    ["reason","わけ・理由（りゆう）"],
+    ["setting (where and when)","場面（ばめん）"],
+    ["someone's words","会話文・「」（かいわぶん）"],
+    ["lonely","さびしい"],
+    ["nervous","きんちょうする"],
+    ["surprised","びっくりする"]
+  ],
+  "qs": [
+    ["Read: 「ゆうたは、にわでボールをけって あそんでいました。ボールは いきおいよく とんで、いえの まどに あたってしまいました。ゆうたは、すぐに お母さんに ほんとうの ことを 話しました。」 Why did Yuta tell his mother the truth?","Because he wanted to be honest about what happened.",["Because he wanted a new ball.","Because he did not know the truth.","Because he was too tired to play."],"Yuta told the truth right away, which shows he was honest.","470c83dc326954b8"],
+    ["Read: 「ゆうたは、にわでボールをけって あそんでいました。ボールは いきおいよく とんで、いえの まどに あたってしまいました。ゆうたは、すぐに お母さんに ほんとうの ことを 話しました。」 What did Yuta do right after the ball hit the window?","He told his mother the truth right away.",["He hid the ball under the bed.","He ran away from home.","He went to sleep."],"The story says Yuta told his mother the truth right away.","fc6037d53fbd415f"],
+    ["Read: 「ゆうたは、にわでボールをけって あそんでいました。ボールは いきおいよく とんで、いえの まどに あたってしまいました。ゆうたは、すぐに お母さんに ほんとうの ことを 話しました。」 Where was Yuta playing?","In the yard (にわ).",["In the classroom.","In the library.","In the kitchen."],"The story says Yuta was playing in the yard (にわ).","f9a55282478f9b43"],
+    ["Read: 「ゆうたは、にわでボールをけって あそんでいました。ボールは いきおいよく とんで、いえの まどに あたってしまいました。ゆうたは、すぐに お母さんに ほんとうの ことを 話しました。」 What hit the window?","The ball.",["A bird.","A stone.","A branch."],"The ball flew hard and hit the window of the house.","d8b8b93ace0492e9"],
+    ["Read: 「みきは、はじめての音読会で とても きんちょうしました。でも、おじいさんが「ゆっくり 読めば だいじょうぶだよ」と 言ってくれました。みきは、ゆっくり 読んで、さいごまで 読むことが できました。」 Why was Miki nervous?","Because it was her first time reading aloud in front of people.",["Because she had lost her book.","Because her grandfather was angry.","Because the reading event was canceled."],"The story says it was her first time reading aloud, so she felt nervous.","762ff7dc7f69282b"],
+    ["Read: 「みきは、はじめての音読会で とても きんちょうしました。でも、おじいさんが「ゆっくり 読めば だいじょうぶだよ」と 言ってくれました。みきは、ゆっくり 読んで、さいごまで 読むことが できました。」 What did her grandfather tell her?","To read slowly, and she would be fine.",["To read as fast as possible.","To stop reading.","To read the book twice."],"Her grandfather said that if she reads slowly, she will be all right.","fc7dd4d684d742e5"],
+    ["Read: 「みきは、はじめての音読会で とても きんちょうしました。でも、おじいさんが「ゆっくり 読めば だいじょうぶだよ」と 言ってくれました。みきは、ゆっくり 読んで、さいごまで 読むことが できました。」 How did Miki manage to finish her reading?","She read slowly and got to the end.",["She stopped halfway and went home.","She read very quickly and skipped lines.","She asked the teacher to read for her."],"Miki followed her grandfather's advice and read slowly until the end.","3f8a50fa29bc1ac2"],
+    ["Read: 「みきは、はじめての音読会で とても きんちょうしました。でも、おじいさんが「ゆっくり 読めば だいじょうぶだよ」と 言ってくれました。みきは、ゆっくり 読んで、さいごまで 読むことが できました。」 What is the main idea of this story?","Good advice from someone we trust can help us succeed.",["Miki does not like reading.","Grandfather never reads books.","Reading aloud is always easy."],"Miki was helped by her grandfather's advice, so the main idea is about trusted advice.","57f7c77b28bd5c4c"],
+    ["Read: 「たけしは、ともだちの ひろくんと こうえんで あそぶ やくそくを していました。でも、ひろくんは 来ませんでした。たけしは、少し さびしくなりました。」 Why did Takeshi feel lonely?","Because Hiro did not come to the park.",["Because it started to rain.","Because he lost his ball.","Because the park was closed."],"Takeshi waited for Hiro, who did not come, so he felt lonely.","35184b7ed9ef8084"],
+    ["Read: 「たけしは、ともだちの ひろくんと こうえんで あそぶ やくそくを していました。でも、ひろくんは 来ませんでした。たけしは、少し さびしくなりました。つぎの日、ひろくんは「かぜを ひいて いたんだ。ごめんね」と あやまりました。」 Why did Hiro not come to the park?","Because he had a cold.",["Because he went on a trip.","Because he moved to another town.","Because he did not like the park."],"Hiro later said he had a cold, so he could not come.","f4b923eda3e547dc"],
+    ["Read: 「つぎの日、ひろくんは「かぜを ひいて いたんだ。ごめんね」と あやまりました。たけしは、ゆるして いっしょに あそびました。」 How did Hiro show he was sorry?","He apologized the next day.",["He sent a letter to the teacher.","He never spoke to Takeshi again.","He gave Takeshi a ball and left."],"The next day, Hiro apologized to Takeshi.","5d67dd8c28be9aca"],
+    ["Read: 「たけしは、ともだちの ひろくんと こうえんで あそぶ やくそくを していました。でも、ひろくんは 来ませんでした。たけしは、少し さびしくなりました。」 Which word best describes how Takeshi felt at first?","lonely (さびしい)",["proud","sleepy","excited"],"The story says Takeshi became a little lonely.","c5085546ab54aeb9"],
+    ["Read: 「たけしは、ともだちの ひろくんと こうえんで あそぶ やくそくを していました。でも、ひろくんは 来ませんでした。たけしは、少し さびしくなりました。つぎの日、ひろくんは「かぜを ひいて いたんだ。ごめんね」と あやまりました。たけしは、ゆるして いっしょに あそびました。」 What did Takeshi do at the end?","He forgave Hiro and played together.",["He went home alone.","He told the teacher about Hiro.","He decided never to play with Hiro again."],"Takeshi forgave Hiro, and they played together.","1eb1d7b212dda78b"],
+    ["Read: 「ねこのミケは、いつも まどの そばで ひなたぼっこを しています。ある日、雨の音に びっくりして、いすの下に かくれました。」 Where does Mike usually rest?","By the window in the sun.",["Under the bed.","In the kitchen.","On the roof."],"The story says Mike usually sunbathes by the window.","b199cd60df6fba35"],
+    ["Read: 「ねこのミケは、いつも まどの そばで ひなたぼっこを しています。ある日、雨の音に びっくりして、いすの下に かくれました。」 Why did Mike hide under the chair?","Because the sound of the rain surprised it.",["Because it was hungry.","Because it wanted to play a game.","Because it wanted to find a warm bed."],"The story says the sound of the rain surprised Mike, so it hid.","32b2ba0504343de4"],
+    ["Read: 「ねこのミケは、いつも まどの そばで ひなたぼっこを しています。ある日、雨の音に びっくりして、いすの下に かくれました。」 What does ひなたぼっこ mean?","Sitting in the warm sun.",["Taking a bath in the rain.","Cleaning the window.","Sleeping in the dark."],"ひなたぼっこ means sitting in the sunshine to get warm.","7819c270ea8a60f5"],
+    ["Read: 「ねこのミケは、いつも まどの そばで ひなたぼっこを しています。ある日、雨の音に びっくりして、いすの下に かくれました。しばらくして 雨が やむと、ミケは また まどの そばに もどりました。」 What did Mike do after the rain stopped?","It went back to the window.",["It ran outside to play.","It went to the kitchen.","It fell asleep under the chair."],"When the rain stopped, Mike returned to the window.","78967047081d6e38"],
+    ["Read: 「ねこのミケは、いつも まどの そばで ひなたぼっこを しています。ある日、雨の音に びっくりして、いすの下に かくれました。」 How did Mike feel when the rain started?","Surprised (びっくり).",["Happy to get wet.","Very bored.","Very proud."],"The story says the sound of the rain surprised Mike.","b16762018efbc200"],
+    ["Read: 「りかさんは、まちの本屋で 本を かいました。その本には、ふゆの 動物の ことが 書いて ありました。」 Where did Rika buy the book?","At a bookstore in town.",["At school.","At her grandmother's house.","At the library."],"The story says Rika bought the book at a bookstore in town.","5a292ac2577f4fc3"],
+    ["Read: 「りかさんは、まちの本屋で 本を かいました。その本には、ふゆの 動物の ことが 書いて ありました。」 What is the book about?","Animals in winter.",["Summer flowers.","How to cook.","Trains and buses."],"The story says the book is about winter animals.","74e871d767d1eb3e"],
+    ["Read: 「りかさんは、まちの本屋で 本を かいました。その本には、ふゆの 動物の ことが 書いて ありました。りかさんは、家に かえると すぐに 読み はじめました。」 What did Rika do when she got home?","She began reading the book right away.",["She sold the book to a friend.","She went to sleep at once.","She gave the book back to the store."],"When she got home, Rika started reading the book right away.","e427454b723c5e46"]
+  ]
+}

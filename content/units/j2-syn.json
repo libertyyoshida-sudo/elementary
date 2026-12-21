@@ -1,0 +1,42 @@
+{
+  "id": "j2-syn",
+  "g": 2,
+  "s": "japanese",
+  "t": "Words with similar meanings",
+  "ja": "にた意味のことば",
+  "status": "beta",
+  "words": [
+    ["synonym (similar meaning)","にた意味のことば（類義語）"],
+    ["same meaning","同じ意味"],
+    ["important","大切（たいせつ）・大事（だいじ）"],
+    ["sleepy","ねむい・ねむたい"],
+    ["the end","おわり・さいご"],
+    ["the beginning","はじめ・さいしょ"],
+    ["to think","考える・思う"],
+    ["a little","すこし・ちょっと"],
+    ["kanji and kana (same word)","漢字とひらがな"],
+    ["dictionary","辞書（じしょ）"]
+  ],
+  "qs": [
+    ["Which word means nearly the same as 「ねむい」 (sleepy)?","ねむたい",["うれしい","はしる","あおい"],"ねむい and ねむたい both mean sleepy.","2a61bd83b8008805"],
+    ["Which word means nearly the same as 「たいせつ」 (important)?","だいじ",["おおきい","ふつう","かなしい"],"大切 (たいせつ) and 大事 (だいじ) both mean important.","b4f1485c9b44f1b3"],
+    ["Which word means nearly the same as 「はじめ」 (the beginning)?","さいしょ",["おわり","さいご","まんなか"],"はじめ and 最初 (さいしょ) both mean the first part.","5a5ee551d591d3e4"],
+    ["Which word means nearly the same as 「おわり」 (the end)?","さいご",["はじめ","あさ","ゆうがた"],"おわり and 最後 (さいご) both mean the end.","e1ef61f106fa1020"],
+    ["Which word means nearly the same as 「かんがえる」 (to think)?","おもう",["みる","たべる","あるく"],"考える and 思う both mean to think.","dbbb591e7e74d220"],
+    ["Which word means nearly the same as 「すこし」 (a little)?","ちょっと",["たくさん","ぜんぶ","いつも"],"すこし and ちょっと both mean a small amount.","4744ab25ee5e3e7e"],
+    ["Which word means nearly the same as 「おおい」 (many)?","たくさん",["すこし","ちいさい","ながい"],"おおい and たくさん both mean a large number.","e308e736b4c8440b"],
+    ["Which word means nearly the same as 「ぜんぶ」 (all)?","すべて",["いちぶ","ひとつ","ふたり"],"ぜんぶ and すべて both mean all of something.","f715494712090dc8"],
+    ["Which word means nearly the same as 「かならず」 (surely)?","きっと",["もしかしたら","ときどき","まだ"],"かならず and きっと both mean certainly.","73a4c405d8dc21ac"],
+    ["Which word means nearly the same as 「ちょうど」 (exactly)?","ぴったり",["だいたい","すぐ","ときどき"],"ちょうど and ぴったり both mean exactly right.","0db0818e5131ee45"],
+    ["Which word means nearly the same as 「やさしい」 (kind)?","しんせつ",["げんき","きびしい","ひどい"],"やさしい and 親切 (しんせつ) both describe being kind to others.","18852a6ccf5b0dea"],
+    ["Which word means nearly the same as 「おいしい」 (delicious)?","うまい",["まずい","あまい","からい"],"おいしい and うまい both describe food that tastes good.","2546f2ff1ad19e06"],
+    ["Which word means nearly the same as 「はやい」 (quick)?","すばやい",["おそい","ゆっくり","のろい"],"はやい and すばやい both describe something fast.","5a5db8cb580d984f"],
+    ["Which word means nearly the same as 「あぶない」 (dangerous)?","きけん",["あんぜん","あんしん","だいじょうぶ"],"あぶない and 危険 (きけん) both mean dangerous.","f58fcfe49b2a7855"],
+    ["Which word means nearly the same as 「いっぱい」 (a lot)?","たくさん",["すこし","ぜんぶ","ひとつ"],"いっぱい and たくさん both mean a lot.","38bb0ab087acffe9"],
+    ["Which word means nearly the same as 「たのしい」 (fun)?","おもしろい",["かなしい","さむい","つまらない"],"たのしい and おもしろい both describe things that are enjoyable.","525424d3875bf61c"],
+    ["Why are 「たべる」 and 「食べる」 counted as the same word?","They are written in different ways but have the same meaning.",["They have opposite meanings.","One is a noun and the other is a name.","They come from different languages."],"Kanji and kana can write the same word, so 食べる and たべる mean the same thing.","24d2a25695dbe0c7"],
+    ["How can you check the meaning of a word you do not know?","Look it up in a dictionary (辞書).",["Guess it from the first letter.","Skip it and never use it.","Count how many kana it has."],"A dictionary lists the meaning, reading, and kanji of a word.","d663623763a97b8a"],
+    ["Why do writers use words with similar meanings?","To avoid repeating the same word and to make writing more varied.",["To make the text shorter.","To hide the main idea.","Because similar words are always correct grammar."],"Using different words with similar meanings makes writing more interesting.","57d195d7f0c61fb0"],
+    ["How can you tell that two words are close in meaning?","Think about when and how each word is used.",["Count the letters in each word.","Check if they start with the same kana.","Choose the longer word."],"Words with similar meanings can be used in the same situations.","db530a4e0d26a103"]
+  ]
+}

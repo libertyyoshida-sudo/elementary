@@ -8,13 +8,32 @@
   "words": [
     ["opposite","はんたい"],
     ["big ⇔ small","大きい ⇔ 小さい"],
-    ["long ⇔ short","長い ⇔ 短い"]
+    ["long ⇔ short","長い ⇔ 短い"],
+    ["early / fast ⇔ late / slow","早い ⇔ 遅い"],
+    ["new ⇔ old","新しい ⇔ 古い"],
+    ["far ⇔ near","遠い ⇔ 近い"],
+    ["strong ⇔ weak","強い ⇔ 弱い"],
+    ["heavy ⇔ light","重い ⇔ 軽い"]
   ],
   "qs": [
     ["What is the opposite of 「大きい」 (big)?","小さい (small)",["高い (tall)","多い (many)","早い (early)"],"大きい ⇔ 小さい.","16c29aca9b9bfcb3"],
-    ["What is the opposite of 「あつい」 (hot)?","さむい・つめたい (cold)",["あかるい (bright)","ながい (long)","おもい (heavy)"],"Hot weather ⇔ cold weather.","8c1b6b44f1d93f4c"],
+    ["What is the opposite of 「あつい」 (hot weather)?","さむい (cold)",["あかるい (bright)","ながい (long)","おもい (heavy)"],"Hot weather ⇔ cold weather.","8c1b6b44f1d93f4c"],
     ["What is the opposite of 「上」 (up)?","下 (down)",["左 (left)","中 (inside)","右 (right)"],"上 ⇔ 下.","4c5f2e3b069feff6"],
     ["What is the opposite of 「入る」 (go in)?","出る (go out)",["来る (come)","見る (see)","立つ (stand)"],"入る ⇔ 出る.","e10c7bd8ac479d2f"],
-    ["What is the opposite of 「あさ」 (morning)?","よる・ゆうがた (night/evening)",["ひる (noon)","きのう (yesterday)","あした (tomorrow)"],"Morning ⇔ night.","6ade0fb38dd34028"]
+    ["What is the opposite of 「あさ」 (morning)?","よる (night)",["ひる (noon)","きのう (yesterday)","あした (tomorrow)"],"Morning ⇔ night.","6ade0fb38dd34028"],
+    ["What is the opposite of 「多い」 (many)?","少ない (few)",["大きい (big)","長い (long)","早い (early)"],"多い ⇔ 少ない.","626f50f5eac56502"],
+    ["What is the opposite of 「早い」 (early or fast)?","遅い・おそい (late or slow)",["長い (long)","近い (near)","広い (wide)"],"早い ⇔ 遅い.","036855adc2f21aa4"],
+    ["What is the opposite of 「重い」 (heavy)?","軽い・かるい (light)",["大きい (big)","明るい (bright)","長い (long)"],"重い ⇔ 軽い.","dcc32575d6d0b72a"],
+    ["What is the opposite of 「遠い」 (far)?","近い・ちかい (near)",["高い (high)","重い (heavy)","古い (old)"],"遠い ⇔ 近い.","265b7ba8afc401c2"],
+    ["What is the opposite of 「強い」 (strong)?","弱い・よわい (weak)",["早い (fast)","重い (heavy)","高い (high)"],"強い ⇔ 弱い.","6feace4fc958f8ac"],
+    ["What is the opposite of 「新しい」 (new)?","古い・ふるい (old)",["小さい (small)","暗い (dark)","弱い (weak)"],"新しい ⇔ 古い.","1b946b6d0e510226"],
+    ["What is the opposite of 「内」 (inside)?","外・そと (outside)",["上 (up)","前 (front)","右 (right)"],"内 ⇔ 外.","dc4525cf883d7170"],
+    ["What is the opposite of 「夏」 (summer)?","冬・ふゆ (winter)",["春 (spring)","秋 (autumn)","朝 (morning)"],"夏 ⇔ 冬.","1b75ace5ed5d3778"],
+    ["What is the opposite of 「昼」 (daytime)?","夜・よる (night)",["朝 (morning)","夕方 (evening)","春 (spring)"],"昼 ⇔ 夜.","2f297e8d04fa4b84"],
+    ["What is the opposite of 「はじまる」 (to begin)?","終わる・おわる (to end)",["続く (to continue)","集まる (to gather)","入る (to enter)"],"始まる ⇔ 終わる.","f8279fc2bb366591"],
+    ["What is the opposite of 「売る」 (to sell)?","買う・かう (to buy)",["借りる (to borrow)","あげる (to give)","拾う (to pick up)"],"売る ⇔ 買う.","184c581713c81fcc"],
+    ["What is the opposite of 「太い」 (thick)?","細い・ほそい (thin)",["短い (short)","軽い (light)","大きい (big)"],"太い ⇔ 細い.","6ee2bf7b05fc977a"],
+    ["What is the opposite of 「よい」 (good)?","わるい (bad)",["たかい (high)","ひろい (wide)","あつい (hot)"],"よい ⇔ わるい.","a9c3531386176a8a"],
+    ["What is the opposite of 「やわらかい」 (soft)?","かたい (hard)",["あまい (sweet)","つめたい (cold)","ながい (long)"],"やわらかい ⇔ かたい.","e03e9cbbcd8c3eff"]
   ]
 }

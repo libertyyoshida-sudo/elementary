@@ -1,0 +1,42 @@
+{
+  "id": "j1-particles",
+  "g": 1,
+  "s": "japanese",
+  "t": "Particles: は, を, へ",
+  "ja": "は・を・への使い方",
+  "status": "beta",
+  "words": [
+    ["particle (joshi)","助詞（じょし）：ことばのつながりを示す小さな言葉"],
+    ["topic marker (は)","「は」：話題を示す"],
+    ["object marker (を)","「を」：動作の相手（もの）を示す"],
+    ["direction marker (へ)","「へ」：行き先の方向を示す"],
+    ["subject marker (が)","「が」：だれ・なにが（主語）を示す"],
+    ["and (と)","「と」：ものを並べてつなぐ"],
+    ["hiragana","ひらがな"],
+    ["sentence","文"],
+    ["topic","話題"]
+  ],
+  "qs": [
+    ["How do you read the particle は when it is used this way, as in 「ぼくは げんきです」?","wa",["ha","ho","hi"],"As a particle, は is written は but read わ (wa).","d4950df96922f041"],
+    ["How do you read the particle を?","o",["ko","mo","ro"],"を is read お (o) and marks the thing the action is done to.","51ac15677bc01f6a"],
+    ["How do you read the particle へ?","e",["he","te","ne"],"へ is read え (e) when it is a particle, as in がっこうへ.","2116785b72495e97"],
+    ["How is the particle that means 'to' a place written in hiragana?","へ",["え","は","を"],"The particle is written へ, but it is read e.","4867d7599a99d923"],
+    ["Which particle marks the thing you draw in 「ぼくは えを かきます」?","を",["は","へ","が"],"を marks the thing the action is done to, here えを (picture).","edd7c8522a36a31e"],
+    ["Which sentence uses は correctly?","わたしは がくせいです。",["わたしを がくせいです。","わたしへ がくせいです。","わたしと がくせいです。"],"は marks the topic, so わたしは (as for me) is correct here.","91138efebd91e8c3"],
+    ["Which particle marks the subject in 「はなが さきました」?","が",["を","へ","の"],"が marks the subject, here はな (the flower) that bloomed.","18f9a988518945c9"],
+    ["Why do we use へ after a place we go to?","Because へ shows the direction you are going.",["Because へ means 'and'.","Because へ is always read 'he'.","Because へ is used only for people."],"へ shows the direction of movement, as in がっこうへ いく (go to school).","8d1aa81384e75499"],
+    ["How would you say 「がっこうへ いきます」 in English?","I go to school.",["I school go.","I go school.","I am school."],"へ shows direction, so the sentence means I go to school.","805269a531fcf5b7"],
+    ["What does を show in 「ごはんを たべます」?","It marks the thing you eat.",["It marks the place you eat.","It marks the time you eat.","It marks the person who eats."],"を marks the object of the action: ごはん is what you eat.","b3e1fba5552e03ea"],
+    ["Which particle means 'and' in a list like 「りんごと みかん」?","と",["は","へ","を"],"と joins two nouns, like apple and orange.","7a4536857e574fd3"],
+    ["How do you read the は in 「こんにちは」?","wa",["ha","a","ya"],"こんにちは is a greeting that uses the particle は, so we read it as わ (wa).","027f0b5c8f5b9c44"],
+    ["Which sentence uses を correctly?","ぼくは パンを たべます。",["ぼくは パンへ たべます。","ぼくは パンの たべます。","ぼくは パンに たべます。"],"を marks パン (bread), the thing you eat.","26828718f9838b3b"],
+    ["What does は show in 「ぼくは げんきです」?","It shows the topic: what the sentence is about.",["It shows the object of the action.","It shows the place.","It shows the time."],"は marks the topic. Here the topic is ぼく (I).","d20a4de248b09081"],
+    ["Why do we use を in 「ほんを よみます」?","Because 本 is the thing that is read.",["Because 本 is a place.","Because 本 is a time.","Because 本 is a person."],"を marks the object, and 本 (book) is what you read.","209d3d1863b28acb"],
+    ["Which particle means 'with' in 「ともだちと あそびます」?","と",["を","へ","は"],"と means with here: you play with a friend.","ea3137c020a9303c"],
+    ["Why do we write 「わたしは」 with は even though it is read わ?","Because the particle is always written は; only its sound changes.",["Because わ is only used in katakana.","Because は is a verb.","Because は means 'I' in Japanese."],"As a particle, は is always written は, even though we read it wa.","9831b5ff87652cff"],
+    ["Which sentence goes to a place correctly?","がっこうへ いきます。",["がっこうを いきます。","がっこうは いきます。","がっこうが いきます。"],"へ shows the direction, so がっこうへ いきます is correct.","b69bf29bb9feb577"],
+    ["Which word is a particle?","を",["いく","ほん","あかい"],"を is a particle, a small word that shows how words connect.","40e500982294e71b"],
+    ["Which word is NOT a particle?","たべる",["は","へ","が"],"たべる is a verb. は, へ and が are particles.","27658a0643616fee"],
+    ["Why are は, を and へ called particles (助詞)?","They are small words that show how other words connect.",["They are always written in katakana.","They always start a sentence.","They are only used for numbers."],"Particles come after nouns and show the role of each word in the sentence.","e56a3676ee6bf9f5"]
+  ]
+}

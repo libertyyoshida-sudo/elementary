@@ -1,0 +1,42 @@
+{
+  "id": "j2-speech",
+  "g": 2,
+  "s": "japanese",
+  "t": "Speaking and listening",
+  "ja": "話す・聞く",
+  "status": "beta",
+  "words": [
+    ["speaking","話す（はなす）"],
+    ["listening","聞く（きく）"],
+    ["taking notes","メモをとる"],
+    ["opinion","意見（いけん）"],
+    ["reason","理由（りゆう）"],
+    ["example","れい"],
+    ["agree","賛成（さんせい）"],
+    ["disagree","反対（はんたい）"],
+    ["summary","まとめ"],
+    ["polite","ていねい"]
+  ],
+  "qs": [
+    ["What is the best way to speak so that a whole class can hear you?","Speak slowly and loudly enough, and look at the listeners.",["Whisper so that it sounds calm.","Speak very fast to finish sooner.","Read everything without looking up."],"Speaking slowly and clearly, facing the listeners, helps everyone understand.","2cc2a055b867d94c"],
+    ["Why should you speak slowly when giving a talk?","So that listeners can understand each word.",["So that you finish quickly.","So that the talk becomes longer.","So that you can skip the main points."],"Speaking slowly gives listeners time to understand.","a33b03ce091b3ba2"],
+    ["What should you write while taking notes during a talk?","The key words and the important points.",["Every word the speaker says.","Only your own opinion.","Only drawings."],"Key words help you remember the main points later.","7a0ff6a79c056ae7"],
+    ["Why do you take notes while listening?","To remember the important points and use them later.",["To show the teacher you are busy.","To avoid listening to the speaker.","To write a longer story."],"Notes help you keep the main points in mind.","de9831466c5a34bd"],
+    ["What should you do before asking a question in class?","Wait until the speaker finishes, then ask.",["Interrupt right away.","Shout the question while the speaker talks.","Ask a friend to ask it for you."],"Listening to the whole talk first helps you ask a good question.","2f7b2c884c982375"],
+    ["How should you answer a question clearly?","Give your answer first, then say the reason.",["Give only the reason.","Say only I don't know.","Repeat the question word for word."],"Saying the answer first and then the reason makes it easy to follow.","3cf20c85b7ffb353"],
+    ["Which sentence shows an opinion?","I think the park is fun because we can play there.",["The park has five trees.","The park opens at nine o'clock.","The park is 300 meters from the school."],"An opinion says what you think, while the other sentences are facts.","48b4d11fd7f27ced"],
+    ["Why should you look at the listeners while you speak?","To show that you are speaking to them.",["To show that you are tired.","To hide your notes from them.","To finish the speech faster."],"Looking at listeners helps them feel that you are talking to them.","a5865da648b23ec3"],
+    ["How do you show that you are listening well?","Nod, look at the speaker, and wait until the end.",["Talk at the same time as the speaker.","Look away and draw pictures.","Stand up and leave."],"Good listeners show interest and let the speaker finish.","5abe3fbb8521bb84"],
+    ["What does 「賛成」 (さんせい) mean in a discussion?","agree",["disagree","ask","change the topic"],"賛成 (さんせい) means agreeing with an idea.","953433a2d0fef477"],
+    ["What is 「理由」 (りゆう) in a speech?","the reason",["the result","the example","the ending"],"理由 means the reason why something happens.","8851567df79c6ff6"],
+    ["Why do speakers use examples in a speech?","To make the main point easier to understand.",["To make the speech longer.","To change the topic suddenly.","To show that they read a book."],"Examples help listeners picture the point.","e89c8af4ccc524ca"],
+    ["How should you start a speech in class?","Say your name and the topic first.",["Begin with the last part.","Start with a long apology.","Start with a whisper."],"A clear beginning tells listeners what the talk is about.","b755c978a6959a80"],
+    ["How can you politely ask someone to say something again?","Please say that again.",["Be quiet!","I already know that.","Stop talking."],"Asking politely helps you understand without upsetting the speaker.","7f8d242e3502f527"],
+    ["What should you do when you do not understand what someone said?","Ask a polite question.",["Pretend to understand.","Leave the room.","Laugh loudly."],"Asking a polite question is the best way to understand.","46723ea11c2c04b4"],
+    ["Why should you speak loudly enough for everyone to hear?","So everyone in the room can understand you.",["So you sound angry.","So the room gets hot.","So the teacher is surprised."],"Everyone can follow your talk only if they can hear it.","e4dce2dc059170c5"],
+    ["What is the purpose of a summary (まとめ) at the end of a talk?","To repeat the main points clearly.",["To end the talk quickly.","To change the topic.","To surprise the listeners."],"A summary helps listeners remember the important points.","dcf4beb725b5b538"],
+    ["What should the ending (おわり) of your speech include?","Your main point or what you think.",["A new topic you have not explained.","An apology for being late.","A list of unrelated names."],"A good ending reminds listeners of your main point.","5c251f892f27742d"],
+    ["What should you do when a speaker uses a word you do not know?","Ask about it or look it up later.",["Ignore it forever.","Stop listening.","Guess a random answer and stop."],"Checking the meaning helps you keep understanding the talk.","9531cf9bf2c6bd44"],
+    ["Why do good speakers use words like 「first」「next」「last」?","To show the order of their points.",["To make the talk shorter.","To hide their main idea.","To change the subject."],"Order words help listeners follow the steps.","583043fcd64d6553"]
+  ]
+}

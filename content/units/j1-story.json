@@ -1,0 +1,43 @@
+{
+  "id": "j1-story",
+  "g": 1,
+  "s": "japanese",
+  "t": "Reading short stories",
+  "ja": "お話を読む",
+  "status": "beta",
+  "words": [
+    ["passage (reading text)","ぶんしょう（文章）"],
+    ["who","だれ"],
+    ["what","なに"],
+    ["where","どこ"],
+    ["when","いつ"],
+    ["why","なぜ"],
+    ["because","〜だから"],
+    ["picture book","えほん"],
+    ["after that","それから"],
+    ["story","お話"]
+  ],
+  "qs": [
+    ["Read: 「ゆきさんは あさ、こうえんへ いきました。いぬの ぽちも いっしょです。」 Who went to the park with Yuki?","Her dog, Pochi.",["Her older sister.","A cat named Mike.","Her mother."],"The passage says that Yuki's dog, ぽち, went with her.","df6a92bfb6c7d161"],
+    ["Read: 「ゆきさんは あさ、こうえんへ いきました。いぬの ぽちも いっしょです。」 When did Yuki go to the park?","In the morning.",["At night.","In the afternoon.","On a Sunday."],"あさ means morning.","deb347e043c81d04"],
+    ["Read: 「けんくんは ひるに えほんを よみました。とても おもしろかったので、うれしく なりました。」 Why was Ken happy?","Because the picture book was fun.",["Because he won a race.","Because it was his birthday.","Because he ate lunch."],"The book was おもしろかった (fun), so Ken felt happy.","24be7102c14bf6ba"],
+    ["Read: 「けんくんは ひるに えほんを よみました。とても おもしろかったので、うれしく なりました。」 What did Ken read at noon?","A picture book.",["A letter.","A map.","A diary."],"えほん means picture book.","177d5d303f0796c7"],
+    ["Read: 「みきさんは かさを もって、がっこうへ いきました。あめが ふって いたからです。」 Why did Miki take an umbrella?","Because it was raining.",["Because it was very hot.","Because the school was closed.","Because she wanted a new umbrella."],"あめが ふって いた means it was raining.","6c42c81d463524aa"],
+    ["Read: 「みきさんは かさを もって、がっこうへ いきました。あめが ふって いたからです。」 Where did Miki go?","To school.",["To the park.","To the library.","To the station."],"がっこうへ means to school.","16d323a67a8f534d"],
+    ["Read: 「たろうは ほんを つくえの 上に おきました。」 Where did Taro put the book?","On the desk.",["Under the desk.","On the chair.","In his bag."],"上 means on or above, so the book is on the desk.","803e75ad7ed7bc5e"],
+    ["Read: 「はなこさんの 右に、ともだちの まりさんが すわりました。」 Who sat on Hanako's right?","Mari.",["Hanako.","Nobody.","Her teacher."],"右 means right, and Mari sat on Hanako's right.","3eef97ca30d26bab"],
+    ["Read: 「ゆうたさんは あさ、五じに おきました。八じに がっこうへ いきました。」 What time did Yuta go to school?","At eight o'clock.",["At five o'clock.","At nine o'clock.","At ten o'clock."],"八じ means eight o'clock. 五じ was when he woke up.","938d1ea0e06a9a68"],
+    ["Read: 「まいさんは、おとうさんに えを かいて あげました。おとうさんは とても よろこびました。」 Why was her father happy?","Because Mai drew a picture for him.",["Because Mai went to the zoo.","Because he lost his keys.","Because Mai was late for school."],"The passage says Mai drew a picture for him, and he was very happy.","f74e65eb119a25b4"],
+    ["Read: 「きょうは てんきが いいので、みんなで うんどうかいの れんしゅうを しました。」 What was the class practicing for?","For the sports day.",["A test.","A music lesson.","A trip to the zoo."],"うんどうかい means sports day, and the class practiced for it.","8042ac5379dd19c7"],
+    ["Read: 「ぼくは、いぬと さんぽに いきました。いぬは くさの 上を はしりました。」 What did the dog do on the grass?","It ran.",["It slept.","It ate lunch.","It swam in the river."],"はしりました means ran.","9427187c76d2285d"],
+    ["Read: 「あかい かさが、こうえんの いすの 下に ありました。」 Where was the red umbrella?","Under a chair in the park.",["On the slide.","In the pond.","Next to the tree."],"下 means under, so the umbrella was under a chair.","cc2dc0ad8ad4a745"],
+    ["Read: 「なつみさんは、ゆうびんきょくで、ともだちに てがみを だしました。」 Where did Natsumi go?","To the post office.",["To the bank.","To the library.","To the hospital."],"ゆうびんきょく means post office.","6be121cf4d1c2fa0"],
+    ["Read: 「ひかるくんは、えんぴつを わすれたので、かりました。」 Why did Hikaru borrow a pencil?","Because he forgot his pencil.",["Because he wanted a new pencil.","Because the pencil was a gift.","Because his pencil was too big."],"わすれた means forgot, so he borrowed one.","25915df0703caac2"],
+    ["Read: 「わたしは にちようびに、おばあちゃんの いえへ いきました。おばあちゃんは おにぎりを つくって くれました。」 What did Grandma make?","Rice balls.",["Noodles.","Cake.","Sandwiches."],"おにぎり means rice ball.","4995cce9b93ae29a"],
+    ["Read: 「わたしは にちようびに、おばあちゃんの いえへ いきました。」 When did the writer visit Grandma?","On Sunday.",["On Monday.","On Friday.","On Saturday."],"にちようび means Sunday.","76091d17823a49a6"],
+    ["Read: 「たくやくんの ねこは、しろくて、いつも まどの ちかくで ねます。」 Where does the cat usually sleep?","Near the window.",["In a box.","On the roof.","Under the table."],"まどのちかく means near the window.","27aaf5186ae91e85"],
+    ["Read: 「きのう、あめが ふりました。だから、ぼくは そとで あそべませんでした。」 Why couldn't the boy play outside?","Because it rained.",["Because his friend was sick.","Because the park was closed.","Because he had a test."],"だから shows the reason: it rained the day before, so he could not play outside.","2979fc216d9ed28b"],
+    ["Read: 「ぼくは あさ、かおを あらいました。それから、はを みがきました。」 What did the boy do after washing his face?","He brushed his teeth.",["He went to bed.","He ate breakfast.","He went out to play."],"それから means after that, so brushing his teeth came next.","42cffdc7f2605b55"],
+    ["Read: 「ふゆに ゆきが ふりました。こどもたちは ゆきだるまを つくりました。」 What did the children make?","A snowman.",["A sandcastle.","A kite.","A paper boat."],"ゆきだるま means snowman.","087717ac3101bf9b"]
+  ]
+}

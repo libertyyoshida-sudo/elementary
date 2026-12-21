@@ -1,0 +1,42 @@
+{
+  "id": "j3-writing",
+  "g": 3,
+  "s": "japanese",
+  "t": "Writing compositions: structure and marks",
+  "ja": "作文",
+  "status": "beta",
+  "words": [
+    ["composition (作文)","作文"],
+    ["topic sentence (はじめの文)","はじめの文"],
+    ["paragraph (段落)","段落"],
+    ["quotation marks (「」)","かぎ（「」）"],
+    ["reason","理由"],
+    ["example","例"],
+    ["conclusion (おわり)","おわり"],
+    ["punctuation (句読点)","句読点"],
+    ["first, next, finally","まず、次に、最後に"],
+    ["in short","つまり"]
+  ],
+  "qs": [
+    ["In a 作文, what does the opening (はじめ) do?","It tells the topic, so the reader knows what the writing is about.",["It lists the ending sentences.","It asks the reader a riddle only.","It adds a long list of words."],"The opening introduces the topic and sets up the rest of the writing.","92a02fbdcd70c5af"],
+    ["Which word is best to start the first step of a writing?","まず",["最後に","しかし","つまり"],"まず (first) introduces the first step, while 最後に means last.","ed0a0319873bf33b"],
+    ["Which word introduces the last part of a writing?","最後に",["まず","次に","たとえば"],"最後に (finally) introduces the final step or the ending.","ebb62c80707c7000"],
+    ["Which word shows a result, like 'therefore'?","だから",["しかし","たとえば","なぜなら"],"だから shows that the next sentence is a result of the one before.","c93385dcbe596eb5"],
+    ["Which word introduces an example?","たとえば",["しかし","だから","そして"],"たとえば (for example) introduces an example of what you said.","449221554cb41130"],
+    ["Which word shows a contrast, like 'but'?","しかし",["そして","だから","まず"],"しかし (but) shows that the next sentence is different from the one before.","ee6a7c1b08a69184"],
+    ["Which word introduces the reason for what you said?","なぜなら",["たとえば","しかし","最後に"],"なぜなら (because) introduces the reason for your statement.","d9f0c704445167a5"],
+    ["How should spoken words in a 作文 be written?","Put them in 「」 and start a new line.",["Put them in （） on the same line.","Write them without any marks.","Put them after a period on the same line."],"Spoken words go inside 「」, and a new speaker starts on a new line.","45782de835fc34cf"],
+    ["Why do we start a new line when a different person speaks?","So the reader can see who is speaking.",["To make the text shorter.","Because quotation marks are not allowed.","To hide the names of the speakers."],"A new line for each speaker makes it clear who says what.","52a70247dd63fb02"],
+    ["Which mark separates phrases so that a sentence is easier to read?","、(touten)",["。(kuten)","「」(kagi)","・(nakaguro)"],"、 separates phrases so that readers can pause in the right places.","ab443f1bc1080e5a"],
+    ["How do you start a new paragraph (段落) in a 作文?","Start on a new line and leave one space at the top.",["Write it in the middle of the line.","Start with a number and a dot.","Put a box around the paragraph."],"A new paragraph starts on a new line, with one space at the beginning.","a3d2c9d2d73f9404"],
+    ["What is the purpose of a topic sentence (はじめの文)?","To tell the main idea of the paragraph.",["To say goodbye to the reader.","To show the author's age.","To list the sources."],"A topic sentence tells the main idea of its paragraph.","591bffc7b7d608df"],
+    ["Why should you add a reason to your opinion?","So the reader can understand your idea and agree with it.",["Because a paragraph must have exactly ten lines.","Because reasons are required by law.","Because reasons make the text longer."],"A reason helps the reader understand why you think so.","7c26a65cd6068fbc"],
+    ["How should a 作文 end (おわり)?","Write what you thought or learned at the end.",["Start a brand-new topic.","Stop suddenly without a sentence.","Write only a question."],"The ending tells the reader what you thought or learned.","2e6f297426fe6092"],
+    ["What is the correct order of a 作文?","はじめ, なか, おわり (beginning, middle, end)",["おわり, はじめ, なか","なか, おわり, はじめ","はじめ, おわり, なか"],"A 作文 is usually written in the order of beginning, middle and end.","95a31cc6137abccf"],
+    ["Why do we use 句読点 (、。) in a 作文?","To make the sentences easier to read.",["To show how many words are in a sentence.","To decorate the text.","To show which words are verbs."],"句読点 help readers see where to pause and where a sentence ends.","243b4ef90d0d844b"],
+    ["Which sentence is a good topic sentence for 「夏休みの思い出」 (summer memory)?","夏休みに、わたしは海へ行きました。",["さようなら、また来年。","ありがとうございました。","それから、どうしたのでしょう。"],"A topic sentence introduces the topic, such as a trip to the sea in summer.","91c8330faf182875"],
+    ["Which set of words is in the correct order for showing steps?","まず、次に、最後に",["最後に、まず、次に","次に、最後に、まず","まず、最後に、次に"],"まず, 次に and 最後に are used in that order to show steps.","c2c1c9036ca18a76"],
+    ["Which word means 'in short' and sums up what you said?","つまり",["たとえば","なぜなら","しかし"],"つまり (in short) introduces a summary of what you said.","340613f251f72b1b"],
+    ["Why should a paragraph focus on one main idea?","So the reader can follow the point easily.",["Because the paragraph must have three ideas.","So the paragraph is longer.","Because the ideas must rhyme."],"One main idea per paragraph helps the reader follow the writing.","a1a405e990a535b3"]
+  ]
+}

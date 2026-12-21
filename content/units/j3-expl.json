@@ -1,0 +1,42 @@
+{
+  "id": "j3-expl",
+  "g": 3,
+  "s": "japanese",
+  "t": "Reading explanatory texts: main point, reasons, order",
+  "ja": "説明文を読む",
+  "status": "beta",
+  "words": [
+    ["main point (中心)","中心"],
+    ["pollen","花粉"],
+    ["pollination","受粉"],
+    ["nectar","蜜"],
+    ["seed","種"],
+    ["sprout (to come up)","芽を出す"],
+    ["reason","理由"],
+    ["order (of events)","順序"],
+    ["example","例"],
+    ["cycle","くり返し（循環）"]
+  ],
+  "qs": [
+    ["Read this passage: 「ミツバチは花から蜜を集めます。そのとき、体に花粉がつき、ほかの花へ運ばれます。これを受粉といいます。受粉すると、花は実をつけることができます。」 What is the main point?","Bees help flowers make fruit by carrying pollen.",["Flowers never need help from insects.","Pollen is dangerous for people.","Fruit grows without any flowers."],"The passage explains how bees carry pollen, which helps flowers make fruit.","b0576adcd343d43f"],
+    ["Read: 「ミツバチは花から蜜を集めます。そのとき、体に花粉がつき、ほかの花へ運ばれます。これを受粉といいます。受粉すると、花は実をつけることができます。」 Why do flowers need bees, according to the passage?","Because bees carry pollen from one flower to another.",["Because bees eat the flowers.","Because bees make the flowers warm.","Because flowers cannot open without light."],"The passage says pollen is carried to another flower, and this helps the flower make fruit.","4dfb2ffb9bf905cb"],
+    ["Read: 「ミツバチは花から蜜を集めます。そのとき、体に花粉がつき、ほかの花へ運ばれます。これを受粉といいます。受粉すると、花は実をつけることができます。」 What happens to a bee's body while it collects nectar?","Pollen sticks to it.",["Its wings fall off.","It turns into a flower.","It stops flying forever."],"The passage says pollen sticks to the bee's body while it collects nectar.","fa306600cb8de729"],
+    ["Read: 「ミツバチは花から蜜を集めます。そのとき、体に花粉がつき、ほかの花へ運ばれます。これを受粉といいます。受粉すると、花は実をつけることができます。」 What is 受粉 (pollination)?","When pollen is carried to another flower.",["When a flower loses its petals.","When a bee eats pollen.","When fruit falls from a tree."],"The passage defines 受粉 as pollen being carried to another flower.","6cd178aad7d6d614"],
+    ["Read: 「ミツバチは花から蜜を集めます。そのとき、体に花粉がつき、ほかの花へ運ばれます。これを受粉といいます。受粉すると、花は実をつけることができます。」 What can a flower do after 受粉?","It can make fruit.",["It can turn into a bee.","It stops growing.","It becomes pollen."],"The passage says that after pollination, the flower can make fruit.","38d1894eb0551a3c"],
+    ["Read this passage: 「種が芽を出すには、水と空気と適した温度が必要です。光がなくても芽を出す種は多くあります。しかし、芽が出たあとは、葉を広げるために光が必要になります。」 What is the main point?","Seeds need water, air and a suitable temperature to sprout.",["Seeds always need bright light to sprout.","Seeds never grow leaves.","Seeds only sprout in summer."],"The first sentence of the passage gives the main idea about what seeds need to sprout.","150c93e1457f451f"],
+    ["Read: 「種が芽を出すには、水と空気と適した温度が必要です。光がなくても芽を出す種は多くあります。しかし、芽が出たあとは、葉を広げるために光が必要になります。」 According to the passage, is light always needed for a seed to sprout?","No, many seeds sprout without light.",["Yes, light is always needed.","Yes, but only in winter.","It is not mentioned at all."],"The passage says many seeds sprout even without light.","bd8a0a56ce21fb48"],
+    ["Read: 「種が芽を出すには、水と空気と適した温度が必要です。光がなくても芽を出す種は多くあります。しかし、芽が出たあとは、葉を広げるために光が必要になります。」 Why do sprouts need light after they come out?","To spread their leaves.",["To make the seed harder.","To keep out water.","To attract insects."],"The passage says light is needed after sprouting to spread the leaves.","162c13e5dd8b3c18"],
+    ["Read: 「種が芽を出すには、水と空気と適した温度が必要です。光がなくても芽を出す種は多くあります。しかし、芽が出たあとは、葉を広げるために光が必要になります。」 Which set does the passage list as needed for sprouting?","Water, air and a suitable temperature.",["Water, light and soil.","Light, air and sand.","Soil, warmth and wind."],"The passage lists water, air and a suitable temperature for sprouting.","e632a3b20f61ae92"],
+    ["Read this passage: 「米は日本の大切な食べ物です。農家の人は田んぼに苗を植えたあと、夏には水や草の世話をします。秋になると、稲を刈り取ります。」 What is the main point?","Farmers work through the seasons to grow rice.",["Rice grows in the sea.","Rice is only eaten in summer.","Rice is harvested in spring."],"The passage describes the farm work for rice, from planting to harvest.","bcbf2af6ee6d754e"],
+    ["Read: 「米は日本の大切な食べ物です。農家の人は田んぼに苗を植えたあと、夏には水や草の世話をします。秋になると、稲を刈り取ります。」 What do farmers do first?","They plant seedlings in the rice fields.",["They harvest the rice.","They sell the rice.","They take care of the water."],"The passage says farmers plant seedlings first, and then they take care of them in summer.","a56c8b0449556b68"],
+    ["Read: 「米は日本の大切な食べ物です。農家の人は田んぼに苗を植えたあと、夏には水や草の世話をします。秋になると、稲を刈り取ります。」 What do farmers do in summer?","They look after the water and the grass.",["They harvest the rice.","They sell the rice in the snow.","They plant seeds in the sea."],"The passage says that in summer, farmers take care of the water and grass in the fields.","e3acd771ccb3e9d9"],
+    ["Read: 「米は日本の大切な食べ物です。農家の人は田んぼに苗を植えたあと、夏には水や草の世話をします。秋になると、稲を刈り取ります。」 What is the order of the farm work in the passage?","Plant the seedlings, take care of them, then harvest.",["Harvest, plant, take care.","Take care, harvest, plant.","Harvest, take care, plant."],"The order in the passage is planting, caring for the plants, and then harvesting.","2db98bc0588c7151"],
+    ["Read: 「米は日本の大切な食べ物です。農家の人は田んぼに苗を植えたあと、夏には水や草の世話をします。秋になると、稲を刈り取ります。」 In which season is the rice harvested?","autumn",["spring","summer","winter"],"The passage says that in autumn, farmers harvest the rice.","d0206e495e904d55"],
+    ["Read this passage: 「水は、川から海へ流れます。海の水は太陽の熱で蒸発し、雲になります。雲は雨や雪になり、山や川へ降ります。」 What is the main point?","Water moves around in a cycle between the land and the sea.",["Water only flows downhill once.","Clouds are made of salt.","Rain never returns to the sea."],"The passage describes water moving from rivers to the sea, into clouds, and back to the land.","d92bf36a38e74ceb"],
+    ["Read: 「水は、川から海へ流れます。海の水は太陽の熱で蒸発し、雲になります。雲は雨や雪になり、山や川へ降ります。」 What makes sea water turn into clouds?","The heat of the sun.",["Strong winds from the mountains.","Fish swimming near the surface.","Snow falling in summer."],"The passage says the sun's heat makes sea water rise and form clouds.","4a2451d0c73c4f06"],
+    ["Read: 「水は、川から海へ流れます。海の水は太陽の熱で蒸発し、雲になります。雲は雨や雪になり、山や川へ降ります。」 How does the water return to the mountains and rivers?","It falls as rain or snow.",["It flows up from the sea.","It is carried by birds.","It stays in the clouds forever."],"The passage says the clouds become rain or snow and fall on the mountains and rivers.","eab13f0b4d41024c"],
+    ["Read: 「水は、川から海へ流れます。海の水は太陽の熱で蒸発し、雲になります。雲は雨や雪になり、山や川へ降ります。」 What does the water become after it rises from the sea?","clouds",["rain","mountains","rivers"],"The sea water evaporates and becomes clouds.","947071d961e484ad"],
+    ["Read this passage: 「図書館では、本を借りることができます。借りた本は、決められた日までに返します。」 What is the main point?","Library books can be borrowed, but they must be returned by the set day.",["Libraries sell old books.","Books cannot be read in libraries.","Only adults may borrow books."],"The passage explains that you can borrow library books and must return them on time.","58a2e76d555cddb1"],
+    ["Read: 「図書館では、本を借りることができます。借りた本は、決められた日までに返します。」 What must you do with a borrowed book?","Return it by the set day.",["Keep it forever.","Give it to a friend.","Write notes in it."],"The passage says you must return the borrowed book by the day that is set.","564bc20cef5d6259"]
+  ]
+}

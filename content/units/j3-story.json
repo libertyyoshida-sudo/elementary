@@ -1,0 +1,42 @@
+{
+  "id": "j3-story",
+  "g": 3,
+  "s": "japanese",
+  "t": "Reading stories: feelings and reasons",
+  "ja": "物語を読む",
+  "status": "beta",
+  "words": [
+    ["feeling","気持ち"],
+    ["reason","わけ"],
+    ["main character","主人公"],
+    ["scene","場面"],
+    ["frustrated (くやしい)","くやしい"],
+    ["relieved (ほっとする)","ほっとする"],
+    ["moved (感動する)","感動する"],
+    ["friend","友だち"],
+    ["summary (あらすじ)","あらすじ"],
+    ["apology","ごめん（おわび）"]
+  ],
+  "qs": [
+    ["Read the story: 「けんたは、かけっこで一番になれませんでした。くやしくて、くつひもを何度も結びなおしました。そのとき、友だちのさとしが「次は一緒に練習しよう」と言いました。けんたは、少しうれしくなりました。」 How did Kenta feel right after the race?","Frustrated (くやしい).",["Very happy and proud.","Sleepy and bored.","Afraid of his friend."],"Kenta felt くやしい because he did not win, so he was frustrated.","786649c9a6c918b8"],
+    ["Read: 「けんたは、かけっこで一番になれませんでした。くやしくて、くつひもを何度も結びなおしました。そのとき、友だちのさとしが「次は一緒に練習しよう」と言いました。けんたは、少しうれしくなりました。」 Why did Kenta feel a little happy at the end?","Because his friend offered to practice with him.",["Because he won the race.","Because it started to rain.","Because he got new shoes."],"Satoshi's kind words made Kenta feel a little happy, even after he lost.","c527dc0333ce3911"],
+    ["Read: 「けんたは、かけっこで一番になれませんでした。くやしくて、くつひもを何度も結びなおしました。そのとき、友だちのさとしが「次は一緒に練習しよう」と言いました。けんたは、少しうれしくなりました。」 What did Satoshi say?","Let's practice together next time.",["You are too slow.","Go home now.","Run faster than me."],"Satoshi said 「次は一緒に練習しよう」, which means practice together next time.","a425eddfc6ef2b43"],
+    ["Read the story: 「あかりは、ひいおばあちゃんの家で、古い写真を見つけました。写真の中で、おばあちゃんは笑っていました。「この日はね、とても雨がふっていたのよ」と、ひいおばあちゃんは言いました。あかりは、大切な思い出を教えてもらえたと感じました。」 How did Akari feel after hearing the story?","She felt she had received a precious memory.",["She felt scared of the rain.","She felt bored.","She felt angry at her great-grandmother."],"Akari felt that she had been given an important memory.","52069d3a8d8d530c"],
+    ["Read: 「あかりは、ひいおばあちゃんの家で、古い写真を見つけました。写真の中で、おばあちゃんは笑っていました。「この日はね、とても雨がふっていたのよ」と、ひいおばあちゃんは言いました。あかりは、大切な思い出を教えてもらえたと感じました。」 Why did Akari feel that she had learned something precious?","Because her great-grandmother shared a memory of a special day.",["Because she won a prize.","Because the photo was brand new.","Because the sun was shining that day."],"Her great-grandmother told her about the day in the photo, which made it a precious memory.","8f4eb640f5302293"],
+    ["Read: 「あかりは、ひいおばあちゃんの家で、古い写真を見つけました。写真の中で、おばあちゃんは笑っていました。「この日はね、とても雨がふっていたのよ」と、ひいおばあちゃんは言いました。あかりは、大切な思い出を教えてもらえたと感じました。」 What did the great-grandmother say about the day in the photo?","It had been raining a lot.",["It was a very hot summer day.","It was snowing.","It was a school holiday."],"The great-grandmother said that it had been raining a lot that day.","d212262a2ae253b1"],
+    ["Read the story: 「ゆうとは、なかよしのこうたとけんかをしてしまいました。ゆうとは、むしゃくしゃして、ひとりで校庭のすみにすわっていました。そこへこうたが来て、「ごめん」と言いました。ゆうとは、なにも言えず、ただうなずきました。」 How did Yuto feel at first?","Irritated and lonely.",["Proud of himself.","Excited about a game.","Happy to see Kota."],"むしゃくしゃ means irritated, and sitting alone shows that Yuto felt lonely.","9f868a2cdc5efdf5"],
+    ["Read: 「ゆうとは、なかよしのこうたとけんかをしてしまいました。ゆうとは、むしゃくしゃして、ひとりで校庭のすみにすわっていました。そこへこうたが来て、「ごめん」と言いました。ゆうとは、なにも言えず、ただうなずきました。」 Why could Yuto not say anything when Kota said sorry?","Because he was moved and did not know how to reply.",["Because he did not hear Kota.","Because Kota was too far away.","Because he was asleep."],"Yuto was touched by the apology, so he could not find words and only nodded.","31b5a150539afb2f"],
+    ["Read: 「ゆうとは、なかよしのこうたとけんかをしてしまいました。ゆうとは、むしゃくしゃして、ひとりで校庭のすみにすわっていました。そこへこうたが来て、「ごめん」と言いました。ゆうとは、なにも言えず、ただうなずきました。」 What did Yuto do after Kota said sorry?","He nodded.",["He ran away.","He laughed loudly.","He hit Kota."],"The story says Yuto only nodded, because he could not say anything.","f34985d637b8811e"],
+    ["Read the story: 「ももこは、かめのこうたろうの世話をしていました。ある朝、かめがいなくなっていることに気がつきました。ももこは、びっくりして、家じゅうをさがしました。とうとう、ベッドの下で、かめを見つけました。ももこは、ほっとして、かめにごめんねと言いました。」 What did Momoko feel when she found the turtle?","Relieved (ほっとした).",["Angry at the turtle.","Bored and sleepy.","Sad that it was gone."],"ほっとする means to feel relieved, because the worry is over.","37d1c02fb2aa6f17"],
+    ["Read: 「ももこは、かめのこうたろうの世話をしていました。ある朝、かめがいなくなっていることに気がつきました。ももこは、びっくりして、家じゅうをさがしました。とうとう、ベッドの下で、かめを見つけました。ももこは、ほっとして、かめにごめんねと言いました。」 Why did Momoko search the whole house?","Because she was worried that the turtle was lost.",["Because she wanted to play hide and seek.","Because the turtle asked her to.","Because she was hungry."],"Momoko was surprised and worried when she found the turtle was missing, so she searched everywhere.","3a436eb3d465d64c"],
+    ["Read: 「ももこは、かめのこうたろうの世話をしていました。ある朝、かめがいなくなっていることに気がつきました。ももこは、びっくりして、家じゅうをさがしました。とうとう、ベッドの下で、かめを見つけました。ももこは、ほっとして、かめにごめんねと言いました。」 Where did Momoko find the turtle?","Under the bed.",["In the garden.","In the kitchen.","In a box."],"The story says Momoko found the turtle under the bed.","eeff2efcb7df7557"],
+    ["Read the story: 「ひろきは、ピアノの発表会でまちがえてしまいました。それでも最後まで弾き終えると、会場から大きな拍手が聞こえました。ひろきは、むねがどきどきして、うれしくて泣きそうになりました。」 How did Hiroki feel at the end?","Happy and close to tears.",["Angry at the audience.","Bored and tired.","Sleepy."],"Hiroki was happy and moved, so he almost cried.","86810c62d99b5a51"],
+    ["Read: 「ひろきは、ピアノの発表会でまちがえてしまいました。それでも最後まで弾き終えると、会場から大きな拍手が聞こえました。ひろきは、むねがどきどきして、うれしくて泣きそうになりました。」 Why did Hiroki feel like crying?","Because the audience clapped for him even after his mistake.",["Because he forgot the song completely.","Because the piano was broken.","Because he was hungry."],"The applause after his mistake made Hiroki very happy and moved.","79c0fe7fb5f26cb0"],
+    ["Read: 「ひろきは、ピアノの発表会でまちがえてしまいました。それでも最後まで弾き終えると、会場から大きな拍手が聞こえました。ひろきは、むねがどきどきして、うれしくて泣きそうになりました。」 What happened after Hiroki finished playing?","The audience clapped loudly.",["Everyone left the hall.","The piano broke.","He went home at once."],"The story says a big round of applause came from the hall after he finished.","52829b0b6cfb7601"],
+    ["Read the story: 「みかは、夏休みにおじいちゃんの村へ行きました。そこで、はじめてホタルを見ました。みかは、はじめはこわいと思いましたが、光があまりにきれいで、ずっと見つめていました。」 How did Mika feel at first, and then?","Scared at first, then amazed by the light.",["Excited to catch them.","Angry at her grandfather.","Bored all night."],"Mika was scared at first, but then she was amazed by the beautiful light.","d6110407d153f1e8"],
+    ["Read: 「みかは、夏休みにおじいちゃんの村へ行きました。そこで、はじめてホタルを見ました。みかは、はじめはこわいと思いましたが、光があまりにきれいで、ずっと見つめていました。」 Why did Mika keep looking at the fireflies?","Because their light was very beautiful.",["Because she had to count them.","Because her grandfather told her to sleep.","Because it was raining."],"The story says the light was so beautiful that she kept looking at it.","999c979532ae3eaa"],
+    ["Read the story: 「たくやは、将棋の大会で負けてしまいました。くやしくて、すぐに帰ろうとしましたが、先生が「たくやくんのいい手が、いくつもあったよ」と言ってくれました。たくやは、もう一度がんばろうと思いました。」 What did Takuya want to do at first?","Go home right away.",["Play another game at once.","Practice all night.","Ask the teacher for a prize."],"After losing, Takuya was upset and wanted to go home right away.","ede3845326674c78"],
+    ["Read: 「みかは、夏休みにおじいちゃんの村へ行きました。そこで、はじめてホタルを見ました。みかは、はじめはこわいと思いましたが、光があまりにきれいで、ずっと見つめていました。」 Why did Takuya decide to try again?","Because his teacher pointed out his good moves.",["Because he won the next game.","Because his mother told him to.","Because he forgot to go home."],"The teacher's kind words about his good moves made Takuya want to try again.","d3c2e3e54fb8927a"],
+    ["Read: 「みかは、夏休みにおじいちゃんの村へ行きました。そこで、はじめてホタルを見ました。みかは、はじめはこわいと思いましたが、光があまりにきれいで、ずっと見つめていました。」 What did the teacher say?","Takuya had several good moves.",["Takuya should quit shogi.","Takuya always loses.","Takuya is the best player in Japan."],"The teacher said there were several good moves in Takuya's play.","98aaf9aee4d68196"]
+  ]
+}
