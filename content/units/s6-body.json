@@ -4,14 +4,25 @@
   "s": "science",
   "t": "The human body",
   "ja": "体のつくりとはたらき",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["lungs","肺"],
     ["heart","心臓"],
     ["stomach","胃"],
     ["small intestine","小腸"],
+    ["large intestine","大腸"],
     ["kidney","じん臓"],
-    ["liver","かん臓"]
+    ["liver","かん臓"],
+    ["bladder","ぼうこう"],
+    ["trachea","気管"],
+    ["esophagus","食道"],
+    ["artery","動脈"],
+    ["vein","静脈"],
+    ["red blood cells","赤血球"],
+    ["bile","胆汁（肝臓でつくられ、脂肪の消化を助ける）"],
+    ["saliva","だ液"],
+    ["urine","尿"],
+    ["pulse","脈拍"]
   ],
   "qs": [
     ["Which organ takes in oxygen from the air?","the lungs",["the stomach","the liver","the kidneys"],"Lungs exchange oxygen and CO₂.","51f64861f4c88394"],
@@ -19,6 +30,21 @@
     ["Most nutrients are absorbed in the…","small intestine",["mouth","large intestine","esophagus"],"Villi in the small intestine absorb nutrients.","442055dbadaecb5d"],
     ["Saliva changes starch into…","sugar",["protein","fat","water"],"Saliva digests starch.","6a3d4e605a1153ae"],
     ["Which organ cleans the blood and makes urine?","the kidneys",["the heart","the lungs","the liver"],"Kidneys filter waste.","dc38dbf8929c34bc"],
-    ["Which organ stores nutrients?","the liver",["the kidneys","the stomach","the heart"],"The liver stores and changes nutrients.","3f4f99c3c0d46ac0"]
+    ["Which organ stores nutrients?","the liver",["the kidneys","the stomach","the heart"],"The liver stores and changes nutrients.","3f4f99c3c0d46ac0"],
+    ["Which tube carries air from the nose and mouth to the lungs?","the trachea (気管)",["the esophagus (食道)","the small intestine","the stomach"],"The trachea is the windpipe that leads air to the lungs.","424191a9fe4bb4cd"],
+    ["Compared with the air we breathe in, the air we breathe out has less…","oxygen",["carbon dioxide","nitrogen","hydrogen"],"Our body uses oxygen, so breathed-out air has less oxygen and more carbon dioxide.","12aeb3434dea42f5"],
+    ["Why do the body's cells need oxygen?","to help release energy from food",["to make new food","to cool the blood","to make the bones grow"],"Cells use oxygen to release energy from the food we eat.","44013df605d208cb"],
+    ["Which part of the blood carries oxygen?","red blood cells (赤血球)",["white blood cells","platelets","bile (胆汁)"],"Red blood cells carry oxygen from the lungs to the whole body.","bcbbb90ac423829a"],
+    ["Which blood vessel carries blood from the heart to the body?","an artery (動脈)",["a vein (静脈)","a nerve","a bronchus"],"Arteries carry blood away from the heart; veins bring it back.","ce0191f97f0cde62"],
+    ["Why can you feel your pulse (脈拍) on your wrist?","because each heartbeat pushes blood through the arteries",["because the veins pump the blood","because the lungs move up and down","because blood flows backward"],"Each heartbeat sends a wave of blood through the arteries, which you can feel.","6db96d61f9046302"],
+    ["Why does your heart beat faster when you exercise?","to send more oxygen to the muscles",["to cool the body down","to make the blood thicker","to store more food"],"Muscles need more oxygen during exercise, so the heart pumps faster.","de2ef5bc32c47e7e"],
+    ["Which organ absorbs the last of the water from leftover food before it leaves the body?","the large intestine (大腸)",["the stomach","the liver","the mouth"],"The large intestine absorbs the remaining water. The small intestine absorbs most nutrients.","0c2e9eda0ddaff5e"],
+    ["Which organ makes bile (胆汁), which helps digest fat?","the liver",["the kidneys","the heart","the lungs"],"Bile is made in the liver and helps digest fat.","07f746c98e91a662"],
+    ["Why is the small intestine long and folded?","to give a large surface for absorbing nutrients",["to hold more food at one time","to make the body heavier","to pump blood faster"],"A long, folded surface lets the small intestine absorb more nutrients.","123de8b8ea9dc680"],
+    ["Which nutrient does the stomach help to digest?","protein",["starch","water","salt"],"The stomach juice helps break down protein.","f23442771e351248"],
+    ["Where is urine stored before it leaves the body?","the bladder (ぼうこう)",["the kidneys","the stomach","the large intestine"],"The bladder stores urine until it is released.","dcb3256c8c1fde3d"],
+    ["Why do the kidneys make urine?","to remove waste from the blood",["to make the blood red","to store sugar","to make new bones"],"Kidneys filter waste out of the blood and make it into urine.","5d1b851e993a8847"],
+    ["Why does food need to be broken down by digestion?","so that nutrients can be absorbed into the blood",["so that food becomes heavier","so that food becomes hotter","so that food turns into water only"],"Digestion breaks food into small parts that the body can absorb.","47ebb314c806ff0a"],
+    ["How does carbon dioxide leave the body?","it is carried by the blood to the lungs and breathed out",["it goes to the liver and is stored","it goes out only as urine","it is absorbed by the stomach"],"Blood carries carbon dioxide from the cells to the lungs, where it is breathed out.","4a05129264903a0a"]
   ]
 }
