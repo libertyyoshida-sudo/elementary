@@ -4,17 +4,41 @@
   "s": "science",
   "t": "Weather and temperature",
   "ja": "天気と気温",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["temperature","気温"],
     ["thermometer","温度計"],
     ["sunny","晴れ"],
-    ["cloudy","くもり"]
+    ["cloudy","くもり"],
+    ["cloud","雲"],
+    ["shade","日陰"],
+    ["maximum temperature","最高気温"],
+    ["minimum temperature","最低気温"],
+    ["sunrise","日の出"],
+    ["measure","はかる"],
+    ["degrees Celsius","度（°C）"]
   ],
   "qs": [
     ["On a sunny day, the temperature is highest around…","2 p.m.",["6 a.m.","midnight","8 a.m."],"The ground warms up, so the peak is after noon.","2998fcd93b7763b9"],
     ["On a rainy day, the temperature changes…","only a little",["a lot","every minute","to below zero"],"Clouds block the sun, so the change is small.","21d3c476ef211d9c"],
     ["We measure air temperature at about how high?","1.2–1.5 m above the ground",["on the ground","10 m high","inside a box in the sun"],"In the shade, with good air flow.","0aa16d332ee76efc"],
-    ["Water on the ground goes into the air as…","water vapor",["ice","sand","smoke"],"Evaporation.","0e9e7d87026573a5"]
+    ["Why do we measure air temperature in the shade?","Direct sunlight would warm the thermometer and give a wrong reading",["Shade makes the air warmer","The sun cannot be seen in the shade","Thermometers do not work in sunlight"],"Sunlight heats the thermometer, so we measure in the shade.","b4e3ba6b6595c27f"],
+    ["When is the air temperature usually lowest in a day?","just before sunrise, in the early morning",["at 2 p.m.","at noon","at 6 p.m."],"The ground is coolest after the night, before the sun warms it.","fd4c4294584daf21"],
+    ["How should you read a thermometer?","At eye level, looking straight at the scale",["From above, looking down","From below, looking up","By touching the glass"],"Looking straight at the scale gives an accurate reading.","51da5c8a8274511e"],
+    ["What unit is used for temperature in Japan?","degrees Celsius (°C)",["centimeters (cm)","kilograms (kg)","liters (L)"],"Thermometers in Japan show temperature in degrees Celsius.","b57b2cc0695b9b15"],
+    ["Why is the air near the ground warmer on a sunny day?","Sunlight warms the ground, and the ground warms the air above it",["Air gets heavier in the sun","Clouds bring heat down to the ground","The sky itself gives off heat"],"Heat moves from the warm ground into the air above.","4cce426d750c0584"],
+    ["Why do we write the weather next to each temperature record?","Because weather affects temperature, so we can compare them",["To decide the lunch menu","Because thermometers need weather to work","To make the record longer"],"Recording the weather helps us see how the sky affects temperature.","340b10e9249a2da9"],
+    ["Why should we measure at the same time every day?","To compare temperatures fairly from day to day",["Because the thermometer gets tired","Because the sun shines only at that time","To keep the ground from getting cold"],"Measuring at the same time makes the daily results easy to compare.","1db10a2183d1d7a6"],
+    ["On a sunny day, what usually happens to the temperature from sunrise to early afternoon?","It rises",["It falls","It stays exactly the same","It falls and then rises all day"],"The sun warms the ground during the day, so the air temperature rises.","efcaad5195545d65"],
+    ["Why does the temperature fall at night?","The ground loses heat when there is no sunlight",["The sun moves closer to the moon","The air becomes heavier","Clouds disappear at night"],"Without sunlight, the ground gives off its heat and cools down.","e2a186e58b4f47eb"],
+    ["What is the highest temperature of a day called?","maximum temperature (最高気温)",["minimum temperature (最低気温)","room temperature","water temperature"],"The maximum is the highest temperature of the day; the minimum is the lowest.","9c32fd4efa19776e"],
+    ["Why do we wait a few minutes before reading a thermometer?","So it can take the same temperature as the air",["So it can cool down first","So the sun can warm it more","So the liquid can freeze"],"It takes time for the thermometer to change to the air temperature.","ccf54e8bd952e3cb"],
+    ["Why does the liquid in a thermometer rise when it gets warm?","The liquid expands when it is heated",["The liquid turns into gas","The liquid becomes heavier","The liquid moves up by itself"],"Liquids take up more space when heated, so the liquid level rises.","d398ef21a038374b"],
+    ["Which graph is best for showing the temperature change through a day?","line graph",["bar graph","pie chart","table"],"A line graph shows changes over time clearly.","350ff9b5936a0be5"],
+    ["What is the weather called when clouds cover most of the sky?","cloudy (くもり)",["sunny (晴れ)","rainy (雨)","windy"],"Cloudy means most of the sky is covered with clouds.","8b7abfc70c149bf3"],
+    ["Which tool measures how warm or cold the air is?","thermometer",["ruler","scale","magnet"],"A thermometer measures air temperature.","ec3c3d82670f10b9"],
+    ["To what place do we read a thermometer?","one tenth of the smallest mark (0.1 °C)",["1 °C","5 °C","10 °C"],"We read between the marks: one tenth of the smallest mark, at eye level.","6235683f9eb5ea97"],
+    ["Compared with a cloudy day, the temperature change on a sunny day is…","larger",["smaller","the same","impossible to measure"],"Sunlight warms the ground in the day, so the temperature changes more on sunny days.","6f05951fbadbccb2"],
+    ["How can we record the weather of each day clearly?","Write the date in a table and draw the weather symbol",["Write only the average of the month","Draw only the wind direction","Write only on rainy days"],"A table with dates and symbols lets us see each day's weather at a glance.","a9a04d8c9950b53e"]
   ]
 }
