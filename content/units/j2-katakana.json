@@ -1,0 +1,43 @@
+{
+  "id": "j2-katakana",
+  "g": 2,
+  "s": "japanese",
+  "t": "Words written in katakana",
+  "ja": "カタカナで書く言葉",
+  "status": "beta",
+  "words": [
+    ["katakana","カタカナ"],
+    ["loanword (word from another language)","外来語（がいらいご）"],
+    ["animal sound","鳴き声（なきごえ）"],
+    ["foreign name","外国の名前"],
+    ["foreign place name","外国の地名"],
+    ["hiragana","ひらがな"],
+    ["kanji","漢字（かんじ）"],
+    ["television","テレビ"],
+    ["notebook","ノート"],
+    ["ice cream","アイスクリーム"]
+  ],
+  "qs": [
+    ["Which word is written in katakana because it comes from English?","テレビ",["ねこ","くるま","ひこうき"],"テレビ is a katakana word that came from English.","3e8c32a565c915ad"],
+    ["What does 「テレビ」 mean in English?","television",["telephone","radio","camera"],"テレビ is the Japanese word for television.","851bda086306f5a8"],
+    ["What does 「ノート」 mean in English?","notebook",["newspaper","ticket","map"],"ノート is a word from English that means notebook.","d439c9f3a2c81217"],
+    ["What does 「ボール」 mean in English?","ball",["bat","boat","bell"],"ボール is a word from English that means ball.","c6e746802a572140"],
+    ["What does 「ケーキ」 mean in English?","cake",["cookie","candy","bread"],"ケーキ is a word from English that means cake.","080e52cf656a6374"],
+    ["What does 「ドア」 mean in English?","door",["desk","dog","drum"],"ドア is written in katakana because it came from English.","9c99b09aa85094da"],
+    ["What does 「スポーツ」 mean in English?","sports",["stories","stairs","spirit"],"スポーツ is a loanword that means sports.","efce3cf7a14f6425"],
+    ["What animal is 「ライオン」?","lion",["tiger","bear","wolf"],"ライオン is the katakana name of the lion.","a36fb60ffd41f989"],
+    ["What animal is 「キリン」?","giraffe",["horse","deer","cow"],"キリン is the katakana name of the giraffe.","82200e4c8329d772"],
+    ["What animal is 「ペンギン」?","penguin",["parrot","owl","eagle"],"ペンギン is a bird that swims, and its name is written in katakana.","04f9365a47e258dd"],
+    ["What does 「ゴリラ」 mean in English?","gorilla",["monkey","bear","wolf"],"ゴリラ is a large ape, and its name is written in katakana.","9ac930bbaa60d30a"],
+    ["Which foreign country name is written in katakana?","フランス",["とうきょう","おおさか","きょうと"],"フランス (France) is a foreign country name, so it is written in katakana.","f3f28525f7ddbfc0"],
+    ["Which of these is a foreign first name written in katakana?","ジョン",["たろう","はなこ","さくら"],"ジョン is a foreign first name, so it is written in katakana.","67dfb5e95ac26810"],
+    ["Which sound is made by a dog?","ワンワン",["ガーガー","ブーブー","ケロケロ"],"ワンワン is the sound a dog makes, often written in katakana.","10391759c73566d1"],
+    ["Which animal makes the sound ニャーニャー?","cat",["dog","cow","chick"],"ニャーニャー is the sound a cat makes.","96e0b707cab9dcc4"],
+    ["Which animal makes the sound モーモー?","cow",["pig","duck","sheep"],"モーモー is the sound a cow makes.","a4720a273c9fc406"],
+    ["Which animal makes the sound ピヨピヨ?","chick",["frog","cat","duck"],"ピヨピヨ is the sound a small chick makes.","1d0e8f5a7ebbfd4b"],
+    ["Which animal makes the sound ケロケロ?","frog",["dog","cow","chick"],"ケロケロ is the sound a frog makes.","69804298bcedd184"],
+    ["Why are words like 「テレビ」 written in katakana?","Katakana is mainly used for words that came from other languages.",["Katakana is used only for names.","Katakana is used to make a word polite.","Katakana is used for every word about school."],"Katakana is a Japanese script used mainly for loanwords.","a844f778b3568cdf"],
+    ["Which word is written in katakana because it came from another language?","コップ",["ねこ","やま","たまご"],"コップ (cup) is a word that came from another language.","856897c4af9d2dd3"],
+    ["How can you tell that a word is probably a loanword?","It is written in katakana.",["It has a kanji in it.","It is written in hiragana.","It ends with a question mark."],"In Japanese writing, loanwords are usually written in katakana.","71f03b0d01ad68ae"]
+  ]
+}

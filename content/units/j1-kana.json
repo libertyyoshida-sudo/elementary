@@ -4,7 +4,7 @@
   "s": "japanese",
   "t": "Hiragana and katakana",
   "ja": "ひらがな・カタカナ",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["hiragana","ひらがな"],
     ["katakana","カタカナ"],
@@ -15,7 +15,22 @@
     ["Which word is written in katakana?","パン",["いぬ","そら","はな"],"Katakana is used for words from other languages, like パン (bread).","95d9a1a81988640b"],
     ["Which hiragana says \"a\"?","あ",["お","め","ぬ"],"あ is \"a\". お is \"o\".","5e65a235541e8316"],
     ["Which word has a long sound (ー)?","ケーキ",["ネコ","カメラ","トマト"],"ケーキ (cake) has a long \"e\" sound shown by ー.","8065444a5595c0d3"],
-    ["What is 「きって」? The small っ makes a…","short pause",["long sound","question","loud sound"],"A small っ makes a short stop: ki-t-te.","2a74697f9d926cae"],
-    ["Which kind of letters do we usually use for animal sounds like ワンワン in books?","katakana",["kanji","numbers","the alphabet"],"Sounds are often written in katakana, like ワンワン.","afc4ad984f6ecbb7"]
+    ["In 「きって」 (stamp), the small っ makes a…","short pause",["long sound","question","loud sound"],"A small っ makes a short stop: ki-t-te.","2a74697f9d926cae"],
+    ["Which kind of letters do we usually use for animal sounds like ワンワン in books?","katakana",["kanji","numbers","the alphabet"],"Sounds are often written in katakana, like ワンワン.","afc4ad984f6ecbb7"],
+    ["Which kana is the sound \"ga\" (dakuten)?","が",["か","く","け"],"Adding ゛ to か makes が (ga).","4ab3053e842de986"],
+    ["Which kana is the sound \"pa\" (handakuten)?","ぱ",["ば","は","ほ"],"Adding ゜ to は makes ぱ (pa).","341c47b9f5d6adcf"],
+    ["What do you get when you add ゛ to 「し」?","じ",["ち","り","さ"],"Adding ゛ to し makes じ (ji).","66436778605200ce"],
+    ["Which spelling makes the sound \"sha\"?","しゃ",["しや","しあ","さや"],"A small や after し makes しゃ (sha).","ee87ea87d3155477"],
+    ["What are sounds like きゃ, しゅ and ちょ called?","ようおん (contracted sounds)",["ながいおん (long sounds)","つまるおん (small っ sounds)","にごりおん (dakuten sounds)"],"Small ゃ, ゅ and ょ make contracted sounds, each taking one beat.","e773a04ffd8ba923"],
+    ["Which word is spelled with a small ょ?","きょう",["きおう","きゆう","きお"],"きょう (today) uses a small ょ and is read kyou.","413ac43836abfef9"],
+    ["How is the long \"o\" sound in 「おとうさん」 written?","with う",["with お","with ー","with っ"],"In hiragana, a long o sound is often written with う, as in おとうさん.","563ff220e8675e23"],
+    ["What does ー do in 「ケーキ」?","It makes the vowel sound longer.",["It makes a small pause.","It ends the word.","It makes the word a question."],"ー shows that the vowel sound is held longer.","aa1df741e1048f48"],
+    ["Which word is a katakana word from another language?","テレビ",["ひこうき","ねこ","そら"],"テレビ (TV) came from another language, so it is written in katakana.","756d8205509d7d21"],
+    ["Why is 「テレビ」 written in katakana?","Because it is a word that came from another language.",["Because it is a verb.","Because it is a kanji word.","Because it is a color."],"Katakana is used for words from other languages.","3df7b539364b21a9"],
+    ["What kind of sound is 「ん」?","A single sound like 'n' that takes one beat.",["A long vowel sound.","A small pause like the small っ.","A sound that makes a word a question."],"ん takes one beat and sounds like n at the end of a word.","fdaf08062e74f35d"],
+    ["Which word ends with 「ん」?","みかん",["いぬ","ねこ","さかな"],"みかん (mandarin orange) ends with ん.","622e38dfa54c60f0"],
+    ["How is 「は」 read in 「わたしは」?","wa",["ha","ho","hi"],"As a particle, は is read わ (wa).","9176141f0fdecb74"],
+    ["How is 「へ」 read in 「がっこうへ」?","e",["he","ne","ye"],"As a particle, へ is read え (e).","9531eb961e572bf2"],
+    ["How many strokes does 「し」 have?","1",["2","3","4"],"し is written in one stroke.","68098221868932af"]
   ]
 }

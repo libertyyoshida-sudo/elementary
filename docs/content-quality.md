@@ -205,3 +205,24 @@
 - e5-month の「home economics」（小6の教科）
 
 - **人の抜き取り（無作為10問）の誤り率：未記入**
+
+## 5B バッチ6：国語 小1〜3（新規22＋拡充4）
+`beta`。`content-writer`（Haiku）→ `npm run check` → `reviewer`（Sonnet、1回5単元以内）→ 修正。国語の単元は「日本語の混入」チェックの対象外（問題は英語、教材の日本語は本文のまま）。
+
+| 範囲 | 単元数 | 誤り | 要修正 | 改善 |
+|---|---|---|---|---|
+| 小1（kanji / words / particles / kana） | 4 | 0 | 5 | 9 |
+| 小1（sentence / story / diary / listen） | 4 | 0 | 8 | 13 |
+| 小2（kanji / syn / katakana / opp） | 4 | 0 | 2 | 9 |
+| 小2（expl / story / writing / speech） | 4 | 1 | 3 | 8 |
+| 小3（kanji / roman / dict / haiku / kotowaza） | 5 | 0 | 6 | 4 |
+| 小3（expl / story / writing / speech / grammar） | 5 | 0 | 4（本文なし13問含む） | 12 |
+
+- **誤り**：j2-writing の手紙の宛名の位置（後付けにある）
+- **構造の問題**：j3-expl / j3-story の続きの問題に本文がなく、答えられなかった（アプリは1問ずつ表示し、共有の本文の欄がない）。全問に本文を入れ直した
+- **学年外の漢字**：j1-story の「近」「外」、j1-listen の「順番」、j3-kanji の「旗」「失」、j2-expl の「苗・稲・刈」（読みを付けるか、かなに直した）
+- **事実の修正**：やせ蛙の句（一茶は蛙を応援している）、訓令式の「ん」（母音・y の前は n'）
+- 拡充した既存4単元：j1-kana・j3-kotowaza は20問で `beta`。j2-opp（19問）・j3-grammar（19問）は20問に満たないため `unreviewed` のまま
+- **要確認**：漢字の学年配当（reviewer の記憶による。学年別漢字配当表で確認）、ことわざ14個が小3の教科書に載るか、擬音語のカタカナ表記（ワンワン等）、辞書の濁音の順
+- **未対応の改善**：「句読点」「主語を探す」など同じ形式の問題の重複（j1-sentence、j3-grammar、j3-dict、j2-speech）
+- **人の抜き取り（無作為10問）の誤り率：未記入**

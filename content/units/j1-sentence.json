@@ -1,0 +1,41 @@
+{
+  "id": "j1-sentence",
+  "g": 1,
+  "s": "japanese",
+  "t": "Making sentences: punctuation",
+  "ja": "文をつくる（句読点）",
+  "status": "beta",
+  "words": [
+    ["sentence","文"],
+    ["period (まる)","句点（。）"],
+    ["comma (てん)","読点（、）"],
+    ["word order","ことばの順番"],
+    ["complete sentence","ひとまとまりの文"],
+    ["quotation marks","かぎ（「」）"],
+    ["verb (action word)","動詞（うごきの言葉）"],
+    ["pause","間（ま）・少しの休み"]
+  ],
+  "qs": [
+    ["What mark ends a Japanese sentence?","。",["、","・","「」"],"。 (まる) is the period that ends a sentence.","55074d64d2d8e984"],
+    ["What is the name of 「、」?","てん（読点）",["まる（句点）","かぎ（「」）","なかぐろ（・）"],"、 is called 読点 (てん), the comma that marks a pause.","823f17c8f3bcbb74"],
+    ["Why do we write 「、」 in a sentence?","To make a short pause so the sentence is easier to read.",["To end the sentence.","To show a question.","To make the words bigger."],"、 separates parts of a sentence so it is easier to read.","afefa255267d0b2b"],
+    ["Why do we write 「。」 at the end of a sentence?","To show that the sentence has ended.",["To show a question is coming.","To join two sentences.","To show the reader should shout."],"。 shows where a sentence ends.","2a22d70bb08d6fa1"],
+    ["Which one is a complete sentence?","はなが さきました。",["はなが","あかい はなが","はなを"],"はなが さきました has a thing (はな) and what it did (さきました), so it is complete.","25b949550f8fd38c"],
+    ["Which sentence has a verb at the end?","ねこが ねます。",["ねこ、ねこ。","あおい ねこ。","ねこが ねこ。"],"ねます (sleeps) is the verb, so the sentence is complete.","3d402ec11371d7e3"],
+    ["Which sentence is incomplete (no verb)?","ぼくは。",["ねこが ねます。","いぬが はしります。","つくえが あります。"],"ぼくは。 has no verb, so the idea is not finished.","27d9536db2486372"],
+    ["What mark should end 「ねこが ねます」?","。",["、","」","・"],"It is a statement, so it ends with 。.","ef78c76f5f9f9ac4"],
+    ["Where does the verb usually go in a Japanese sentence?","At the end of the sentence.",["At the start of the sentence.","Before every noun.","It does not matter where."],"Japanese verbs usually come at the end, like ねます or はしります.","be742dfe1395913e"],
+    ["Which sentence puts 、 in the right place?","あさ、いぬが はしります。",["あさいぬが はしります、。","あさ いぬが はしり、ます。","、あさ いぬが はしります。"],"、 comes after あさ, where a short pause is natural.","9bf5cf4c67f52296"],
+    ["Why is there a 、 after あさ in 「あさ、ごはんを たべました。」?","To show a short pause after 'in the morning'.",["To show the sentence is a question.","To show the sentence is finished.","To change ごはん into a verb."],"The 、 helps the reader pause after あさ (morning).","09a1b8fc275e4b16"],
+    ["What does a 、 help a reader do?","Know where to pause and breathe.",["Make the word bigger.","Replace the period.","See that a word is a noun."],"、 marks a short pause inside a sentence.","a740a9154284aaf4"],
+    ["What makes a sentence complete in these examples?","It tells who or what, and what they do or are.",["It has more than ten words.","It has a kanji in it.","It ends with a comma."],"A complete sentence tells what happens or what something is, and ends with 。.","f88cb0a13c15bb6f"],
+    ["What is 「」 called?","かぎ（quotation marks）",["まる（period）","てん（comma）","なかぐろ（middle dot）"],"「」 are quotation marks used for words that someone says.","80ec92436ef07205"],
+    ["Why do we use 「」 in a story?","To show the words a character says.",["To show that the sentence is a question.","To show a long word.","To show the end of the story."],"「」 marks the exact words a character speaks.","80f15a70b5782461"],
+    ["In 「ねこは「にゃあ」と なきました。」, what is 「にゃあ」?","The sound the cat says.",["The name of the cat.","A place where the cat sleeps.","A question the cat asks."],"「にゃあ」 is in 「」, so it is the words or sound the cat makes.","9c8579331a4221b9"],
+    ["What is the name of 「。」?","まる（句点）",["てん（読点）","かぎ（「」）","なかぐろ（・）"],"。 is called まる or 句点.","7fbeca194e2f322b"],
+    ["Why does a short sentence still need a 。?","To show where the sentence ends.",["Short sentences do not need it.","To make the sentence a question.","To make the sentence sound polite."],"Even a short sentence needs 。 to show that it is finished.","08bb2b60aadda4a4"],
+    ["What is the best place for a 、?","After a word or phrase where we want a short pause.",["At the end of every sentence.","Before the first word of a sentence.","Instead of a 。 at the end."],"、 is used where a reader should pause inside a sentence.","d072fdc8d486dc5a"],
+    ["What should you do when a character speaks in a story?","Put the spoken words inside 「」.",["Put the words after 。.","Write the words in katakana.","Write the words in very small letters."],"「」 wraps the words that a character says.","18e58c37828a8a7b"],
+    ["Which group of words is a sentence?","いぬが はしります。",["いぬ。","はしる いぬ。","あかい いぬ。"],"いぬが はしります has a subject (いぬ) and a verb (はしります).","d42f49acf1feb1ee"]
+  ]
+}

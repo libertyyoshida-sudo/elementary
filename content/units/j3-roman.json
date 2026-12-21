@@ -1,0 +1,42 @@
+{
+  "id": "j3-roman",
+  "g": 3,
+  "s": "japanese",
+  "t": "Romaji: Roman letters for Japanese sounds",
+  "ja": "ローマ字",
+  "status": "beta",
+  "words": [
+    ["romaji (Roman letters for Japanese)","ローマ字"],
+    ["Kunrei-shiki (school romaji)","訓令式"],
+    ["Hepburn style (on signs)","ヘボン式"],
+    ["vowel","母音"],
+    ["consonant","子音"],
+    ["long vowel","長音"],
+    ["small tsu (double consonant)","促音（小さい「っ」）"],
+    ["syllable (sound unit)","音節"],
+    ["passport","パスポート"]
+  ],
+  "qs": [
+    ["How do you write 「し」 in 訓令式 (school romaji)?","si",["shi","ci","xi"],"訓令式 writes し as si, while the Hepburn style writes shi.","282fbe5e93f629e8"],
+    ["How do you write 「ち」 in 訓令式?","ti",["chi","ci","tchi"],"訓令式 writes ち as ti, following the same pattern as し (si).","41b52312c8ddf0ac"],
+    ["How do you write 「つ」 in 訓令式?","tu",["tsu","ts","ut"],"訓令式 writes つ as tu, while the Hepburn style writes tsu.","8650188a29b40bf8"],
+    ["How do you write 「ふ」 in 訓令式?","hu",["fu","hf","uf"],"訓令式 writes ふ as hu, while the Hepburn style writes fu.","e8f0a511b3663ab5"],
+    ["How do you write 「じ」 in 訓令式?","zi",["ji","di","zy"],"訓令式 writes じ as zi, while the Hepburn style writes ji.","4c5ae3ee282659af"],
+    ["Why do Japanese schools teach 訓令式?","Because it follows the rows of the 五十音 table.",["Because it is the same as English spelling.","Because the Hepburn style is banned in Japan.","Because it is shorter than all other systems."],"訓令式 is the romaji system taught in Japanese schools, and its spelling follows the 五十音 rows.","3dbd8b7235e7f9f1"],
+    ["How do you write 「ん」 in 訓令式?","n",["m","nn","ng"],"ん is written n, so ほん is hon. Before a vowel or y, an apostrophe is added: n'.","364acf51ff075487"],
+    ["How do you write 「おばあさん」 (grandmother) in romaji?","obaasan",["obasan","obaasn","oba-asan"],"A long あ sound is written with two a's, so おばあさん is obaasan.","cea86a12489422ab"],
+    ["How do you write 「おねえさん」 (big sister) in romaji?","oneesan",["onesan","onnesan","oneesann"],"A long え sound is written with two e's, so おねえさん is oneesan.","a973c8135e9cc63a"],
+    ["How do you write 「きって」 (postage stamp) in romaji?","kitte",["kite","kiite","kitu"],"Small っ doubles the consonant after it, so きって is kitte.","555d5efc4c7ca479"],
+    ["How do you write 「にっき」 (diary) in romaji?","nikki",["niki","nikii","nitki"],"Small っ makes the k sound double, so にっき is nikki.","e92799fd224fe80c"],
+    ["What are a, i, u, e and o called in romaji?","vowels (母音)",["consonants (子音)","long vowels","syllables"],"a, i, u, e and o are vowels, while k and s are consonants.","5831c1fa771e5151"],
+    ["In 「か」 (ka), which letter is the consonant?","k",["a","ka","o"],"か is made of the consonant k and the vowel a.","485c21207e32f528"],
+    ["How do you write 「さくら」 (cherry blossom) in romaji?","sakura",["sakora","sakula","sukura"],"さ is sa, く is ku, and ら is ra.","d7659065c2f6273f"],
+    ["How do you write 「しゃ」 in 訓令式?","sya",["sha","shya","sa"],"訓令式 writes しゃ as sya, while the Hepburn style writes sha.","dc38b66e93871fe1"],
+    ["How do you write 「ちゅう」 in 訓令式?","tyuu",["chuu","tuyu","chu"],"訓令式 writes ちゅう as tyuu, with the long u written twice.","1dc42fc7525f3b42"],
+    ["Why do signs and passports in Japan often use the Hepburn style?","Because it is closer to English pronunciation.",["Because it is shorter than 訓令式.","Because it is the only system with rules.","Because the government banned 訓令式."],"The Hepburn style was made to match English sounds, which helps visitors read Japanese words.","c601e2405f1c5774"],
+    ["How do you write 「ごはん」 (rice, meal) in romaji?","gohan",["gohann","gohaan","gohqn"],"ご is go, は is ha and ん is n, so ごはん is gohan.","365079acd8791436"],
+    ["How do you write 「ひこうき」 (airplane) in 訓令式?","hikouki",["hikoki","hikooki","hikoukii"],"In 訓令式, こう is written kou, so ひこうき is hikouki.","42e6b6924cc4c552"],
+    ["How do you write 「せんせい」 (teacher) in romaji?","sensei",["senseii","senssei","sennsei"],"せ is se, ん is n and せい is sei, so the word is sensei.","d658a016e0f25d4a"],
+    ["How do you write 「しんぶん」 (newspaper) in 訓令式?","sinbun",["shinbun","shimbun","sinbum"],"ん is written n, not m, so the word is sinbun.","5ea6f039a9df30a8"]
+  ]
+}

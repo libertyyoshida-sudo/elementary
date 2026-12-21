@@ -4,7 +4,7 @@
   "s": "japanese",
   "t": "Proverbs (kotowaza)",
   "ja": "ことわざ",
-  "status": "unreviewed",
+  "status": "beta",
   "words": [
     ["proverb","ことわざ"],
     ["meaning","意味"],
@@ -16,6 +16,20 @@
     ["「急がば回れ」 means…","The safe way can be faster in the end.",["Always run.","Turn around and go home.","Hurry up!"],"When in a hurry, take the safe road.","71cd2645cab39d88"],
     ["「ねこに小判」 means…","Giving something valuable to someone who can't use it.",["Cats love money.","Save your money.","Cats are lucky."],"A gold coin means nothing to a cat. English: pearls before swine.","b161991b8cee6b1f"],
     ["「七転び八起き」 means…","Never give up.",["Count to eight.","Sleep a lot.","Fall seven times and stay down."],"Fall down seven times, get up eight.","c714575b6920ba81"],
-    ["「花よりだんご」 means…","Choosing useful things over pretty things.",["Flowers taste good.","Dango is pretty.","Go see flowers."],"People at a flower party often care more about the food.","929648868c8c9a5b"]
+    ["「花よりだんご」 means…","Choosing useful things over pretty things.",["Flowers taste good.","Dango is pretty.","Go see flowers."],"People at a flower party often care more about the food.","929648868c8c9a5b"],
+    ["「犬も歩けば棒に当たる」 means…","Going out can bring unexpected luck or trouble.",["Dogs should never walk outside.","Stay on the path at all times.","Always carry a stick when you walk."],"If you go out and about, you may run into something good or bad by chance.","19bfa4318c2bd2da"],
+    ["「雨降って地固まる」 means…","A problem can make people closer after it is solved.",["Rain makes the ground muddy forever.","Stay inside on rainy days.","Do not go outside after it rains."],"Just as the ground becomes firm after rain, a quarrel can make relationships stronger.","2ff0d02bdfbeab88"],
+    ["「早起きは三文の徳」 means…","Getting up early brings a small benefit.",["Early risers become rich at once.","Sleeping late is always best.","Early risers must buy three things."],"三文 means a very small amount, so getting up early gives a small but real benefit.","b2046778ea9e97a1"],
+    ["「塵も積もれば山となる」 means…","Small things add up to something big.",["Dust is dangerous for people.","Mountains are made of dust.","Clean your room every day."],"Even tiny bits of dust can become a mountain when many pile up.","98c14e679d58ff6e"],
+    ["「井の中の蛙大海を知らず」 means…","A person with a narrow view does not know the wider world.",["Frogs should live in the sea.","Ponds are bigger than the ocean.","Frogs are always lucky."],"A frog living in a well only knows the well, not the ocean.","a423ae0931603218"],
+    ["「猫の手も借りたい」 means…","Being so busy that you would accept any help.",["Wanting to pet a cat.","Asking a cat for money.","Being afraid of cats."],"When you are extremely busy, you would welcome help even from a cat.","36e47685b38955d6"],
+    ["「転ばぬ先の杖」 means…","Prepare before trouble comes.",["Use a stick after you fall.","Walk slowly every day.","Never go out at night."],"A walking stick used before you fall prevents trouble, so prepare early.","f38d228831a6788a"],
+    ["「良薬は口に苦し」 means…","Good advice is often hard to hear.",["Good medicine tastes sweet.","Bitter food is always healthy.","Medicine should be taken with juice."],"Useful medicine often tastes bitter, and useful advice is often unpleasant to hear.","90d9feacb6716ecd"],
+    ["「百聞は一見にしかず」 means…","Seeing something once is better than hearing about it many times.",["Listening is always better than seeing.","Hearing a hundred stories is more important.","Count to one hundred before looking."],"Seeing with your own eyes is more convincing than hearing about it many times.","bcda55d8c94b2726"],
+    ["「仏の顔も三度まで」 means…","Even a gentle person gets angry if you go too far.",["Buddhist statues never move.","Three temples are enough.","Always visit a temple three times."],"Even a kind person may lose patience after repeated mistakes.","5377b8e74f2e743c"],
+    ["「泣きっ面に蜂」 means…","Things go from bad to worse.",["Crying makes you feel better.","Crying is the best way to make friends.","Bees make honey when people cry."],"A bee stings someone who is already crying, so one bad thing follows another.","6745e7f68c6bca74"],
+    ["「二兎を追う者は一兎をも得ず」 means…","Trying to do two things at once may leave you with neither.",["Catching two rabbits is easy.","Hunters must bring two rabbits home.","Rabbits can run very fast."],"If you chase two rabbits at once, you may catch neither.","8bb340869afb4831"],
+    ["「鬼に金棒」 means…","A strong person becomes even stronger with a helpful tool.",["Demons are afraid of gold.","Golden sticks are useless.","A demon carries a golden stick to school."],"A demon with an iron club is even stronger, so a strong person with a helpful tool becomes stronger still.","234b9c47004136f4"],
+    ["「のれんに腕押し」 means…","Trying hard but getting no response at all.",["Pushing a door with your arm works.","Curtains are very heavy.","Arms are very strong."],"Pushing against a curtain gives no resistance, so the effort has no effect.","e2f69c0950f6f6ca"]
   ]
 }

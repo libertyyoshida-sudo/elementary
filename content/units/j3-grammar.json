@@ -16,6 +16,20 @@
     ["In 「花がきれいだ。」, which part is the predicate (述語)?","きれいだ",["花が","花","が"],"The predicate tells WHAT ABOUT IT: きれいだ (is pretty).","f42b5b05730c00d8"],
     ["In 「赤い車が止まった。」, what is 「赤い」?","a modifier (修飾語)",["the subject","the predicate","a period"],"赤い (red) describes the car, so it is a modifier.","9797f22639fa3010"],
     ["Which mark ends a sentence in Japanese?","。(maru)",["、(ten)","「」(kagi)","ー"],"。 ends a sentence. 、 is like a comma.","bd81de1561dab593"],
-    ["Which marks show someone's spoken words?","「」",["。","、","（）"],"Kagi-kakko 「」 are like quotation marks.","0193d9f6bfa9e462"]
+    ["Which marks show someone's spoken words?","「」",["。","、","（）"],"Kagi-kakko 「」 are like quotation marks.","0193d9f6bfa9e462"],
+    ["In 「雨がふる。」, which part is the predicate (述語)?","ふる",["雨が","雨","。"],"ふる tells what the rain does, so it is the predicate.","75bcb795797066f2"],
+    ["In 「弟は本を読む。」, which part is the subject (主語)?","弟は",["本を","読む","本"],"弟は tells who does the action, so it is the subject.","a49aa57f7be48b72"],
+    ["In 「あの鳥は、空を飛んだ。」, which part is the subject?","あの鳥は",["空を","飛んだ","空を飛んだ"],"あの鳥は tells who did the action, so it is the subject.","0ea2ab316c0af484"],
+    ["In 「空が青い。」, which part is the predicate?","青い",["空が","空","。"],"青い tells what the sky is like, so it is the predicate.","3e2cb86c22d0609b"],
+    ["In 「ぼくは、昨日、公園で遊んだ。」, which word is the predicate?","遊んだ",["ぼくは","公園で","昨日"],"遊んだ tells what the subject did, so it is the predicate.","6af0229ca2bb674c"],
+    ["In 「ぼくは、昨日、公園で遊んだ。」, what is 「昨日」?","a modifier (修飾語)",["the subject","the predicate","the end mark"],"昨日 tells when the action happened, so it is a modifier.","e5e70e380cbca743"],
+    ["In 「大きな犬がほえた。」, what does 「大きな」 describe?","犬 (the dog)",["ほえた","ほえ","。"],"大きな describes the dog, so it modifies 犬.","ec80972ac5f08bc8"],
+    ["In 「雨が、しずかに降っている。」, what does 「しずかに」 describe?","how the rain is falling",["the sky","the subject 雨が","the end of the sentence"],"しずかに tells how the rain is falling, so it is a modifier.","38ad4ef1f8c37550"],
+    ["In 「花が咲いた。」, which part is the subject?","花が",["咲いた","咲く","。"],"花が tells what bloomed, so it is the subject.","45609f2df92a2b3b"],
+    ["In 「わたしは、毎朝、牛乳を飲みます。」, which word is the predicate?","飲みます",["わたしは","牛乳を","毎朝"],"飲みます tells what I do, so it is the predicate.","ccc56c71a8c6054f"],
+    ["How can you find the predicate in a sentence?","Find the word that tells what the subject does, is, or is like.",["Find the word that comes first in the sentence.","Find the word with を in it.","Find the longest word in the sentence."],"The predicate tells what the subject does, is, or is like.","b68652a18e208126"],
+    ["What does the subject (主語) tell us in a sentence like 「ぼくは遊んだ」?","So the reader knows who or what the sentence is about.",["Because all sentences must have three parts.","Because subjects are always written in katakana.","Because subjects make the sentence longer."],"The subject tells who or what the sentence is about.","cd5293cf091daff6"],
+    ["In 「ぼくは、あした、学校へ行く。」, which part is the subject?","ぼくは",["学校へ","行く","あした"],"ぼくは tells who will go, so it is the subject.","8120a1de4878e1f2"],
+    ["In 「母が料理を作った。」, which part is the predicate?","作った",["母が","料理を","料理"],"作った tells what the mother did, so it is the predicate.","508450a9ecb58f86"]
   ]
 }
