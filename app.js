@@ -59,10 +59,10 @@ const GEN = {
   },
   div() {
     const b = r(2, 9), q = r(1, 9);
-    if (Math.random() < .6) { const a = b * q; return Q(`What is ${a} ÷ ${b}?`, q, `${b} × ${q} = ${a}, so ${a} ÷ ${b} = ${q}.`); }
-    const rem = r(1, b - 1), a = b * q + rem, ans = `${q} remainder ${rem}`;
-    const w = [`${q + 1} remainder ${rem}`, `${q} remainder ${rem + 1}`, `${q + 2} remainder ${rem}`];
-    return { q: `What is ${a} ÷ ${b}?`, a: ans, w, x: `${b} × ${q} = ${b * q}, and ${a} − ${b * q} = ${rem}. So ${q} remainder ${rem}.` };
+    if (Math.random() < .6) { const a = b * q; return Q(`What is ${a} ÷ ${b}?`, q, `${b} × ${q} = ${a}, so ${a} ÷ ${b} = ${q}.`, "", [q + 1, q + 2, q - 1]); }
+    const d = r(3, 9), rem = r(1, d - 1), a = d * q + rem, ans = `${q} remainder ${rem}`, rem2 = rem < d - 1 ? rem + 1 : rem - 1;
+    const w = [`${q + 1} remainder ${rem}`, `${q} remainder ${rem2}`, `${q + 2} remainder ${rem}`];
+    return { q: `What is ${a} ÷ ${d}?`, a: ans, w, x: `${d} × ${q} = ${d * q}, and ${a} − ${d * q} = ${rem}. The remainder must be smaller than ${d}. So ${q} remainder ${rem}.` };
   },
   mul2() { const a = r(11, 99), b = r(2, 9); return Q(`What is ${a} × ${b}?`, a * b, `${a} × ${b} = ${a * b}`, "", [a * b + 10, a * b - 10, a * b + b]); },
   fracBasic() {
@@ -90,21 +90,21 @@ const GEN = {
   },
   angle() {
     const t = r(0, 2);
-    if (t === 0) { const a = r(20, 90), b = r(20, 160 - a); return Q(`A triangle has angles of ${a}° and ${b}°. What is the third angle?`, 180 - a - b, `The angles of a triangle add up to 180°. 180 − ${a} − ${b} = ${180 - a - b}°.`, "°", [360 - a - b]); }
+    if (t === 0) { const a = r(20, 90), b = r(20, 180 - a); return Q(`An angle of ${a}° and an angle of ${b}° are put side by side. What is the total angle?`, a + b, `Add the angles: ${a} + ${b} = ${a + b}°.`, "°", [Math.abs(a - b), 360 - a - b]); }
     if (t === 1) { const a = r(10, 170); return Q(`Two angles make a straight line. One is ${a}°. What is the other?`, 180 - a, `A straight line is 180°. 180 − ${a} = ${180 - a}°.`, "°", [360 - a, 90 - a > 0 ? 90 - a : 200 - a]); }
     return { q: "How many degrees is a right angle?", a: "90°", w: ["180°", "45°", "360°"], x: "A right angle (直角) is 90°." };
   },
   round() {
     const n = r(1000, 9999);
-    if (Math.random() < .5) { const a = Math.round(n / 100) * 100; return Q(`Round ${n} to the nearest hundred.`, a, `Look at the tens digit. ${n} → ${a}.`, "", [a + 100 * (a > n ? -1 : 1), Math.round(n / 10) * 10, Math.round(n / 1000) * 1000]); }
-    const a = Math.round(n / 1000) * 1000; return Q(`Round ${n} to the nearest thousand.`, a, `Look at the hundreds digit. ${n} → ${a}.`, "", [a + 1000 * (a > n ? -1 : 1), Math.round(n / 100) * 100]);
+    if (Math.random() < .5) { const a = Math.round(n / 100) * 100; return Q(`Round ${n} to the nearest hundred.`, a, `Look at the tens digit: 5 or more rounds up, 4 or less rounds down. ${n} → ${a}.`, "", [Math.floor(n / 100) * 100, Math.ceil(n / 100) * 100, Math.round(n / 10) * 10, Math.round(n / 1000) * 1000, a + 200, a - 200].filter(v => v !== a)); }
+    const a = Math.round(n / 1000) * 1000; return Q(`Round ${n} to the nearest thousand.`, a, `Look at the hundreds digit: 5 or more rounds up, 4 or less rounds down. ${n} → ${a}.`, "", [Math.floor(n / 1000) * 1000, Math.ceil(n / 1000) * 1000, Math.round(n / 100) * 100, Math.round(n / 10) * 10, a + 2000, a - 2000].filter(v => v !== a));
   },
   decMul() {
-    if (Math.random() < .5) { const a = r(11, 99), b = r(2, 9); return Q(`What is ${num(a / 10)} × ${b}?`, a * b / 10, `${a} × ${b} = ${a * b}, then move the decimal point 1 place: ${num(a * b / 10)}.`, "", [a * b / 100, a * b]); }
+    if (Math.random() < .5) { let a = r(11, 99); while (a % 10 === 0) a = r(11, 99); const b = r(2, 9); return Q(`What is ${num(a / 10)} × ${b}?`, a * b / 10, `${a} × ${b} = ${a * b}, then move the decimal point 1 place to the left: ${num(a * b / 10)}.`, "", [a * b / 100, a * b]); }
     const a = r(2, 9), b = r(2, 9); return Q(`What is ${num(a / 10)} × ${num(b / 10)}?`, a * b / 100, `${a} × ${b} = ${a * b}, then move the decimal point 2 places: ${num(a * b / 100)}.`, "", [a * b / 10, a * b / 1000]);
   },
   fracAdd() {
-    const d1 = pick([2, 3, 4, 5, 6]), d2 = pick([2, 3, 4, 6, 8]), n1 = r(1, d1 - 1), n2 = r(1, d2 - 1);
+    const d1 = pick([2, 3, 4, 5, 6]), d2 = pick([2, 3, 4, 6, 8].filter(v => v !== d1)), n1 = r(1, d1 - 1), n2 = r(1, d2 - 1);
     const sub = Math.random() < .4 && n1 * d2 > n2 * d1;
     const N = sub ? n1 * d2 - n2 * d1 : n1 * d2 + n2 * d1, D = d1 * d2, a = frac(N, D);
     const w = new Set([frac(sub ? n1 - n2 : n1 + n2, d1 + d2 > 0 ? d1 + d2 : 1), frac(N + 1, D), frac(N, D + d1), frac(Math.max(1, N - 1), D)]); w.delete(a);
@@ -113,13 +113,13 @@ const GEN = {
   percent() {
     const N = pick([20, 40, 50, 60, 80, 100, 200, 300, 400, 500]), p = pick([10, 20, 25, 50, 75].filter(p => N * p % 100 === 0));
     if (Math.random() < .6) return Q(`What is ${p}% of ${N}?`, N * p / 100, `${p}% = ${num(p / 100)}. ${N} × ${num(p / 100)} = ${N * p / 100}.`, "", [N * p / 10, p, N - N * p / 100]);
-    const s = N * p / 100; return Q(`A shirt costs ${N * 10} yen. It is ${p}% off. How much do you pay?`, N * 10 - s * 10, `${p}% of ${N * 10} is ${s * 10} yen. ${N * 10} − ${s * 10} = ${N * 10 - s * 10} yen.`, " yen", [s * 10, N * 10 + s * 10]);
+    const price = N * (N < 100 ? 50 : 10), s = price * p / 100; return Q(`A shirt costs ${price} yen. It is ${p}% off. How much do you pay?`, price - s, `${p}% of ${price} is ${s} yen. ${price} − ${s} = ${price - s} yen.`, " yen", [s, price + s, price - 2 * s, price / 2]);
   },
   areaTri() {
     const t = r(0, 2), b = r(2, 15) * 2, h = r(2, 14);
     if (t === 0) return Q(`A triangle has a base of ${b} cm and a height of ${h} cm. What is its area?`, b * h / 2, `Base × height ÷ 2 = ${b} × ${h} ÷ 2 = ${b * h / 2} cm².`, " cm²", [b * h]);
     if (t === 1) return Q(`A parallelogram has a base of ${b} cm and a height of ${h} cm. What is its area?`, b * h, `Base × height = ${b} × ${h} = ${b * h} cm².`, " cm²", [b * h / 2]);
-    const top = r(2, 10); return Q(`A trapezoid has a top of ${top} cm, a bottom of ${b} cm and a height of ${h} cm. What is its area?`, (top + b) * h / 2, `(Top + bottom) × height ÷ 2 = (${top} + ${b}) × ${h} ÷ 2 = ${(top + b) * h / 2} cm².`, " cm²", [(top + b) * h]);
+    const top = r(2, Math.min(10, b - 2)), hh = top % 2 ? (h % 2 ? h + 1 : h) : h; return Q(`A trapezoid has a top of ${top} cm, a bottom of ${b} cm and a height of ${hh} cm. What is its area?`, (top + b) * hh / 2, `(Top + bottom) × height ÷ 2 = (${top} + ${b}) × ${hh} ÷ 2 = ${(top + b) * hh / 2} cm².`, " cm²", [(top + b) * hh]);
   },
   average() {
     const n = r(3, 5), avg = r(9, 20), xs = Array.from({ length: n - 1 }, () => avg + r(-2, 2)); xs.push(avg * n - xs.reduce((a, b) => a + b, 0));
@@ -132,8 +132,8 @@ const GEN = {
     return { q: `What is ${a}/${b} ÷ ${c}/${d}?`, a: ans, w: [...w].slice(0, 3).concat(["2"]).filter(s => s !== ans).slice(0, 3), x: `Flip the second fraction and multiply: ${a}/${b} × ${d}/${c} = ${a * d}/${b * c}${ans !== `${a * d}/${b * c}` ? ` = ${ans}` : ""}.` };
   },
   ratio() {
-    const a = r(1, 9), b = r(1, 9), k = r(2, 8);
-    if (a !== b && Math.random() < .5) { const g = gcd(a, b), A = a / g, B = b / g, ans = `${A}:${B}`; const w = new Set([`${B}:${A}`, `${A + 1}:${B}`, `${A * k}:${B}`]); w.delete(ans); while (w.size < 3) w.add(`${A}:${B + w.size + 1}`); return { q: `Simplify the ratio ${A * k}:${B * k}.`, a: ans, w: [...w].slice(0, 3), x: `Divide both by ${k}: ${A * k}:${B * k} = ${ans}.` }; }
+    const a = r(1, 9), k = r(2, 8); let b = r(1, 9); while (b === a) b = r(1, 9);
+    if (Math.random() < .5) { const g = gcd(a, b), A = a / g, B = b / g, ans = `${A}:${B}`; const w = new Set([`${B}:${A}`, `${A + 1}:${B}`, `${A * k}:${B}`]); w.delete(ans); while (w.size < 3) w.add(`${A}:${B + w.size + 1}`); return { q: `Simplify the ratio ${A * k}:${B * k}.`, a: ans, w: [...w].slice(0, 3), x: `Divide both by ${k}: ${A * k}:${B * k} = ${ans}.` }; }
     return Q(`${a}:${b} = ${a * k}:?`, b * k, `${a} × ${k} = ${a * k}, so ${b} × ${k} = ${b * k}.`, "", [b + k, a * k]);
   },
   circle() {
@@ -145,7 +145,7 @@ const GEN = {
     const k = r(0, 2), t = r(2, 5), s = pick(k === 0 ? [40, 50, 60, 80] : k === 1 ? [60, 80, 100] : [4, 5]), d = s * t;
     if (k === 0) return Q(`A car goes ${s} km per hour for ${t} hours. How far does it go?`, d, `Distance = speed × time = ${s} × ${t} = ${d} km.`, " km", [s + t]);
     if (k === 1) return Q(`A train goes ${d} km in ${t} hours. What is its speed per hour?`, s, `Speed = distance ÷ time = ${d} ÷ ${t} = ${s} km per hour.`, " km/h", [s + t]);
-    return Q(`You walk ${d} km at ${s} km per hour. How many hours does it take?`, t, `Time = distance ÷ speed = ${d} ÷ ${s} = ${t} hours.`, " hours", [t + 1]);
+    { const o = Q(`You walk ${d} km at ${s} km per hour. How many hours does it take?`, t, `Time = distance ÷ speed = ${d} ÷ ${s} = ${t} hours.`, " hours", [t + 1, t + 2, t * 2]); return { ...o, w: o.w.map(v => v.replace(/^1 hours$/, "1 hour")) }; }
   },
   volume() {
     if (Math.random() < .3) { const a = r(2, 10); return Q(`A cube has edges of ${a} cm. What is its volume?`, a ** 3, `${a} × ${a} × ${a} = ${a ** 3} cm³.`, " cm³", [a * a, a * 12]); }
