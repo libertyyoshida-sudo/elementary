@@ -1,0 +1,19 @@
+{
+  "id": "m3-weight",
+  "g": 3,
+  "s": "math",
+  "t": "Weight: g, kg and t",
+  "ja": "重さ（g・kg・t）",
+  "status": "beta",
+  "gen": "weightUnits",
+  "words": [
+    ["gram (g)","グラム"],
+    ["kilogram (kg)","キログラム"],
+    ["ton (t)","トン"],
+    ["weight","重さ"],
+    ["scale","はかり"],
+    ["convert","単位をかえる"],
+    ["1 kg = 1000 g","1kg=1000g"],
+    ["heavy","重い"]
+  ]
+}

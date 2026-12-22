@@ -1,0 +1,42 @@
+{
+  "id": "m3-tri",
+  "g": 3,
+  "s": "math",
+  "t": "Isosceles and equilateral triangles",
+  "ja": "二等辺三角形・正三角形",
+  "status": "beta",
+  "words": [
+    ["isosceles triangle","二等辺三角形"],
+    ["equilateral triangle","正三角形"],
+    ["side","辺"],
+    ["corner (vertex)","頂点"],
+    ["base","底辺"],
+    ["equal","等しい"],
+    ["perimeter","まわりの長さ"],
+    ["compass","コンパス"]
+  ],
+  "qs": [
+    ["Triangle ABC has AB = 5 cm, BC = 5 cm, and CA = 3 cm. What kind of triangle is it?","An isosceles triangle",["An equilateral triangle","A triangle with no equal sides","A rectangle"],"Two sides (AB and BC) are equal, so it is an isosceles triangle.","a061f9fb4bd41c91"],
+    ["Which triangle has all three sides the same length?","An equilateral triangle",["An isosceles triangle","A triangle with no equal sides","A rectangle"],"A triangle whose three sides are equal is called an equilateral triangle.","3ee2933bc561e9ca"],
+    ["Each side of an equilateral triangle is 4 cm. What is its perimeter?","12 cm",["8 cm","16 cm","4 cm"],"Add the three sides: 4 + 4 + 4 = 12 cm.","025e058730a0458c"],
+    ["An isosceles triangle has two sides of 6 cm and one side of 4 cm. What is its perimeter?","16 cm",["14 cm","12 cm","18 cm"],"6 + 6 + 4 = 16 cm, so the perimeter is 16 cm.","1637727964397588"],
+    ["An isosceles triangle has sides of 5 cm, 5 cm, and 8 cm. What is its perimeter?","18 cm",["15 cm","13 cm","20 cm"],"5 + 5 + 8 = 18 cm.","08d835bf9147cda9"],
+    ["Each side of an equilateral triangle is 7 cm. What is its perimeter?","21 cm",["14 cm","7 cm","28 cm"],"Three equal sides of 7 cm make 7 + 7 + 7 = 21 cm.","8d149c3dbf11538d"],
+    ["An equilateral triangle has a perimeter of 15 cm. How long is each side?","5 cm",["3 cm","15 cm","10 cm"],"All three sides are equal, so 15 divided by 3 is 5, and each side is 5 cm.","67ce2f81e50545fa"],
+    ["An isosceles triangle has a perimeter of 20 cm, and each of its two equal sides is 7 cm. How long is the third side?","6 cm",["13 cm","7 cm","8 cm"],"Subtract the two 7 cm sides from 20 cm: 20 - 14 = 6 cm.","853746fbc9a692c0"],
+    ["Triangle ABC is isosceles with AB = BC = 9 cm and CA = 2 cm. What is its perimeter?","20 cm",["18 cm","11 cm","22 cm"],"9 + 9 + 2 = 20 cm.","e892301bd7669322"],
+    ["A triangular sign has all three sides 40 cm long. What is the total length of its edges?","120 cm",["80 cm","100 cm","40 cm"],"Add all three sides: 40 + 40 + 40 = 120 cm.","64c6635ff0be8bf4"],
+    ["In an isosceles triangle, which angles are always equal?","The two angles at the ends of the base",["All three angles","The top angle and one bottom angle","Only the angle between the two equal sides"],"If you fold the triangle so the two equal sides lie on top of each other, the two base angles match.","d93228c16ed8db25"],
+    ["Why are the two base angles of an isosceles triangle equal?","Because folding so the equal sides meet makes the base angles match.",["Because all three sides are the same length.","Because the angles always add up to 90 degrees.","Because the base is always the longest side."],"Folding so the two equal sides lie on top of each other puts the two base angles exactly on top of each other.","fa2160e93545536a"],
+    ["How can you tell whether a triangle is isosceles, using a ruler?","Measure all three sides and check whether two of them are equal.",["Measure only the longest side.","Count the corners and the sides.","Measure the perimeter and divide it by 3."],"Measuring all three sides shows whether two of them have the same length.","b955c8e38becf0d3"],
+    ["How do you draw an equilateral triangle with a compass?","Draw equal arcs from both ends of a line, then join the point where they cross.",["Draw three circles with the same center.","Draw a square and cut off one corner.","Draw three lines that all meet at one point."],"Because every arc uses the same compass width, all three sides come out equal.","71c84840bdfaf5e9"],
+    ["In an equilateral triangle, what can you say about its three angles?","They are all equal.",["They are all different.","Only one of them is equal to another.","One of them is always a right angle."],"Equal sides go with equal angles, so all three angles of an equilateral triangle are equal.","78975a2185c93c6b"],
+    ["Is this statement true? 'Every triangle with two equal sides is an equilateral triangle.'","No, a triangle with exactly two equal sides is only an isosceles triangle.",["Yes, two equal sides always make three equal sides.","Yes, because all triangles have equal sides.","Yes, because isosceles and equilateral triangles are the same."],"An equilateral triangle needs all three sides equal, but an isosceles triangle may have only two equal sides.","47b1abb13c87c8fd"],
+    ["How many sides of an equilateral triangle are the same length?","3",["2","1","6"],"All three sides of an equilateral triangle are equal.","473c41ec1c55583a"],
+    ["In an isosceles triangle, what is the name of the side that is not one of the two equal sides?","The base",["The vertex","The angle","The perimeter"],"The base is the side that is not one of the two equal sides.","56bdead676e62c38"],
+    ["An isosceles triangle has a base of 10 cm and two equal sides of 13 cm. What is its perimeter?","36 cm",["23 cm","26 cm","49 cm"],"13 + 13 + 10 = 36 cm.","7aed59a3172c8dd6"],
+    ["An isosceles triangle has two equal sides of 4 cm and a perimeter of 10 cm. How long is the base?","2 cm",["6 cm","4 cm","3 cm"],"10 - 4 - 4 = 2 cm, so the base is 2 cm.","5aaec53175c70135"],
+    ["Triangle A has sides 5 cm, 5 cm, and 5 cm. Triangle B has sides 5 cm, 5 cm, and 8 cm. Which one is an equilateral triangle?","Triangle A",["Triangle B","Both of them","Neither of them"],"Triangle A has three equal sides, so it is an equilateral triangle.","4988ac32d0db7b6c"],
+    ["What is the perimeter of an equilateral triangle with sides of 12 cm?","36 cm",["24 cm","12 cm","48 cm"],"12 + 12 + 12 = 36 cm.","ad3fc5b83ce9f14b"]
+  ]
+}

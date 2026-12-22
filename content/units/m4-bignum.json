@@ -1,0 +1,19 @@
+{
+  "id": "m4-bignum",
+  "g": 4,
+  "s": "math",
+  "t": "Large numbers (hundred-millions and trillions)",
+  "ja": "大きな数（億・兆）",
+  "status": "beta",
+  "gen": "bignumOku",
+  "words": [
+    ["hundred million","億"],
+    ["trillion","兆"],
+    ["ten thousand","万"],
+    ["place value","位取り"],
+    ["digit","けた"],
+    ["group of four digits","4けたごとの区切り"],
+    ["write in digits","数字で書く"],
+    ["compare","くらべる"]
+  ]
+}

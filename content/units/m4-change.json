@@ -1,0 +1,19 @@
+{
+  "id": "m4-change",
+  "g": 4,
+  "s": "math",
+  "t": "How things change together",
+  "ja": "変わり方",
+  "status": "beta",
+  "gen": "change",
+  "words": [
+    ["variable","変わる量"],
+    ["table","表"],
+    ["rule","きまり"],
+    ["x","x（エックス）"],
+    ["y","y（ワイ）"],
+    ["increase","ふえる"],
+    ["pattern","パターン"],
+    ["formula","式"]
+  ]
+}

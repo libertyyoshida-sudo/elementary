@@ -1,0 +1,19 @@
+{
+  "id": "m2-capacity",
+  "g": 2,
+  "s": "math",
+  "t": "Capacity: L, dL and mL",
+  "ja": "かさ（L・dL・mL）",
+  "status": "beta",
+  "gen": "capacity",
+  "words": [
+    ["liter (L)","リットル"],
+    ["deciliter (dL)","デシリットル"],
+    ["milliliter (mL)","ミリリットル"],
+    ["capacity","かさ"],
+    ["measuring cup","計量カップ"],
+    ["container","入れもの"],
+    ["convert","単位をかえる"],
+    ["how much","どれだけ"]
+  ]
+}

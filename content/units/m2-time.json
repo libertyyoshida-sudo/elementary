@@ -1,0 +1,19 @@
+{
+  "id": "m2-time",
+  "g": 2,
+  "s": "math",
+  "t": "Time and duration",
+  "ja": "時こくと時間",
+  "status": "beta",
+  "gen": "timeUnits",
+  "words": [
+    ["hour","時間"],
+    ["minute","分"],
+    ["day","日"],
+    ["o'clock","時"],
+    ["morning","午前"],
+    ["afternoon","午後"],
+    ["start time","はじまりの時こく"],
+    ["duration","かかる時間"]
+  ]
+}

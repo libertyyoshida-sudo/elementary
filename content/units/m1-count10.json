@@ -1,0 +1,19 @@
+{
+  "id": "m1-count10",
+  "g": 1,
+  "s": "math",
+  "t": "Numbers up to 10",
+  "ja": "10までの数",
+  "status": "beta",
+  "gen": "count10",
+  "words": [
+    ["number","数"],
+    ["count","数える"],
+    ["after","後ろ・次"],
+    ["before","前"],
+    ["bigger","大きい"],
+    ["smaller","小さい"],
+    ["zero","ゼロ"],
+    ["ten","十"]
+  ]
+}

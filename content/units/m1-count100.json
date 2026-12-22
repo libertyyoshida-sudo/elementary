@@ -1,0 +1,19 @@
+{
+  "id": "m1-count100",
+  "g": 1,
+  "s": "math",
+  "t": "Numbers up to 100",
+  "ja": "100までの数",
+  "status": "beta",
+  "gen": "count100",
+  "words": [
+    ["tens","十の位"],
+    ["ones","一の位"],
+    ["ten more","10多い"],
+    ["one less","1少ない"],
+    ["bigger","大きい"],
+    ["smaller","小さい"],
+    ["hundred","百"],
+    ["digit","けた"]
+  ]
+}

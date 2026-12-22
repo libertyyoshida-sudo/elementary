@@ -1,0 +1,19 @@
+{
+  "id": "m5-anglesum",
+  "g": 5,
+  "s": "math",
+  "t": "Angle sums of triangles and polygons",
+  "ja": "三角形・四角形の角",
+  "status": "beta",
+  "gen": "angleSum",
+  "words": [
+    ["interior angle","内角"],
+    ["sum of angles","角の和"],
+    ["triangle","三角形"],
+    ["quadrilateral","四角形"],
+    ["polygon","多角形"],
+    ["pentagon","五角形"],
+    ["hexagon","六角形"],
+    ["degree","度"]
+  ]
+}

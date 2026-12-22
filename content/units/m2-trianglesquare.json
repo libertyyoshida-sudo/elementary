@@ -1,0 +1,42 @@
+{
+  "id": "m2-trianglesquare",
+  "g": 2,
+  "s": "math",
+  "t": "Triangles and quadrilaterals",
+  "ja": "三角形と四角形",
+  "status": "beta",
+  "words": [
+    ["triangle","三角形"],
+    ["quadrilateral","四角形"],
+    ["rectangle","長方形"],
+    ["square","正方形"],
+    ["right angle","直角"],
+    ["right triangle","直角三角形"],
+    ["side","辺"],
+    ["vertex (corner)","頂点（かど）"],
+    ["straight line","直線"],
+    ["fold","折る"]
+  ],
+  "qs": [
+    ["How many corners (vertices) does a quadrilateral have?","4",["3","5","6"],"A quadrilateral has 4 straight sides and 4 corners.","5cc492c6e1390a24"],
+    ["How many corners does a quadrilateral have?","4",["3","5","6"],"A quadrilateral is a shape with 4 straight sides and 4 corners.","448b8ff8733caa1a"],
+    ["How many right angles does a rectangle have?","4",["2","3","5"],"All 4 corners of a rectangle are right angles.","9655f6c21ae51365"],
+    ["Which sides of a rectangle are always the same length?","The sides across from each other",["Only the two short sides","All four sides are always equal","The top side and the left side"],"In a rectangle, each pair of opposite sides has the same length.","331db86759e5b351"],
+    ["Which shape is a rectangle whose 4 sides are all the same length?","A square",["A right triangle","A triangle","A circle"],"A square has 4 equal sides and 4 right angles.","5c674171f5dadf05"],
+    ["What do we call a shape with 3 sides and one right angle?","A right triangle",["A square","A rectangle","A quadrilateral"],"A triangle with one right angle is called a right triangle.","070aa10f31239d5c"],
+    ["You cut a rectangle with one straight line from one corner to the opposite corner. How many triangles do you get?","2",["1","3","4"],"One straight cut from corner to opposite corner makes 2 triangles.","2e88c593e479bdad"],
+    ["What do we call the corners of a shape?","Vertices",["Edges","Faces","Sides"],"The corners of a shape are called vertices, and one corner is a vertex.","914c11d2ccbed652"],
+    ["How do you know a shape is a triangle?","It has 3 straight sides and 3 corners.",["It has 4 corners","It has one curved side","It has 3 sides, and they can curve"],"A triangle is a closed shape made of 3 straight sides.","9528b02acecdeba0"],
+    ["Why is a rectangle called a quadrilateral?","Because it has 4 straight sides and 4 corners.",["Because it has 4 round corners","Because it has 2 sides only","Because it has 3 corners"],"A quadrilateral is any closed shape with 4 straight sides, so a rectangle is one.","4c31265de31fb03d"],
+    ["How can you check whether a corner is a right angle?","Fit the corner of a folded paper into it and see if it matches exactly.",["Look at the color of the corner","Measure only the longest side","Count the sides of the shape"],"A right angle matches the corner of a folded sheet of paper exactly.","330fd354636fc975"],
+    ["How can you make a right angle with a sheet of paper?","Fold it in half, then fold it again so the folded edge lies exactly on itself.",["Fold it in half once and stop","Tear one corner off at random","Fold it into a sharp point"],"Folding so that the edges match makes a corner that is a right angle.","1ac08282e3abfdbf"],
+    ["How many more sides does a rectangle have than a triangle?","1",["3","2","4"],"A rectangle has 4 sides and a triangle has 3, so the difference is 1.","96c0292be20b21cb"],
+    ["A shape has 4 right angles and opposite sides that are equal, but its sides are not all the same length. What is it?","A rectangle",["A square","A triangle","A circle"],"A shape with 4 right angles and unequal sides is a rectangle, not a square.","8be64476d7297010"],
+    ["What do we call each straight line that forms the edge of a shape?","A side",["A vertex","A face","A curve"],"Each straight edge of a flat shape is called a side.","267d29adbf8f58ba"],
+    ["How do you check that a shape is a square?","Check that all 4 sides are equal and all 4 corners are right angles.",["Check that it has 4 sides only","Check that its corners are round","Check that only one side is long"],"A square needs both equal sides and right angles.","ac631144622afd8f"],
+    ["Can a shape with 3 straight sides be a rectangle?","No, a rectangle has 4 sides.",["Yes, if all its sides are equal","Yes, if it has round corners","Yes, because rectangles and triangles are the same"],"A rectangle always has 4 sides, so a 3-sided shape cannot be one.","f7cb4385081c5590"],
+    ["A rectangle is 6 cm long and 4 cm wide. How many of its sides are 6 cm long?","2",["4","1","3"],"A rectangle has two sides that are 6 cm and two sides that are 4 cm.","c9bbcd88a76ab7ef"],
+    ["A square is 5 cm on each side. How many of its sides are 5 cm long?","4",["2","3","1"],"All 4 sides of a square are the same length, so all 4 are 5 cm.","6c7adc5254bbd69c"],
+    ["Which pair of shapes are both quadrilaterals?","A square and a rectangle",["A triangle and a square","A circle and a rectangle","A right triangle and a rectangle"],"Both a square and a rectangle have 4 sides and 4 corners.","5ca7506f93b420fa"]
+  ]
+}
