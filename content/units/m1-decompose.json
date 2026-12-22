@@ -1,0 +1,19 @@
+{
+  "id": "m1-decompose",
+  "g": 1,
+  "s": "math",
+  "t": "Making numbers (decomposing)",
+  "ja": "いくつといくつ",
+  "status": "beta",
+  "gen": "decompose",
+  "words": [
+    ["make 10","10をつくる"],
+    ["and (plus)","と・たす"],
+    ["left","のこり"],
+    ["give away","あげる"],
+    ["whole","ぜんぶ"],
+    ["part","ぶぶん"],
+    ["same","おなじ"],
+    ["how many","いくつ"]
+  ]
+}

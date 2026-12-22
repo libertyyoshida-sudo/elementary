@@ -1,0 +1,19 @@
+{
+  "id": "m3-bignum",
+  "g": 3,
+  "s": "math",
+  "t": "Large numbers (ten-thousands)",
+  "ja": "大きな数（万）",
+  "status": "beta",
+  "gen": "bignumMan",
+  "words": [
+    ["ten thousand","万"],
+    ["place value","位取り"],
+    ["digit","けた"],
+    ["ten times","10倍"],
+    ["compare","くらべる"],
+    ["number line","数直線"],
+    ["comma","カンマ"],
+    ["thousand","千"]
+  ]
+}

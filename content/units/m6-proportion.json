@@ -1,0 +1,19 @@
+{
+  "id": "m6-proportion",
+  "g": 6,
+  "s": "math",
+  "t": "Proportion and inverse proportion",
+  "ja": "比例と反比例",
+  "status": "beta",
+  "gen": "proportion",
+  "words": [
+    ["proportion","比例"],
+    ["inverse proportion","反比例"],
+    ["variable","変わる量"],
+    ["constant","決まった数"],
+    ["table","表"],
+    ["graph","グラフ"],
+    ["rule","きまり"],
+    ["multiply","かける"]
+  ]
+}

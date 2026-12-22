@@ -1,0 +1,19 @@
+{
+  "id": "m3-km",
+  "g": 3,
+  "s": "math",
+  "t": "Length: kilometers",
+  "ja": "長さ（km）",
+  "status": "beta",
+  "gen": "kmUnits",
+  "words": [
+    ["kilometer (km)","キロメートル"],
+    ["meter (m)","メートル"],
+    ["distance","きょり"],
+    ["road distance","道のり"],
+    ["convert","単位をかえる"],
+    ["1 km = 1000 m","1km=1000m"],
+    ["straight distance","直線きょり"],
+    ["long distance","長いきょり"]
+  ]
+}

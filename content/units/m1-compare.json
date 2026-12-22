@@ -1,0 +1,43 @@
+{
+  "id": "m1-compare",
+  "g": 1,
+  "s": "math",
+  "t": "Comparing length and capacity",
+  "ja": "長さ・広さ・かさのくらべ方",
+  "status": "beta",
+  "words": [
+    ["length","ながさ"],
+    ["longer","もっと長い"],
+    ["shorter","もっと短い"],
+    ["wider","もっとはばが広い"],
+    ["capacity","かさ（入る量）"],
+    ["holds more","たくさん入る"],
+    ["side by side","横にならべる"],
+    ["indirect comparison","間接くらべ（ほかのものを使う）"],
+    ["unit","単位（はかるときの大きさ）"],
+    ["paper clip","クリップ"]
+  ],
+  "qs": [
+    ["Two pencils start at the same end. Pencil A reaches farther than Pencil B. Which pencil is longer?","Pencil A",["Pencil B","They are the same length","They cannot be compared"],"When two things start at the same end, the one that reaches farther is longer.","5d9a541bfb57752a"],
+    ["Ken's rope is 3 paper clips long. Mio's rope is 5 paper clips long. Both used the same paper clips. Whose rope is longer?","Mio's rope",["Ken's rope","They are the same length","Ken's rope, because 3 is bigger"],"Both ropes use the same unit, so 5 clips is more than 3 clips and Mio's rope is longer.","350e4d35f2485f45"],
+    ["Why do we measure both things with the same kind of unit, such as paper clips?","So the numbers can be compared fairly.",["So the answer is always a bigger number","Because paper clips are longer than rulers","So we do not need to count at all"],"The same unit makes each count mean the same length, so the numbers can be compared.","3971316abe44298f"],
+    ["A red ribbon is 4 paper clips long and a blue ribbon is 6 paper clips long. Which ribbon is shorter?","The red ribbon",["The blue ribbon","They are the same length","The blue ribbon, because 6 is shorter"],"Four paper clips is less than six paper clips, so the red ribbon is shorter.","a1615ab9c5e38149"],
+    ["Ken says his desk is 9 paper clips long. Mio says her desk is 9 paper clips long, but she used bigger paper clips. Why can't we compare their numbers directly?","Because the paper clips are different sizes",["Because the desks have different colors","Because 9 is a small number","Because one desk is always longer"],"Each paper clip has a different length, so 9 of each does not give the same length.","786baa55c0abba31"],
+    ["A pencil is 5 paper clips long. A crayon is 3 paper clips long. How many paper clips longer is the pencil?","2",["3","8","1"],"Five minus three is two, so the pencil is 2 paper clips longer.","e297adea99ce264e"],
+    ["A ribbon is 8 paper clips long and a string is 5 paper clips long. How many paper clips longer is the ribbon than the string?","3",["5","13","4"],"Eight minus five is three, so the ribbon is 3 paper clips longer.","2cf3c7f935becc72"],
+    ["Two strips of paper are 5 blocks wide and 3 blocks wide. Which strip is wider?","The 5-block strip",["The 3-block strip","They are the same width","We cannot compare width with blocks"],"A strip that covers 5 blocks across is wider than one that covers 3 blocks.","b77c736c9eca9bf4"],
+    ["A snake is 7 blocks long. A worm is 4 blocks long. Which one is shorter?","The worm",["The snake","They are the same length","The snake, because 7 is smaller"],"The worm uses fewer blocks, so it is the shorter one.","6cef450367275ac6"],
+    ["Box A holds 10 marbles. Box B holds 6 marbles. Which box holds more marbles?","Box A",["Box B","They hold the same","Box B, because its marbles are bigger"],"Box A holds more because 10 is more than 6.","dac4d904c8610ad6"],
+    ["A small box holds 4 cups of rice. A large box holds 9 cups of rice. How many more cups does the large box hold?","5",["4","13","9"],"Nine minus four is five, so the large box holds 5 more cups.","401356d9907d25ac"],
+    ["Mio pours all the water from a tall, thin glass that is full into a short, wide bowl. The water fills the bowl exactly to the top with none left over. Which holds more?","They hold the same amount",["The tall thin glass","The short wide bowl","The glass, because it is taller"],"When the water fills both containers exactly, they hold the same amount.","878f3defdc1c4200"],
+    ["How can you find out which of two cups holds more water?","Pour one into the other and see if it overflows or fills it exactly.",["Look at which cup is taller","Guess by looking at which one seems bigger","Count the lines painted on each cup"],"Pouring one into the other shows directly whether one holds more, less, or the same.","2b8e01a090dc7ea7"],
+    ["How do you compare two ribbons directly?","Put them side by side with one end together and see which one reaches farther.",["Measure each with a different kind of unit and compare","Read the number printed on each ribbon","Pick the one that is thicker"],"Lining up one end shows directly which one is longer.","bba7dd5eb6d4d294"],
+    ["Why is it helpful to line up two ribbons at the same end?","So you can see clearly which one is longer.",["So the ribbons become the same length","So you can count the colors on them","Because ribbons always stretch when lined up"],"Lining up one end lets your eyes compare the far ends directly.","7a2410565bb87532"],
+    ["A table is too big to carry past a door. How can you find out indirectly whether the table is longer than the door?","Mark the table's length on a string and compare it with the door.",["Carry the table outside to measure it","Guess by looking at how the table is painted","Compare their colors and weights"],"A string lets you compare two things that cannot be placed side by side.","071f46c3ca1c89fb"],
+    ["Which English word is the comparison form of 'long' when you compare two things?","longer",["longest","length","long"],"Use longer to compare two things, and longest when comparing three or more.","a91916f4caf74496"],
+    ["Which English word is the comparison form of 'short' when you compare two things?","shorter",["shortest","smaller","short"],"Use shorter to compare two things, and shortest when comparing three or more.","ce432b2686ea986e"],
+    ["Ana's shelf is 6 paper clips wide. Ben's shelf is also 6 of the same paper clips wide. Which shelf is wider?","Neither; they are the same width",["Ana's shelf","Ben's shelf","Ben's shelf, because it is taller"],"If both are measured with the same unit and the counts match, the widths are the same.","6139cf2d06f4a9a6"],
+    ["Why do we need a unit when we measure length?","So everyone counts the same size each time.",["Because numbers only work with units","So that things get longer when we count","Because units make objects heavier"],"A unit gives everyone the same size to count with, so measurements match.","cc5b456f6a4996cf"],
+    ["Which holds more: a bucket that fills 5 cups, or a bottle that fills 2 cups?","The bucket",["The bottle","They hold the same","The bottle, because it is taller"],"Five cups is more than two cups, so the bucket holds more.","ced6e392f290c112"]
+  ]
+}

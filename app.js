@@ -195,6 +195,118 @@ const GEN = {
     if (t === 0) { const m = r(2, 9), area = r(4, 12) * m; return Q(`${area} people are in a room of ${area / m} m². How many people per m²?`, m, `${area} ÷ ${area / m} = ${m} people per m².`, " people", [area - area / m, area / m]); }
     const km = r(2, 9) * 10, L = r(2, 9), a = km * L; return Q(`A car goes ${a} km using ${L} L of gasoline. How many km per L?`, km, `${a} ÷ ${L} = ${km} km per L.`, " km", [L, a - L]);
   },
+  count10() {
+    const t = r(0, 2);
+    if (t === 0) { const n = r(1, 9); return Q(`What number comes right after ${n}?`, n + 1, `Counting up: ${n}, ${n + 1}. So ${n + 1} comes right after ${n}.`, "", [n - 1, n + 2, n]); }
+    if (t === 1) { const n = r(2, 10); return Q(`What number comes right before ${n}?`, n - 1, `Counting down: ${n}, ${n - 1}. So ${n - 1} comes right before ${n}.`, "", [n + 1, n - 2, n]); }
+    const a = r(1, 10); let b = r(1, 10); while (b === a) b = r(1, 10);
+    return Q(`Which number is bigger, ${a} or ${b}?`, Math.max(a, b), `${Math.max(a, b)} comes later when we count, so it is bigger than ${Math.min(a, b)}.`, "", [Math.min(a, b), Math.max(a, b) + 1, Math.min(a, b) - 1]);
+  },
+  decompose() {
+    const t = r(0, 1), n = r(5, 10), a = r(1, n - 1), b = n - a;
+    if (t === 0) return Q(`${n} is ${a} and what?`, b, `${a} + ${b} = ${n}, so ${n} is ${a} and ${b}.`, "", [a, b + 1, b - 1]);
+    return Q(`You have ${n} apples. You give ${a} away. How many are left?`, b, `${n} − ${a} = ${b}. Also, ${n} is ${a} and ${b}.`, "", [b + 1, b - 1, n]);
+  },
+  count100() {
+    const t = r(0, 3), pl = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+    if (t === 0) { const n = r(10, 89); return Q(`What is 10 more than ${n}?`, n + 10, `Adding 10 raises the tens digit by 1: ${n} + 10 = ${n + 10}.`, "", [n + 1, n + 100, n - 10]); }
+    if (t === 1) { const T = r(1, 8), O = r(1, 9); const n = T * 10 + O, a = `${pl(T, "ten")} and ${pl(O, "one")}`; const w = [`${pl(O, "ten")} and ${pl(T, "one")}`, `${pl(T + 1, "ten")} and ${pl(O, "one")}`, `${pl(T, "ten")} and ${pl(O + 1, "one")}`, `${pl(T + 2, "ten")} and ${pl(O, "one")}`].filter(s => s !== a).slice(0, 3); return { q: `${n} is made of how many tens and ones?`, a, w, x: `${n}: the tens digit is ${T} and the ones digit is ${O}, so ${a}.` }; }
+    if (t === 2) { const n = r(11, 99); return Q(`What is 1 less than ${n}?`, n - 1, `Counting back by 1: ${n} → ${n - 1}.`, "", [n + 1, n - 10, n - 2]); }
+    const a = r(10, 99); let b = r(10, 99); while (b === a || Math.floor(a / 10) === Math.floor(b / 10)) b = r(10, 99);
+    return Q(`Which number is bigger, ${a} or ${b}?`, Math.max(a, b), `Compare the tens first. ${Math.max(a, b)} has more tens, so it is bigger.`, "", [Math.min(a, b), Math.max(a, b) + 10, Math.min(a, b) + 1]);
+  },
+  count1000() {
+    const t = r(0, 3), pl = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+    if (t === 0) { const n = r(100, 899); return Q(`What is 100 more than ${n}?`, n + 100, `Adding 100 raises the hundreds digit by 1: ${n} + 100 = ${n + 100}.`, "", [n + 10, n + 1000, n - 100]); }
+    if (t === 1) { let H, T, O; do { H = r(1, 8); T = r(1, 8); O = r(1, 8); } while (H === T || T === O || H === O); const n = H * 100 + T * 10 + O; const f = (h, t2, o) => `${pl(h, "hundred")}, ${pl(t2, "ten")}, ${pl(o, "one")}`; const a = f(H, T, O); return { q: `${n} is made of how many hundreds, tens and ones?`, a, w: [f(T, H, O), f(H, O, T), f(H + 1, T, O)], x: `${n}: hundreds digit ${H}, tens digit ${T}, ones digit ${O}.` }; }
+    if (t === 2) { const n = r(1, 9) * 100 + r(1, 9) * 10 + r(1, 9); return Q(`What is 10 less than ${n}?`, n - 10, `Taking away 10 lowers the tens digit by 1: ${n} − 10 = ${n - 10}.`, "", [n - 1, n - 100, n + 10]); }
+    const a = r(101, 999); let b = r(101, 999); while (b === a || Math.floor(a / 100) === Math.floor(b / 100)) b = r(101, 999);
+    return Q(`Which number is bigger, ${a} or ${b}?`, Math.max(a, b), `Compare the hundreds first. ${Math.max(a, b)} has more hundreds, so it is bigger.`, "", [Math.min(a, b), Math.max(a, b) + 100, Math.min(a, b) + 10]);
+  },
+  count10000() {
+    const t = r(0, 3), cm = n => n.toLocaleString("en-US");
+    if (t === 0) { const n = r(1000, 8999); return { q: `What is 1,000 more than ${cm(n)}?`, a: cm(n + 1000), w: [cm(n + 100), cm(n + 10000), cm(n - 1000)], x: `Adding 1,000 raises the thousands digit by 1: ${cm(n)} + 1,000 = ${cm(n + 1000)}.` }; }
+    if (t === 1) { const n = r(1000, 9999), th = Math.floor(n / 1000); return Q(`How many thousands are in ${cm(n)}? (Look at the thousands digit.)`, th, `The thousands digit of ${cm(n)} is ${th}.`, "", [Math.floor(n / 100) % 10, n % 10, th + 1]); }
+    if (t === 2) { const n = r(1, 9) * 1000 + r(1, 9) * 100 + r(1, 9) * 10 + r(1, 9); return { q: `What is 100 less than ${cm(n)}?`, a: cm(n - 100), w: [cm(n - 10), cm(n - 1000), cm(n + 100)], x: `Taking away 100 lowers the hundreds digit by 1: ${cm(n)} − 100 = ${cm(n - 100)}.` }; }
+    const a = r(1001, 9999); let b = r(1001, 9999); while (b === a || Math.floor(a / 1000) === Math.floor(b / 1000)) b = r(1001, 9999);
+    const big = Math.max(a, b), small = Math.min(a, b);
+    return { q: `Which number is bigger, ${cm(a)} or ${cm(b)}?`, a: cm(big), w: [cm(small), cm(big + 1000), cm(small + 1)], x: `Compare the thousands first. ${cm(big)} has more thousands, so it is bigger.` };
+  },
+  capacity() {
+    const t = r(0, 3);
+    if (t === 0) { const n = r(2, 9); return Q(`How many dL are in ${n} L?`, n * 10, `1 L = 10 dL, so ${n} L = ${n * 10} dL.`, " dL", [n, n * 100, n + 10]); }
+    if (t === 1) { const n = r(2, 9); return Q(`How many mL are in ${n} L?`, n * 1000, `1 L = 1000 mL, so ${n} L = ${n * 1000} mL.`, " mL", [n * 100, n * 10, n]); }
+    if (t === 2) { const n = r(2, 9); return Q(`How many mL are in ${n} dL?`, n * 100, `1 dL = 100 mL, so ${n} dL = ${n * 100} mL.`, " mL", [n * 10, n * 1000, n]); }
+    const L = r(1, 5), d = r(1, 9); return Q(`${L} L ${d} dL = how many dL?`, L * 10 + d, `${L} L = ${L * 10} dL, and ${L * 10} + ${d} = ${L * 10 + d} dL.`, " dL", [L + d, L * 100 + d, L * 10 + d + 10]);
+  },
+  timeUnits() {
+    const t = r(0, 3);
+    if (t === 0) { const h = r(2, 5); return Q(`How many minutes are in ${h} hours?`, h * 60, `1 hour = 60 minutes, so ${h} hours = ${h} × 60 = ${h * 60} minutes.`, " minutes", [h * 10, h * 100, h + 60]); }
+    if (t === 1) { const d = r(2, 5); return Q(`How many hours are in ${d} days?`, d * 24, `1 day = 24 hours, so ${d} days = ${d} × 24 = ${d * 24} hours.`, " hours", [d * 12, d * 20, d + 24]); }
+    if (t === 2) { const h = r(1, 8), m = pick([0, 15, 30, 45]), add = r(1, 3); const f = (h, m) => `${h}:${pad(m)}`; return { q: `What time is ${add} hour${add > 1 ? "s" : ""} after ${f(h, m)}?`, a: f(h + add, m), w: [f(h + add + 1, m), f(h + add - 1, m), f(h + add, m === 30 ? 0 : 30)], x: `Add ${add} to the hour: ${f(h, m)} → ${f(h + add, m)}.` }; }
+    const h = r(1, 9), m1 = pick([0, 10, 15, 20]), d = pick([20, 25, 30, 35]); return Q(`A movie starts at ${h}:${pad(m1)} and ends at ${h}:${pad(m1 + d)}. How many minutes long is it?`, d, `From ${h}:${pad(m1)} to ${h}:${pad(m1 + d)} is ${d} minutes.`, " minutes", [d + 10, d - 10, 60 - d]);
+  },
+  kmUnits() {
+    const t = r(0, 2);
+    if (t === 0) { const n = r(2, 9); return Q(`How many meters are in ${n} km?`, n * 1000, `1 km = 1000 m, so ${n} km = ${n * 1000} m.`, " m", [n * 100, n * 10, n]); }
+    if (t === 1) { const n = r(2, 9); return Q(`${n * 1000} m = how many km?`, n, `1000 m = 1 km, so ${n * 1000} m = ${n} km.`, " km", [n * 10, n * 100, n * 1000]); }
+    const k = r(1, 6), m = r(1, 9) * 100; return Q(`${k} km ${m} m = how many meters?`, k * 1000 + m, `${k} km = ${k * 1000} m, and ${k * 1000} + ${m} = ${k * 1000 + m} m.`, " m", [k * 100 + m, k + m, k * 1000 + m + 100]);
+  },
+  weightUnits() {
+    const t = r(0, 3);
+    if (t === 0) { const n = r(2, 9); return Q(`How many grams are in ${n} kg?`, n * 1000, `1 kg = 1000 g, so ${n} kg = ${n * 1000} g.`, " g", [n * 100, n * 10, n]); }
+    if (t === 1) { const n = r(2, 9); return Q(`How many kilograms are in ${n} t (tons)?`, n * 1000, `1 t = 1000 kg, so ${n} t = ${n * 1000} kg.`, " kg", [n * 100, n * 10, n]); }
+    if (t === 2) { const k = r(1, 5), g = r(1, 9) * 100; return Q(`${k} kg ${g} g = how many grams?`, k * 1000 + g, `${k} kg = ${k * 1000} g, and ${k * 1000} + ${g} = ${k * 1000 + g} g.`, " g", [k * 100 + g, k + g, k * 1000 + g + 100]); }
+    const n = r(2, 9); return Q(`${n * 1000} g = how many kg?`, n, `1000 g = 1 kg, so ${n * 1000} g = ${n} kg.`, " kg", [n * 10, n * 100, n * 1000]);
+  },
+  bignumMan() {
+    const t = r(0, 3), cm = n => n.toLocaleString("en-US");
+    if (t === 0) { const n = r(2, 99); return { q: `Write ${n} ten-thousands (${n}万) in digits.`, a: cm(n * 10000), w: [cm(n * 1000), cm(n * 100000), cm(n * 100)], x: `1万 = 10,000, so ${n}万 = ${cm(n * 10000)}.` }; }
+    if (t === 1) { const n = r(1000, 99999); return { q: `What is ${cm(n)} × 10?`, a: cm(n * 10), w: [cm(n * 100), cm(n), cm(n + 10)], x: `Multiplying by 10 moves every digit one place up: ${cm(n)} × 10 = ${cm(n * 10)}.` }; }
+    if (t === 2) { const d = [1, 2, 3, 4, 5, 6, 7, 8, 9], n = pick(d) * 10000 + pick(d) * 1000 + pick(d) * 100 + pick(d) * 10 + pick(d), pos = r(0, 4), name = ["ten-thousands", "thousands", "hundreds", "tens", "ones"][pos], digit = +String(n)[pos]; const w = shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8, 9].filter(x => x !== digit)).slice(0, 3).map(String); return { q: `What digit is in the ${name} place of ${cm(n)}?`, a: String(digit), w, x: `Reading ${cm(n)} from the left: the digits are in the ten-thousands, thousands, hundreds, tens and ones places. The ${name} digit is ${digit}.` }; }
+    const a = r(10000, 99999); let b = r(10000, 99999); while (b === a || Math.floor(a / 10000) === Math.floor(b / 10000)) b = r(10000, 99999);
+    const big = Math.max(a, b), small = Math.min(a, b);
+    return { q: `Which number is bigger, ${cm(a)} or ${cm(b)}?`, a: cm(big), w: [cm(small), cm(big + 10000), cm(small + 1)], x: `Compare the ten-thousands digit first. ${cm(big)} has the bigger digit, so it is bigger.` };
+  },
+  bignumOku() {
+    const t = r(0, 2), cm = n => n.toLocaleString("en-US");
+    if (t === 0) { const n = r(2, 99); return { q: `Write ${n}億 (${n} hundred-millions) in digits.`, a: cm(n * 100000000), w: [cm(n * 10000000), cm(n * 1000000000), cm(n * 10000)], x: `1億 = 100,000,000, so ${n}億 = ${cm(n * 100000000)}.` }; }
+    if (t === 1) { const n = r(2, 99); return { q: `Write ${n}兆 (${n} trillion) in digits.`, a: cm(n * 1e12), w: [cm(n * 1e11), cm(n * 1e13), cm(n * 1e8)], x: `1兆 = 1,000,000,000,000 (1 followed by 12 zeros), so ${n}兆 = ${cm(n * 1e12)}.` }; }
+    return { q: "How many 万 (ten-thousands) make 1億 (100,000,000)?", a: "10,000", w: ["1,000", "100,000", "100"], x: "1億 = 100,000,000 = 10,000 × 10,000, so 10,000 万 make 1億." };
+  },
+  fracMixed() {
+    const t = r(0, 2), d = r(2, 9);
+    if (t === 0) { const ks = Array.from({ length: d - 1 }, (_, i) => i + 1).filter(k => gcd(k, d) === 1), k = pick(ks), w = r(1, 4), n = w * d + k, a = `${w} ${k}/${d}`; const k2 = ks.find(v => v !== k); const w2 = [`${w + 1} ${k}/${d}`, k2 ? `${w} ${k2}/${d}` : null, `${w + 2} ${k}/${d}`, `${w + 3} ${k}/${d}`].filter(s => s && s !== a).slice(0, 3); return { q: `Write ${n}/${d} as a mixed number.`, a, w: w2, x: `${n} ÷ ${d} = ${w} remainder ${k}, so ${n}/${d} = ${w} ${k}/${d}.` }; }
+    if (t === 1) { const w = r(1, 4), k = r(1, d - 1), n = w * d + k, a = `${n}/${d}`; return { q: `Write ${w} ${k}/${d} as an improper fraction.`, a, w: [...new Set([`${w * d}/${d}`, `${w + k}/${d}`, `${n + 1}/${d}`, `${n - 1}/${d}`, `${n + d}/${d}`])].filter(s => s !== a).slice(0, 3), x: `${w} × ${d} + ${k} = ${n}, so ${w} ${k}/${d} = ${n}/${d}.` }; }
+    const n = d * r(1, 3) + r(1, d - 1), m = n + r(1, 3), a = `${m}/${d}`; return { q: `Which is bigger, ${n}/${d} or ${m}/${d}?`, a, w: [`${n}/${d}`, "They are the same.", "You can't tell."], x: `With the same denominator ${d}, the bigger numerator means the bigger fraction: ${m}/${d} > ${n}/${d}.` };
+  },
+  change() {
+    const t = r(0, 2);
+    if (t === 0) { const k = r(2, 9), x = r(2, 9); return Q(`Each box has ${k} pencils. When the number of boxes is x, the number of pencils is y. What is y when x = ${x}?`, k * x, `y = ${k} × x. When x = ${x}, y = ${k} × ${x} = ${k * x}.`, "", [k + x, k * x + k, k * (x - 1)]); }
+    if (t === 1) { const s = r(10, 30), x = r(2, s - 3); return Q(`x + y = ${s}. When x = ${x}, what is y?`, s - x, `y = ${s} − x, so y = ${s} − ${x} = ${s - x}.`, "", [s + x, s - x + 1, x]); }
+    const k = r(2, 8), x = r(5, 9); const xs = [1, 2, 3, 4]; return Q(`Table: x = ${xs.join(", ")} and y = ${xs.map(v => v * k).join(", ")}. What is y when x = ${x}?`, k * x, `y goes up by ${k} each time x goes up by 1, so y = ${k} × x = ${k * x}.`, "", [k + x, k * x - k, k * x + k]);
+  },
+  angleSum() {
+    const t = r(0, 3);
+    if (t === 0) { const a = r(30, 90), b = r(30, 180 - a - 20), c = 180 - a - b; return Q(`Two angles of a triangle are ${a}° and ${b}°. What is the third angle?`, c, `The angles of a triangle add up to 180°. 180 − ${a} − ${b} = ${c}.`, "°", [360 - a - b, 180 - a, c + 10]); }
+    if (t === 1) { const a = r(60, 120), b = r(60, 120), c = r(60, 120), d = 360 - a - b - c; if (d < 20 || d > 160) return GEN.angleSum(); return Q(`Three angles of a quadrilateral are ${a}°, ${b}° and ${c}°. What is the fourth angle?`, d, `The angles of a quadrilateral add up to 360°. 360 − ${a} − ${b} − ${c} = ${d}.`, "°", [540 - a - b - c, d + 10, d - 10]); }
+    if (t === 2) { const n = pick([5, 6, 7, 8]), name = { 5: "pentagon", 6: "hexagon", 7: "heptagon", 8: "octagon" }[n]; return Q(`What is the sum of the interior angles of a ${name} (${n} sides)?`, (n - 2) * 180, `Split it into ${n - 2} triangles from one corner: ${n - 2} × 180° = ${(n - 2) * 180}°.`, "°", [n * 180, (n - 1) * 180, (n - 3) * 180]); }
+    const n = pick([3, 4, 6]), name = { 3: "equilateral triangle", 4: "square", 6: "regular hexagon" }[n]; const ans = (n - 2) * 180 / n; return Q(`What is each interior angle of ${n === 3 ? "an" : "a"} ${name}?`, ans, `The sum is ${(n - 2) * 180}°, shared equally by ${n} angles: ${(n - 2) * 180} ÷ ${n} = ${ans}°.`, "°", [180 / n, 360 / n, ans + 30]);
+  },
+  proportion() {
+    const t = r(0, 2);
+    if (t === 0) { const k = r(2, 9), x1 = r(2, 5), x2 = r(6, 12); return Q(`y is proportional to x. When x = ${x1}, y = ${k * x1}. What is y when x = ${x2}?`, k * x2, `y ÷ x is always ${k}, so y = ${k} × ${x2} = ${k * x2}.`, "", [k + x2, k * x2 + k, x2 * x1]); }
+    if (t === 1) { const p = pick([12, 24, 36, 48, 60, 72]), ds = [2, 3, 4, 6, 12].filter(d => p % d === 0), x1 = pick(ds), x2 = pick(ds.filter(d => d !== x1)); return Q(`y is inversely proportional to x. When x = ${x1}, y = ${p / x1}. What is y when x = ${x2}?`, p / x2, `x × y is always ${x1} × ${p / x1} = ${p}, so y = ${p} ÷ ${x2} = ${p / x2}.`, "", [p * x2, p - x2, p / x2 + 2, p / x1]); }
+    const k = r(2, 9), x = r(3, 9); return Q(`A ribbon costs ${k} yen per meter. If x meters cost y yen, what is y when x = ${x}?`, k * x, `y = ${k} × x, so y = ${k} × ${x} = ${k * x} yen.`, " yen", [k + x, k * x + k, k * x - k]);
+  },
+  counting() {
+    const t = r(0, 4);
+    if (t === 0) { const n = r(3, 4); return Q(`In how many different orders can ${n} children line up in a row?`, n === 3 ? 6 : 24, n === 3 ? "3 × 2 × 1 = 6 orders." : "4 × 3 × 2 × 1 = 24 orders.", "", n === 3 ? [3, 9, 8] : [12, 16, 8]); }
+    if (t === 1) { const n = r(3, 6), ans = n * (n - 1) / 2; return Q(`${n} teams play one game against every other team. How many games are there?`, ans, `Each team plays ${n - 1} others: ${n} × ${n - 1} = ${n * (n - 1)}, but each game is counted twice. ${n * (n - 1)} ÷ 2 = ${ans}.`, " games", [n * (n - 1), n, ans + 1]); }
+    if (t === 2) { const a = r(2, 4), b = r(2, 4); return Q(`You have ${a} shirts and ${b} pants. How many different outfits (one shirt and one pants) can you make?`, a * b, `${a} × ${b} = ${a * b} outfits.`, " outfits", [a + b, a * b + 1, a * b - 1]); }
+    if (t === 3) return Q("You toss a coin 2 times. How many different results (heads or tails in order) are there?", 4, "HH, HT, TH, TT: 4 results.", "", [2, 3, 6]);
+    const n = r(3, 5), ans = n * (n - 1); return Q(`From ${n} children, a leader and a helper are chosen (different people). In how many ways?`, ans, `Leader: ${n} choices. Helper: ${n - 1} choices. ${n} × ${n - 1} = ${ans}.`, " ways", [n * (n - 1) / 2, n + n - 1, ans + n]);
+  },
   letter() {
     const t = r(0, 1), x = r(2, 9), a = r(2, 9), b = r(1, 9);
     if (t === 0) return Q(`When x = ${x}, what is the value of ${a}x + ${b}?`, a * x + b, `${a} × ${x} + ${b} = ${a * x} + ${b} = ${a * x + b}.`, "", [a + x + b, a * (x + b)]);

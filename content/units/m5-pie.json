@@ -1,0 +1,43 @@
+{
+  "id": "m5-pie",
+  "g": 5,
+  "s": "math",
+  "t": "Band graphs and pie charts",
+  "ja": "帯グラフ・円グラフ",
+  "status": "beta",
+  "words": [
+    ["band graph (obi gurafu, 帯グラフ)","帯グラフ"],
+    ["pie chart (en gurafu, 円グラフ)","円グラフ"],
+    ["percent (paasento, パーセント)","パーセント"],
+    ["percentage (wariai, 割合)","割合"],
+    ["whole (zentai, 全体)","全体"],
+    ["part (bubun, 部分)","部分"],
+    ["total (gōkei, 合計)","合計"],
+    ["survey (chōsa, 調査)","調査"],
+    ["compare (hikaku suru, 比べる)","比べる"],
+    ["sector (ōgi, 扇形)","扇形"]
+  ],
+  "qs": [
+    ["In a pie chart, what does the whole circle represent?","100 percent",["50 percent","only one part of the chart","25 percent"],"The whole circle stands for 100 percent, and all the parts add up to it.","d2bee090eace1e70"],
+    ["A pie chart shows: apple 40%, banana 25%, grape 20%, others 15%. Which fruit was chosen by the most students?","apple (40%)",["banana (25%)","grape (20%)","others (15%)"],"The largest part of the pie is apple, at 40 percent.","66a650bed8f1e67e"],
+    ["The same pie chart shows apple 40%, banana 25%, grape 20%, and others 15%. What percent chose banana or grape?","45%",["40%","55%","60%"],"Add the two percentages: 25% + 20% = 45%.","6a55fcd276dbde28"],
+    ["The same pie chart shows apple 40%, banana 25%, grape 20%, and others 15%. What percent chose apple or banana?","65%",["45%","60%","85%"],"Add the two percentages: 40% + 25% = 65%.","67e5db39451653c8"],
+    ["A pie chart has four parts: 40%, 25%, 20%, and 15%. What is the total of the four parts?","100%",["90%","95%","110%"],"Add all the parts: 40 + 25 + 20 + 15 = 100, so the whole is 100%.","61264af43ff5fb20"],
+    ["A pie chart has three parts: 30%, 30%, and 25%. What percent is the fourth part so that the total is 100%?","15%",["25%","30%","45%"],"Subtract the known parts from 100: 100 - (30 + 30 + 25) = 15%.","d26a7c09f376642d"],
+    ["A survey of 200 students has a pie chart showing apple at 40%. How many students chose apple?","80 students",["40 students","8 students","120 students"],"40% of 200 is 200 x 0.40 = 80 students.","7708e663557362c7"],
+    ["A survey of 200 students has a pie chart showing banana at 25%. How many students chose banana?","50 students",["25 students","45 students","75 students"],"25% of 200 is 200 x 0.25 = 50 students.","bb599373110dce1c"],
+    ["A band graph of 300 students shows dog 45%, cat 35%, and fish 20%. How many students chose cat?","105 students",["35 students","95 students","135 students"],"35% of 300 is 300 x 0.35 = 105 students.","6bdf60b2c1cb5aff"],
+    ["The same band graph of 300 students shows dog 45%, cat 35%, and fish 20%. How many students chose fish?","60 students",["20 students","6 students","80 students"],"20% of 300 is 300 x 0.20 = 60 students.","aa84a66ceb89c60b"],
+    ["The same band graph of 300 students shows dog 45%, cat 35%, and fish 20%. Which pet did the most students choose?","dog (45%)",["cat (35%)","fish (20%)","dog and cat are equal"],"The largest part of the band is dog, at 45 percent.","5e547fc0a863ed8d"],
+    ["In a survey of 80 students, 25% chose basketball. How many students chose basketball?","20 students",["25 students","2 students","55 students"],"25% of 80 is 80 x 0.25 = 20 students.","d4bd4c1e629cf018"],
+    ["If 25% of a group is 15 students, how many students are in the whole group?","60 students",["15 students","40 students","375 students"],"If 25% is 15 students, then 100% is 15 x 4 = 60 students.","8b167a9998de2459"],
+    ["In a survey of 500 people, 60% said they like tea. How many people like tea?","300 people",["60 people","200 people","400 people"],"60% of 500 is 500 x 0.60 = 300 people.","20cd39ea0090788a"],
+    ["What is 25% of 400?","100",["25","40","4"],"25% of 400 is 400 x 0.25 = 100.","c758d6c964851a62"],
+    ["A band graph shows 50% for one part. What does that part mean?","half of the whole",["twice the whole","a quarter of the whole","the smallest part"],"50% means half of the whole, because 100% is the whole.","2c7997ddfe2dbc37"],
+    ["How do you find the percent of the last part of a pie chart when you know the other parts?","Subtract the known parts from 100%.",["Add all the known parts to 100%.","Divide 100 by the number of parts.","Multiply the known parts by 100."],"The whole is 100%, so the last part is what is left after subtracting the others.","7e4b261b5bfd4cae"],
+    ["Why must the percentages of all the parts in a pie chart add up to 100%?","Because the whole circle is 100%, and all the parts together make up that whole.",["Because each part must be exactly 25%.","Because a pie chart can only have four parts.","Because percentages are always less than 100 in every chart."],"Each part is a share of the whole circle, so the shares must add up to the whole.","34b00b3be919a1c6"],
+    ["Why is a pie chart useful for showing a survey result?","It shows each part as a share of the whole.",["It shows the exact name of every student.","It shows how a number changes over time.","It always shows the largest number in the survey."],"A pie chart shows each part as a share of the whole, so we can compare the parts quickly.","bc809fae387fd5d4"],
+    ["Why is a band graph useful for comparing two groups?","Each band is 100%, so groups of different sizes can be compared by share.",["Because it needs no total to be read.","Because it can show only one group at a time.","Because it always shows the exact number of people."],"Each band stands for 100%, so bands of two groups can be compared side by side.","5a9ae6f4b87e40a1"],
+    ["How do you compare the sizes of two parts in a pie chart?","Compare their percentages, which show their share of the same whole.",["Compare the names of the parts in alphabetical order.","Compare the number of letters in each name.","Compare the colors of the slices."],"Because both percentages come from the same whole, the larger percentage is the larger part.","b419c12416d21a43"]
+  ]
+}

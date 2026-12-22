@@ -1,0 +1,19 @@
+{
+  "id": "m2-count10000",
+  "g": 2,
+  "s": "math",
+  "t": "Numbers up to 10,000",
+  "ja": "10000までの数",
+  "status": "beta",
+  "gen": "count10000",
+  "words": [
+    ["thousands","千の位"],
+    ["hundreds","百の位"],
+    ["digit","けた"],
+    ["place value","位取り"],
+    ["thousand","千"],
+    ["ten thousand","万"],
+    ["compare","くらべる"],
+    ["1000 more","1000多い"]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "m3-circle",
+  "g": 3,
+  "s": "math",
+  "t": "Circles and spheres",
+  "ja": "円と球",
+  "status": "beta",
+  "words": [
+    ["circle","円"],
+    ["center","中心"],
+    ["radius","半径"],
+    ["diameter","直径"],
+    ["compass","コンパス"],
+    ["sphere (ball shape)","球"],
+    ["cross section (cut face)","切り口"],
+    ["equal","等しい"]
+  ],
+  "qs": [
+    ["A circle has a radius of 5 cm. What is its diameter?","10 cm",["5 cm","2.5 cm","15 cm"],"The diameter is 2 times the radius: 5 × 2 = 10 cm.","401be14c41d52865"],
+    ["A circle has a diameter of 12 cm. What is its radius?","6 cm",["24 cm","12 cm","3 cm"],"The radius is half the diameter: 12 ÷ 2 = 6 cm.","5126eaf7a9ce8c90"],
+    ["Why is the diameter of a circle exactly two times the radius?","Because the diameter goes straight across through the center, made of two radii.",["Because the diameter goes around the edge of the circle.","Because the radius is always longer than the diameter.","Because the center is on the edge of the circle."],"A diameter is made of two radii placed end to end, passing through the center.","70ee210159212db6"],
+    ["Which line segment connects two points on a circle and passes through its center?","The diameter",["The radius","The center","The circumference"],"A diameter goes from one side of the circle to the other side through the center.","95495818ae7b2c57"],
+    ["When you draw a circle with a compass, where do you put the needle?","At the center of the circle.",["On the edge of the circle.","Outside the circle.","Anywhere on the paper."],"The needle stays at the center, so the pencil stays the same distance away.","ca117b7eca6af0d2"],
+    ["What is the name of the distance from the center of a circle to its edge?","The radius",["The diameter","A side","A corner"],"The radius is the distance from the center to any point on the edge.","d03b207eeba91ca7"],
+    ["A circle has a radius of 4 cm. What should the compass opening be to draw it?","4 cm",["8 cm","2 cm","4 mm"],"The compass opening is the radius, so it should be 4 cm.","858a9de92c078975"],
+    ["A circle has a diameter of 6 cm. What should the compass opening be to draw it?","3 cm",["6 cm","12 cm","3 mm"],"The compass opening must be the radius, which is half of 6 cm: 3 cm.","4dc245ab7b012d4f"],
+    ["A circle has a diameter of 14 cm. What is its radius?","7 cm",["28 cm","14 cm","4 cm"],"Half of 14 cm is 7 cm.","ab43f094b637b50d"],
+    ["A round plate has a radius of 9 cm. What is its diameter?","18 cm",["9 cm","4.5 cm","81 cm"],"Double the radius: 9 × 2 = 18 cm.","18f23ed972c677bb"],
+    ["A circle has a radius of 7 cm. What is its diameter?","14 cm",["7 cm","3.5 cm","21 cm"],"Double 7 cm to get 14 cm.","6f4e7027f10c3cd4"],
+    ["How do you find the diameter when you know the radius?","Multiply the radius by 2.",["Divide the radius by 2.","Add 1 to the radius.","Multiply the radius by 3."],"Because the diameter is two radii, you multiply the radius by 2.","52bcdcdfd8740457"],
+    ["How do you find the radius when you know the diameter?","Divide the diameter by 2.",["Multiply the diameter by 2.","Add 2 to the diameter.","Divide the diameter by 4."],"The radius is half the diameter, so you divide the diameter by 2.","ede8e980aa3b5192"],
+    ["The radius of one circle is 3 cm. The diameter of another circle is 6 cm. Are the two circles the same size?","Yes, they are the same size.",["No, the diameter circle is bigger.","No, the radius circle is bigger.","Cannot tell without a ruler."],"A radius of 3 cm gives a diameter of 6 cm, so both circles are the same size.","b40c80cfe32fb90b"],
+    ["Circle A has a diameter of 10 cm. Circle B has a radius of 6 cm. Which circle is bigger?","Circle B, because its diameter is 12 cm.",["Circle A, because 10 is bigger than 6.","Both are the same size.","Cannot tell from these numbers."],"Circle B has a diameter of 6 × 2 = 12 cm, which is longer than Circle A's 10 cm.","67683bfe70faf70a"],
+    ["What is the name of the point in the middle of a circle?","The center",["The radius","The diameter","The edge"],"The center is the point in the middle, and every point on the edge is the same distance from it.","7d2e1bcbca4813eb"],
+    ["In one circle, how do the lengths of all the radii compare?","They are all the same length.",["They are all different lengths.","Only two of the radii are equal.","Each radius is twice the diameter."],"All radii of the same circle are equal, because each one goes from the center to the edge.","9290acac17d12990"],
+    ["What is a sphere?","A round solid where every surface point is the same distance from the center.",["A flat shape with a round edge.","A solid with flat faces and corners.","A shape with two circles on its top and bottom."],"A sphere is a round solid, like a ball, with every point on its surface the same distance from the center.","43a469f3fee68e3a"],
+    ["What shape is the cut face when a ball is cut straight through its center?","A circle",["A square","A triangle","An oval"],"Any cut through a ball gives a circle, so the cut face is a circle.","2b5ae8e4b1578670"],
+    ["Why does a compass draw a perfect circle?","Because the pencil stays one radius away from the needle as it turns.",["Because the compass handle is round.","Because the pencil moves in a straight line.","Because the needle moves around the paper."],"The needle stays still at the center, so the pencil is always the same distance away and makes a round line.","0937022f0d303d58"],
+    ["Which sentence about a circle is correct?","The diameter is twice as long as the radius.",["The radius is twice as long as the diameter.","The diameter and the radius are always equal.","The radius goes from one edge point to another edge point."],"The diameter is made of two radii, so it is twice as long as the radius.","4e34667e6661541a"],
+    ["How do you say the ball shape (kyuu, 球) in English?","sphere",["circle","cube","cylinder"],"A ball shape is called a sphere in English.","e6c6b7a92718b53a"]
+  ]
+}

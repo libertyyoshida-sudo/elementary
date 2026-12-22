@@ -1,0 +1,19 @@
+{
+  "id": "m4-frac",
+  "g": 4,
+  "s": "math",
+  "t": "Improper fractions and mixed numbers",
+  "ja": "分数（仮分数・帯分数）",
+  "status": "beta",
+  "gen": "fracMixed",
+  "words": [
+    ["improper fraction","仮分数"],
+    ["mixed number","帯分数"],
+    ["proper fraction","真分数"],
+    ["numerator","分子"],
+    ["denominator","分母"],
+    ["whole number part","整数部分"],
+    ["convert","なおす"],
+    ["compare","くらべる"]
+  ]
+}

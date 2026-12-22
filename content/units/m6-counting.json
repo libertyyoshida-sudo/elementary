@@ -1,0 +1,19 @@
+{
+  "id": "m6-counting",
+  "g": 6,
+  "s": "math",
+  "t": "Counting possible cases",
+  "ja": "場合の数",
+  "status": "beta",
+  "gen": "counting",
+  "words": [
+    ["arrangement","ならべ方"],
+    ["combination","組み合わせ"],
+    ["tree diagram","樹形図"],
+    ["order","順序"],
+    ["case","場合"],
+    ["how many ways","何通り"],
+    ["choose","えらぶ"],
+    ["list","書き出す"]
+  ]
+}

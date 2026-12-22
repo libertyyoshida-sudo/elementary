@@ -1,0 +1,42 @@
+{
+  "id": "m3-bar",
+  "g": 3,
+  "s": "math",
+  "t": "Bar graphs and tables",
+  "ja": "棒グラフと表",
+  "status": "beta",
+  "words": [
+    ["bar graph","棒グラフ"],
+    ["table","表"],
+    ["scale","目盛り"],
+    ["one square (one scale unit)","１目盛り"],
+    ["total","合計"],
+    ["difference","差"],
+    ["largest / smallest","最大 / 最小"],
+    ["category","項目"]
+  ],
+  "qs": [
+    ["On a bar graph, 1 square = 2 children. The bar for Monday is 6 squares tall. How many children does it show?","12",["6","8","18"],"Each square means 2 children, so 6 × 2 = 12 children.","1ce114678c569638"],
+    ["On a bar graph, 1 square = 5 cars. The bar for Saturday is 4 squares tall. How many cars does it show?","20",["4","9","45"],"Multiply the squares by 5: 4 × 5 = 20 cars.","45e80baa982a3442"],
+    ["On a bar graph, 1 square = 3 books. A bar is 7 squares tall. How many books does it show?","21",["10","7","24"],"7 squares × 3 books per square = 21 books.","02641bf54f722543"],
+    ["A table shows favorite pets (number of students): Dog 7, Cat 5, Fish 3, Rabbit 5. Which pet has the largest number?","Dog",["Cat","Fish","Rabbit"],"Dog has 7, which is the largest number in the table.","4a7c4cf7eff48361"],
+    ["A table shows favorite pets (number of students): Dog 7, Cat 5, Fish 3, Rabbit 5. Which pet was chosen by the fewest students?","Fish",["Cat","Rabbit","Dog"],"Fish has 3, which is the smallest number in the table.","224282f5b5d547d8"],
+    ["A table shows favorite pets (number of students): Dog 7, Cat 5, Fish 3, Rabbit 5. What is the difference between Dog and Fish?","4",["10","3","5"],"7 - 3 = 4.","7f1bfd1fd50255ba"],
+    ["A table shows favorite pets (number of students): Dog 7, Cat 5, Fish 3, Rabbit 5. What is the total of all four numbers?","20",["18","22","15"],"Add all four numbers: 7 + 5 + 3 + 5 = 20.","8d2f3dca63be2924"],
+    ["A table shows visitors: Mon 5, Tue 9, Wed 3, Thu 6. Which day had the most visitors?","Tuesday",["Thursday","Wednesday","Monday"],"9 is the largest number in the table, and it is for Tuesday.","883d2561568dc9c6"],
+    ["A table shows visitors: Mon 5, Tue 9, Wed 3, Thu 6. Which day had the fewest visitors?","Wednesday",["Monday","Thursday","Tuesday"],"3 is the smallest number in the table, and it is for Wednesday.","bb5182cf96b6ed85"],
+    ["A table shows visitors: Mon 5, Tue 9, Wed 3, Thu 6. What is the difference between the largest and the smallest numbers?","6",["12","5","3"],"The largest is 9 and the smallest is 3, so 9 - 3 = 6.","80c4c513ee72b4bc"],
+    ["A table shows visitors: Mon 5, Tue 9, Wed 3, Thu 6. What is the total number of visitors for all four days?","23",["20","25","26"],"Add all four numbers: 5 + 9 + 3 + 6 = 23.","4f4007c6eb5824a4"],
+    ["Why is a bar graph good for comparing amounts?","Because bar heights show amounts, so the largest and smallest are easy to spot.",["Because it shows the name of every child.","Because it always shows time in order.","Because each bar is a picture of the item."],"Bar heights make differences easy to see at a glance.","85d2feb222600a91"],
+    ["Why is 1 square = 5 a better scale than 1 square = 1 when the largest number is 40 and the paper has only 10 squares?","Because 1 square = 1 would need 40 squares, which does not fit on the paper.",["Because bar graphs always use 1 square = 10.","Because larger numbers need shorter bars.","Because the table must have an equal number of rows."],"Choose a scale so the largest number fits on the graph, and 40 fits in 8 squares when 1 square = 5.","49bda159342158f9"],
+    ["On a bar graph, 1 square = 5 students. A bar is 6 squares tall. What number does the bar show?","30",["5","11","35"],"6 squares × 5 students = 30 students.","07eda7d0a2a6767d"],
+    ["How do you make a table from a list of answers?","Write each category in a row and count how many answers fall into each one.",["Draw a picture of each answer.","Write only the largest number.","Measure each category with a ruler."],"A table lists each category with its count, so the numbers are easy to read.","ff55d59c8f14381c"],
+    ["How do you read the value of a bar on a bar graph?","Count the squares to the top of the bar, then multiply by what one square means.",["Count only the number of bars.","Read the names along the bottom only.","Add the names of all the bars together."],"The value is the number of squares times the amount that one square shows.","e9264b1d71f59c01"],
+    ["In a bar graph, what does the height of a bar show?","The amount for that category.",["The name of the category.","The number of bars in the graph.","The order in which the data was collected."],"The height of each bar shows how much there is for that category.","fb38c18e602ec812"],
+    ["Graph A: 1 square = 1 student, and the bar is 8 squares tall. Graph B: 1 square = 2 students, and the bar is 4 squares tall. Which graph shows more students?","They show the same number, 8 students.",["Graph A","Graph B","Cannot compare two graphs."],"Graph A is 8 × 1 = 8 and Graph B is 4 × 2 = 8, so they are equal.","616ca50f0e53a093"],
+    ["Class A has 14 students and Class B has 11 students. How many students are in both classes together?","25",["3","24","26"],"14 + 11 = 25 students.","bdaf896483edebc9"],
+    ["A table shows Monday 7 visitors and Tuesday 10 visitors. What is the difference?","3",["17","7","4"],"10 - 7 = 3.","26bb83fed9f998a8"],
+    ["Why should a table have a title and labels?","So the reader knows what each number means.",["So the table looks more decorated.","So the numbers can be written bigger.","So the table can be drawn faster."],"Titles and labels tell the reader what the numbers stand for.","4bdea89b6e6e36dc"],
+    ["On a bar graph, 1 square = 4. A bar is 3 squares tall. What number does it show?","12",["7","4","34"],"3 squares × 4 = 12.","252baacec4449484"]
+  ]
+}
