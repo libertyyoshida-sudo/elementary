@@ -1,0 +1,42 @@
+{
+  "id": "p1-water",
+  "g": 1,
+  "s": "pe",
+  "t": "Water play",
+  "ja": "水遊び",
+  "status": "beta",
+  "words": [
+    ["pool","プール (pūru)"],
+    ["shower","シャワー (shawā)"],
+    ["kickboard","ビート板 (bīto-ban)"],
+    ["bubbles","ブクブク (buku-buku)"],
+    ["floating","浮き身 (ukimi)"],
+    ["swimming cap","水泳帽子 (suiei bōshi)"],
+    ["pool side","プールサイド (pūru saido)"],
+    ["breathe out","吐き出す (hakidasu)"],
+    ["whistle","笛 (fue)"],
+    ["swimming class","水泳 (suiei)"]
+  ],
+  "qs": [
+    ["Why do we take a shower (shawā, シャワー) before entering the pool?","to wash off dirt and sweat",["to make the water warmer","to dry the swimsuit","to get the water ready for the class"],"Showering first washes off dirt and sweat, so the pool water stays clean.","83d4c07f78bb4806"],
+    ["Why do we do a warm-up before swimming?","to prepare the body for activity in the water",["to make the water warm","to show the teacher our stretching skills","to skip the main part of the lesson"],"A warm-up prepares the body and helps prevent injuries in the water.","ef68b4ce43118560"],
+    ["What does ukimi (浮き身) mean?","floating on the water with the body relaxed",["diving to the bottom of the pool","swimming fast with the head out","holding the breath under water"],"Floating on the water with a relaxed body is the basic skill of ukimi.","3bdda55aafddfaa4"],
+    ["What should you do if you feel cold, dizzy, or sick in the pool?","get out and tell the teacher right away",["keep swimming to get warm","hide it from the teacher","jump back in the pool"],"Getting out and telling an adult right away keeps you safe.","8b2cec4c98760d76"],
+    ["Why do we follow the teacher's whistle (fue, 笛) in the pool?","to know when to stop and get out safely",["to know which team is faster","to start a new game with friends","to call the teacher to swim with us"],"The whistle tells everyone when to stop, listen, or leave the water.","f77758a9654d4140"],
+    ["Why should we not run on the pool side (pūru saido, プールサイド)?","the floor is wet and can be slippery",["running makes the pool bigger","the teacher needs to see us better","running makes the water warmer"],"Wet floors are slippery, so running there can cause a fall.","100efa4dda1d60d0"],
+    ["Why do we blow bubbles (buku-buku, ブクブク) in the water?","to practice breathing out slowly in the water",["to make the water look nicer","to call our friends","to make a louder sound"],"Blowing bubbles practices breathing out under the water.","0af4ff101cdde8a7"],
+    ["What is a kickboard (bīto-ban, ビート板) used for?","to float and practice kicking with the legs",["to sit on during class","to hit other swimmers","to carry drinks to the pool"],"A kickboard helps you float and practice kicking safely.","33351e0d8477d178"],
+    ["What is the English name for a swimming cap (suiei bōshi, 水泳帽子)?","swim cap",["sun visor","beach towel","rain hat"],"A swim cap is worn on the head in the pool to keep hair out of the way.","04528e9de8c72c54"],
+    ["Why do we enter the pool only when the teacher says it is okay?","so an adult can check that everyone is safe",["so we can be the first in","so we can test the water temperature ourselves","so the teacher can take a break"],"An adult must check that everyone is ready before we enter the water.","f6fc335d3e321b04"],
+    ["Why is it dangerous to push or jump on others in the pool?","it can cause someone to sink or get hurt",["it helps others swim faster","it is part of the lesson","it makes the water cleaner"],"Pushing or jumping on others can cause injuries or fear in the water.","e022f2b9ebddab24"],
+    ["Why should you relax your body when floating (ukimi)?","so the body floats more easily",["so the body gets heavier","so it is harder to breathe","so you can sleep in the pool"],"A relaxed body floats better than a stiff, tense one.","94383768643541aa"],
+    ["What should you do if a swimmer near you looks tired or in trouble?","tell the teacher and watch carefully",["pull them to the middle of the pool","ignore them and keep swimming","jump on their back to help"],"Telling an adult quickly is the safe way to help someone in trouble.","dfa50bc2f24eaf49"],
+    ["Why do we dry off and get dressed quickly after the pool?","to prevent getting cold and keep the body warm",["to show off our swimsuit","to make the locker room cleaner","to be first in the line"],"Wet skin loses heat quickly, so we dry off and dress to stay warm.","d2d7536458189801"],
+    ["Which rule is about entering the water?","walk into the pool slowly, not jump in",["dive in from the edge","jump in feet first from the deck","run and jump in with friends"],"Entering slowly, when the teacher allows it, prevents accidents.","61e04e7283b30b8f"],
+    ["Why should we not eat a big meal right before swimming?","it can make you feel sick in the water",["food makes you swim faster","food makes the water colder","food makes the teacher happy"],"Swimming right after a big meal can cause stomach pain and dizziness.","6abaa353f1164f33"],
+    ["Which rule is about bringing things to the pool?","leave glass and valuables at home or in a safe place",["bring glass bottles to share","bring toys to throw in the pool","bring snacks to eat in the water"],"Glass can break and valuables can be lost, so we leave them in a safe place.","043ce30390401bed"],
+    ["What is the safest way to get out of the pool?","use the steps or ladder slowly, not jumping",["jump up from the middle","climb out using other people","slide out on your stomach"],"Using the steps or ladder slowly keeps you steady and prevents falls.","6cb849bd056a198b"],
+    ["Why do we follow the pool rules at all times?","to keep everyone safe and enjoy the water",["to make the lesson longer","to help the staff save money","to make the pool look tidy"],"Pool rules protect everyone so that the water is fun and safe.","e9c552172eab3ab3"],
+    ["Why do we put our face in the water slowly at first?","so we can get used to the water and breathe safely",["to make a big splash","to win a race","to see the bottom of the pool faster"],"Going in slowly lets us adjust to the water and keep breathing calmly.","aedb9f2ac165796c"]
+  ]
+}

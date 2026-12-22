@@ -1,0 +1,43 @@
+{
+  "id": "p4-swim",
+  "g": 4,
+  "s": "pe",
+  "t": "Swimming and pool safety",
+  "ja": "水泳運動",
+  "status": "beta",
+  "words": [
+    ["swimming","水泳"],
+    ["swimming pool","プール"],
+    ["crawl","クロール"],
+    ["breaststroke","平泳ぎ"],
+    ["floating","浮き身"],
+    ["bobbing","ボビング"],
+    ["kickboard","ビート板"],
+    ["lifeguard","監視員"],
+    ["poolside","プールサイド"],
+    ["whistle","ホイッスル"],
+    ["safety","安全"]
+  ],
+  "qs": [
+    ["Why must you do warm-up exercises before swimming?","to get the body ready for the water and lower the risk of injury",["to make the pool water warmer","to swim faster in the first lap","to replace the cool-down after the lesson"],"Warm-up exercises prepare the body for the water, where sudden moves can be risky.","664a6afc404c7be8"],
+    ["Why do schools forbid headfirst diving into the pool?","because a head injury can happen in shallow water",["because the pool water is too cold to enter","because divers must wait for a whistle to swim","because the water is deeper at the edge"],"Diving headfirst into shallow water can cause serious head and neck injuries.","4f25f668c9874c23"],
+    ["Why do we take a shower before entering the pool?","to keep the pool water clean for everyone",["to make the water warmer","to make the body lighter in the water","to be allowed to skip the lesson"],"Showering first removes dirt and sweat so the pool stays clean.","75a3e83057c01a69"],
+    ["How do you do the crawl (kurōru, クロール)?","Swim on your front with arm strokes and kicks, turning your head to breathe.",["Swim on your back with the arms moving forward","Move the arms in a frog-like circle and kick the legs out wide","Swim on your front with your head held up at all times"],"The crawl uses alternating arm strokes, flutter kicks, and breathing to the side.","26bd36c4389f814c"],
+    ["How is the breaststroke (hiraoyogi, 平泳ぎ) different from the crawl?","Arms and legs move frog-like, and you lift your head to breathe forward.",["Arms stay still while the legs kick up and down","The kick goes up and down like the crawl","You float on your back and do not move the arms"],"The breaststroke uses frog-like arm and leg movements and breathes with the head lifted in front.","46a44e82d1aa0726"],
+    ["Why do we practice floating (ukimi, 浮き身) in shallow water?","to learn to relax and let the water hold the body up",["to see how long you can hold your breath under water","to swim faster in deep water","to keep the swimming cap dry"],"Floating teaches you to relax and trust the water to support your body.","dfbc2c03962e4f5e"],
+    ["How do you do bobbing (bobingu, ボビング)?","Take a breath in, put your face in the water, and breathe out slowly into it.",["Hold your breath under water for as long as you can","Take a breath while your face is under the water","Keep your face above the water and move only your arms"],"Bobbing means breathing out in the water and then rising to take a new breath.","531a6d54a935ea85"],
+    ["Why do beginners use a kickboard (bītoban, ビート板)?","to practice kicking while the board helps hold your body up",["to dive to the bottom of the pool","to hold their breath for longer","to show the teacher they can swim alone"],"A kickboard lets beginners practice kicking safely while the board holds the body up.","95d5603bac300e7e"],
+    ["Why should you wait for the teacher's signal before getting in the pool?","so everyone starts safely together",["so you can get a head start on the others","so the teacher can rest first","so you can be the first to swim"],"Starting together on the signal keeps the whole class safe.","eea2a164ec28e485"],
+    ["Why must you not run on the poolside?","to avoid slipping and falling on the wet floor",["to keep the water from splashing the teacher","to make the pool floor drier","to show the lifeguard how fast you can move"],"The poolside is wet and slippery, so walking keeps everyone safe.","a18ff11f7a2b7eae"],
+    ["What should you do when the teacher blows the whistle in the pool?","stop swimming and listen to the teacher",["keep swimming to finish the lap","swim faster to the other side","start diving into the deep end"],"A whistle means stop and listen, so everyone can hear the next instruction.","dfb0f811455b7edb"],
+    ["Why should you swim near the teacher or the lifeguard?","so help can come quickly if someone needs it",["so the teacher can grade your speed right away","so you can race the lifeguard","so you can be seen in the school photos"],"Being close to the teacher or lifeguard means help can arrive quickly in an emergency.","e0c44c51ada516fa"],
+    ["What is the most important rule about swimming alone?","never swim without the teacher's permission",["swim alone if you are a strong swimmer","swim alone only in the shallow end","swim alone whenever the pool is empty"],"Swimming only with permission and supervision keeps you safe in the water.","631e9d0623a3474f"],
+    ["What should you do if you feel very tired in the pool?","hold the side of the pool and tell the teacher",["keep swimming until you rest on the bottom","dive down to rest on the floor","jump out and leave without telling anyone"],"Holding the side and telling the teacher keeps you safe when you feel tired.","444a47c510e07ac2"],
+    ["Which is a good way to breathe during the crawl?","turn your head to the side, breathe, and put it back in the water",["lift your whole head out and look forward","breathe under the water with your mouth open","hold your breath until the end of the lap"],"During the crawl you breathe to the side and then return your face to the water.","9ba43b051efef94b"],
+    ["Why should you keep your body straight in the water?","so water resistance is less and swimming is easier",["so the pool floor is easier to touch","so you can see the ceiling","so the water stays calmer"],"A straight body position has less drag in the water, which helps you move forward.","11601561433f4651"],
+    ["Why do schools check students' health before swimming?","to make sure swimming is safe for each student that day",["to decide who is the best swimmer","to choose the fastest lane","to give extra points"],"A health check confirms that a student can swim safely on that day.","69d6dd462935f506"],
+    ["How do you say kanshi-in (監視員) in English?","lifeguard",["referee","coach","judge"],"A lifeguard watches swimmers and helps quickly if someone is in trouble.","d7e95d2bd0370548"],
+    ["How do you say pūru (プール) in English?","swimming pool",["bathtub","water park","pond"],"A school pool is a swimming pool, where swimming lessons are held.","84999ba7b4819215"],
+    ["How do you say suiei (水泳) in English?","swimming",["diving","bathing","splashing"],"Suiei (水泳) is called swimming in English, the same word as the activity.","ab2aa2ebed54213c"]
+  ]
+}
