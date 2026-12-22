@@ -1,0 +1,43 @@
+{
+  "id": "a2-make",
+  "g": 2,
+  "s": "art",
+  "t": "Making with clay and paper",
+  "ja": "工作（粘土・紙）",
+  "status": "beta",
+  "words": [
+    ["clay (nendo, 粘土)","粘土"],
+    ["kneading (neru, ねる)","ねること"],
+    ["slip (clay mixed with water)","水でといた粘土"],
+    ["moist (slightly wet)","しめっている"],
+    ["crack (a thin break)","ひび"],
+    ["rolling (making long or round shapes)","のばすこと・丸めること"],
+    ["paper strip","細長い紙"],
+    ["fold (bend paper along a line)","折ること"],
+    ["curling (rolling paper into a spiral)","くるくる巻くこと"],
+    ["origami (origami, 折り紙)","折り紙"]
+  ],
+  "qs": [
+    ["Why do we knead clay (neru, ねる) before we shape it?","to make it soft and even, with no hard lumps or air bubbles",["to make it dry quickly in the sun","to make it cold and hard","to change its color to brown"],"Kneading makes clay soft and smooth, so it is easy to shape.","e2b5873393f16141"],
+    ["What is the name for clay mixed with water that is used to join two pieces?","slip",["glaze","wax","primer"],"Slip is clay mixed with water, and it works like glue for clay.","ef28379ff7e495f5"],
+    ["How do you join two pieces of clay so they stay together?","put slip on both surfaces, then press them firmly together",["press them together with dry clay only","tape them together with paper","blow on them to dry them quickly"],"Slip helps the two pieces stick, and firm pressing keeps the join strong.","2fdca93686b278fb"],
+    ["How can you keep clay soft for the next class?","wrap it in a plastic bag or cover it with a damp cloth",["leave it in the hot sun","soak it in water until it is wet","leave it open on the desk"],"A plastic bag or damp cloth keeps moisture in, so the clay stays soft.","d71a02c02044c9a2"],
+    ["Why does clay crack when it dries too quickly?","because the outside dries faster than the inside and shrinks unevenly",["because clay is made of paper","because clay dries faster in the dark","because the clay was shaped while it was cold"],"When the outside dries first, it shrinks more than the inside, so cracks can appear.","d000672a8bf249ec"],
+    ["How do you roll clay into a long, thin shape?","put it on a flat surface and roll it back and forth with both hands",["squeeze it hard in one hand","pull it apart with two fingers only","press it flat with a heavy book"],"Rolling back and forth on a flat surface makes an even, long shape.","11aebf06bea827dc"],
+    ["How do you make a smooth round ball of clay?","roll it between your palms in a circle",["flatten it with your thumb","pinch the edges until they are sharp","press it into a cup shape"],"Rolling between the palms in a circle makes a smooth round ball.","cf1506247f00e9a6"],
+    ["How do you fold paper in half neatly?","match the corners exactly and press the fold firmly",["fold it without matching the corners","fold it while it is wet","tear it along the line to fold it"],"Matching corners and pressing the fold gives a straight, neat edge.","887aaa7df8d9da16"],
+    ["How can you make a paper strip curl?","hold the strip against a pencil and pull it gently",["squeeze it flat and then soak it in water","fold it into many small pieces","leave it in the sun for a day"],"Pulling the strip over a round pencil makes it curve into a curl.","c6a3bc035916a7f3"],
+    ["Why do we use glue or tape to join paper?","to hold paper pieces together so they stay in place",["to change the color of the paper","to make the paper heavier","to make the paper dry faster"],"Glue and tape hold paper parts together so the shape stays in place.","23444c2a0aa5f12a"],
+    ["What is the difference between folding and cutting paper?","folding bends paper along a line, and cutting separates it into pieces",["folding uses scissors, and cutting uses glue","they are the same action with two names","cutting makes paper stronger and folding makes it smaller"],"Folding keeps the paper in one piece, while cutting makes separate pieces.","c66e9c3bc62b0c7a"],
+    ["Why do folded parts help a paper shape stand up?","folded edges add strength, so the shape can stand",["folding makes paper thinner and weaker","folding makes paper heavier so it falls","folding makes paper slippery"],"Folds stiffen the paper, so a paper shape can stand on its own.","4881c5a55302fe48"],
+    ["Which way should you carry scissors safely in class?","with the blades closed and pointing down",["with the blades open and pointing up","swinging them by your side while walking","handing them to a friend with the blades open"],"Closed blades pointing down keep you and others safe when you walk.","7b1099f3df48782c"],
+    ["Why do we cut paper slowly along a line?","to cut neatly and keep the shape we planned",["to make the cut last longer","to use up more paper","to finish the class sooner"],"Cutting slowly along the line keeps the edge neat and the shape as planned.","bf789605abd583d4"],
+    ["Why should we wipe clay off our hands before touching paper?","so the clay does not stain or wet the paper",["because paper melts when it touches clay","so the clay can be used as paint","so the paper gets heavier and stronger"],"Clay on the hands can stain paper or make it wet, so we clean our hands first.","48be9aacee27e21c"],
+    ["Which word means rolling a strip of paper into a spiral?","curling",["folding","cutting","pressing"],"Curling means making a strip of paper turn round like a spiral.","de9aa4f1ad7d9c42"],
+    ["How can you explain to a foreigner how you joined two clay pieces?","I put slip on both pieces and pressed them together.",["I tied the two pieces together with string.","I taped them together with paper.","I melted the clay with hot water to join it."],"A clear explanation says what you used and what you did, in order.","57f069ed375d504e"],
+    ["Which English word means the Japanese art of folding paper into shapes?","origami",["paper cutting","paper weaving","paper painting"],"Origami is the Japanese art of folding paper, and the English word is the same.","aac51741098452f1"],
+    ["What happens if you join two clay pieces without slip?","the pieces may come apart after they dry",["the pieces melt into one stone","the pieces turn into paint","the clay becomes lighter and softer"],"Without slip, the joint is weak and can separate when the clay dries.","16db8d66bc5dfd20"],
+    ["Which word means pressing and folding clay with your hands to make it smooth?","kneading",["rolling","pinching","slipping"],"Kneading means pressing, folding, and pushing clay with the hands to make it soft.","d1008ef53dbc1f40"],
+    ["Why do we fold paper in half before cutting out a shape?","so both sides match when we open it",["so the paper can be painted on one side only","so the paper becomes stronger","so the scissors cut faster"],"Folding in half and cutting gives a shape that matches on both sides when opened.","55d865de12709cb4"]
+  ]
+}

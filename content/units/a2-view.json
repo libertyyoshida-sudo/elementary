@@ -1,0 +1,42 @@
+{
+  "id": "a2-view",
+  "g": 2,
+  "s": "art",
+  "t": "Looking at and talking about works",
+  "ja": "作品を見る",
+  "status": "beta",
+  "words": [
+    ["appreciation (kanshō, 鑑賞)","鑑賞"],
+    ["maker (the person who made it)","つくった人"],
+    ["title (name of a work)","作品名"],
+    ["opinion","意見"],
+    ["feeling","感じ"],
+    ["respect","大切にすること"],
+    ["exhibition (tenrankai, 展覧会)","展覧会"],
+    ["calm","落ち着いた"],
+    ["detail","細かいところ"],
+    ["compare","比べること"]
+  ],
+  "qs": [
+    ["What does looking at and talking about works (kanshō, 鑑賞) mean?","enjoying a work and saying what we notice and feel about it",["copying the work exactly","grading the work with points","hiding the work from other people"],"Kanshō means enjoying art and sharing what we see and feel about it.","9ee3881c509d20c4"],
+    ["Which is a good way to start talking about a friend's work?","say a color or shape you noticed and like",["say that your own work is better","say the work is ugly","say nothing and walk away"],"Starting with something specific you like makes a kind and useful comment.","d1157f9d36ccb80b"],
+    ["Why do we say what we like about a work?","to respect the maker and share our feelings about it",["to win a contest for the class","to make the maker stop working","to avoid talking about our own work"],"Saying what we like shows respect and helps the maker feel good about the work.","44151f869ed8cc56"],
+    ["How can you describe the colors of a work?","say which colors are used and where they are",["say only how much the work costs","say only who made it","say only that it is big"],"Naming the colors and where they are gives clear, useful details.","9904d9951c24087a"],
+    ["Why do we ask the maker a question about their work?","to learn what they thought and tried while making it",["to test whether they remember the title","to show that we already know everything","to make them change the work"],"A question helps us understand the maker's ideas and choices.","52fa5dc73f388733"],
+    ["Which word describes a work with soft colors and few lines?","calm",["noisy","busy","angry"],"Soft colors and few lines give a quiet, calm feeling.","610745735a1e347d"],
+    ["Why do we walk around a clay or box work when we look at it?","to see its shape from every side",["to test whether it is heavy","to find the maker's name underneath","to check whether the glue is cold"],"Looking from all sides shows the shape, which matters for 3D works.","fee30b97f7526144"],
+    ["Why should we listen to other people's opinions about our work?","to learn new ideas and see our work in a new way",["because the teacher will grade the opinions","because we must agree with everyone","because others always know more than we do"],"Other people's opinions can show us things we did not notice ourselves.","8d6f056ac42ae96e"],
+    ["Which question helps you learn more about a work?","What did you use for the top part?",["How much did this cost in the shop?","Is it your birthday today?","Can I take it home with me?"],"Asking how the work was made helps you learn about its materials and methods.","fc8db2fa1b768c42"],
+    ["Which English word means looking at and enjoying works and talking about them? (kanshō, 鑑賞)","appreciation",["exhibition","competition","decoration"],"In English we call this activity art appreciation, or simply appreciation.","1630306143ef5d7f"],
+    ["Why do we display works at a school exhibition (tenrankai, 展覧会)?","so many people can look at and enjoy the works",["to sell all the works in one day","to hide the works from the teacher","to make the works smaller"],"An exhibition lets people see and enjoy each work.","43fa34556f33a2c1"],
+    ["Why might two people have different feelings about the same work?","because each person notices different colors and has different experiences",["because one of them is wrong about the work","because the work changes each time someone looks","because the work has two different titles"],"People notice different parts of a work, so their feelings can differ.","c585b940ca004cc2"],
+    ["Which sentence describes the feeling of a work?","This picture feels warm and happy because of the orange and yellow.",["This picture weighs one kilogram.","This picture is made of paper and glue.","This picture is hanging on the wall."],"A feeling sentence uses words like warm and happy and gives a reason.","d4a84f6e7cd99899"],
+    ["Why do we look at a work quietly for a while before talking?","to notice details like colors, shapes, and lines first",["to give the teacher time to leave","to finish the class sooner","to make the work look older"],"Looking first helps us notice many details before we share our thoughts.","0709a7aca9445981"],
+    ["How can you explain what you did when looking at a friend's work?","I looked at the colors and told my friend what I liked.",["I graded my friend's work with stars.","I covered the work so no one could see it.","I copied my friend's work at home."],"A good explanation says what you looked at and what you shared.","73826af23e07ac42"],
+    ["How is talking about a work different from just saying good?","you give reasons using what you see, like colors or shapes",["you talk louder and faster","you use only one word and stop","you use the same words for every work"],"Giving reasons shows what you really noticed, which is more helpful than one word.","65faf0ebf3202741"],
+    ["Why is it useful to notice what your friend tried to show?","it helps you understand the idea behind the work",["it proves your friend is better than you","it lets you copy the idea exactly","it means the work is finished"],"Understanding the idea behind a work helps you enjoy it more.","76c08cd111ef824f"],
+    ["Which word means the person who made a work?","maker",["judge","teacher","buyer"],"A maker is the person who creates a work, such as a painting or a clay shape.","f0a64acda1193d03"],
+    ["How can you describe the shape of a part in a work?","say whether it is round, long, or pointed",["say how old it is","say how it smells","say how much it weighs"],"Describing shapes with simple words like round or pointed makes your comment clear.","ebe497dc02393e64"],
+    ["Why is it helpful to compare two works?","to notice different colors, shapes, and ideas",["to decide which work is heavier","to find out who made the most mess","to make both works the same size"],"Comparing works helps us notice differences and think about why they look different.","dd5220ea72a8159f"]
+  ]
+}
