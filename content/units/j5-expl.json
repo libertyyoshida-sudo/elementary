@@ -1,0 +1,42 @@
+{
+  "id": "j5-expl",
+  "g": 5,
+  "s": "japanese",
+  "t": "Explanatory and argument texts",
+  "ja": "説明文・論説文",
+  "status": "beta",
+  "words": [
+    ["explanatory text (説明文)","説明文"],
+    ["argument text (論説文)","論説文"],
+    ["main point","中心"],
+    ["evidence, reason","根拠・理由"],
+    ["conclusion","結論"],
+    ["claim, main opinion","主張"],
+    ["example","例"],
+    ["to save, to be careful","大切に使う"],
+    ["shortage","不足"],
+    ["contrast (but, however)","対比"]
+  ],
+  "qs": [
+    ["Read the passage: 「わたしたちが毎日使う水は、川やダムからとどきます。しかし、雨が少ない年には、水が足りなくなることがあります。そのため、水を大切に使う工夫が必要です。」 What is the main point?","We should use water carefully, because it can run short.",["Water is free and never runs out.","Rain is bad for people.","Dams are only for fun."],"The passage says water can run short, so we need to use it carefully.","813f73819e79f246"],
+    ["Read the passage: 「わたしたちが毎日使う水は、川やダムからとどきます。しかし、雨が少ない年には、水が足りなくなることがあります。そのため、水を大切に使う工夫が必要です。」 Why must we use water carefully?","Because in dry years there may not be enough water.",["Because water is blue.","Because rivers are long.","Because dams are very big."],"The reason is given in the second sentence: dry years can mean a shortage.","494a6985b3997721"],
+    ["Read the passage: 「わたしたちが毎日使う水は、川やダムからとどきます。しかし、雨が少ない年には、水が足りなくなることがあります。そのため、水を大切に使う工夫が必要です。」 What does 「そのため」 show?","It introduces the result of the shortage: we must find ways to save water.",["It introduces a joke.","It repeats the first sentence exactly.","It ends the story with a surprise."],"そのため means 'because of this', so the last sentence follows from the shortage.","ca3266bcc7b8fbf8"],
+    ["Read the passage: 「わたしたちが毎日使う水は、川やダムからとどきます。しかし、雨が少ない年には、水が足りなくなることがあります。そのため、水を大切に使う工夫が必要です。」 What does 「工夫」 mean here?","Ideas or ways to make something better.",["A mistake.","A sad feeling.","A very big building."],"工夫 means finding a clever way to do something, such as saving water.","c6379535b86d6d38"],
+    ["Read the passage: 「わたしたちが毎日使う水は、川やダムからとどきます。しかし、雨が少ない年には、水が足りなくなることがあります。そのため、水を大切に使う工夫が必要です。」 Where does the water we use come from?","Rivers and dams.",["Only from the sea.","From shops that sell bottles.","From the sky only, every day."],"The first sentence says the water comes from rivers and dams.","0c10984cb652024e"],
+    ["Read the passage: 「ペンギンは南の海にすむ鳥です。空を飛ぶことはできませんが、水の中ではとても速く泳ぎます。ペンギンは、つばさをひれのように使って泳ぐのです。」 What is the main idea?","Penguins cannot fly, but they swim very well.",["Penguins fly faster than birds in the sky.","Penguins live only on land.","Penguins use their wings to walk."],"The passage contrasts flying with swimming and explains that penguins are strong swimmers.","e175d22a17df6284"],
+    ["Read the passage: 「ペンギンは南の海にすむ鳥です。空を飛ぶことはできませんが、水の中ではとても速く泳ぎます。ペンギンは、つばさをひれのように使って泳ぐのです。」 What do penguins use their wings for in the water?","They use them like fins to swim.",["They use them to fly.","They use them to dig holes.","They use them to keep warm."],"The passage says the wings are used like fins, which helps penguins swim.","faca32c426efcf0a"],
+    ["Read the passage: 「ペンギンは南の海にすむ鳥です。空を飛ぶことはできませんが、水の中ではとても速く泳ぎます。ペンギンは、つばさをひれのように使って泳ぐのです。」 What is the writer contrasting?","Flying in the sky and swimming in the water.",["Birds and fish.","Penguins and humans.","Summer and winter."],"The passage contrasts what penguins cannot do (fly) with what they do well (swim).","5d7c0d6c68dfbcd9"],
+    ["Read the passage: 「ペンギンは南の海にすむ鳥です。空を飛ぶことはできませんが、水の中ではとても速く泳ぎます。ペンギンは、つばさをひれのように使って泳ぐのです。」 Where do penguins live, according to the passage?","In the southern seas.",["In the desert.","In the mountains.","In big cities."],"The first sentence says penguins live in the sea in the south.","d2aa3f07308bd17e"],
+    ["Read the passage: 「ペンギンは南の海にすむ鳥です。空を飛ぶことはできませんが、水の中ではとても速く泳ぎます。ペンギンは、つばさをひれのように使って泳ぐのです。」 Why does the writer compare the wings to fins?","To help readers picture how penguins swim.",["To show that penguins are fish.","To say that penguins can fly.","To describe the color of penguins."],"A comparison helps readers imagine how the wings work when penguins swim.","3ce8f0f62dada0ec"],
+    ["Read the passage: 「まちの図書館には、子どもが気軽に来られる広い部屋があります。そこでは、本を読むだけでなく、友だちと話し合う活動もできます。図書館は、人と人がつながる場所でもあります。」 What is the main point?","A library is a place where people read and connect with each other.",["A library is only for old people.","A library is quiet and no one talks.","A library sells books."],"The last sentence states the main idea: the library connects people.","24d595f8b94af58f"],
+    ["Read the passage: 「まちの図書館には、子どもが気軽に来られる広い部屋があります。そこでは、本を読むだけでなく、友だちと話し合う活動もできます。図書館は、人と人がつながる場所でもあります。」 What can people do in the library besides reading?","Talk and discuss with friends.",["Sleep for a long time.","Buy food.","Play soccer inside."],"The second sentence says people can discuss with friends as well as read.","6750c68b248a9b18"],
+    ["Read the passage: 「まちの図書館には、子どもが気軽に来られる広い部屋があります。そこでは、本を読むだけでなく、友だちと話し合う活動もできます。図書館は、人と人がつながる場所でもあります。」 Why is the last sentence important?","It states the writer's main idea.",["It is a joke for the reader.","It adds a fact about dogs.","It asks the reader to close the book."],"Writers often place the main idea at the end of a passage, and this one does.","8f4b12c00d98548f"],
+    ["Read the passage: 「まちの図書館には、子どもが気軽に来られる広い部屋があります。そこでは、本を読むだけでなく、友だちと話し合う活動もできます。図書館は、人と人がつながる場所でもあります。」 What does 「気軽に」 mean?","Easily, without worrying.",["Slowly and carefully.","With a lot of money.","In secret."],"気軽に means that children can come easily, without worrying about anything.","f40d5fb9f26038a3"],
+    ["Read the passage: 「まちの図書館には、子どもが気軽に来られる広い部屋があります。そこでは、本を読むだけでなく、友だちと話し合う活動もできます。図書館は、人と人がつながる場所でもあります。」 How is the passage organized?","It describes the library, then what people can do, then the main idea.",["It is a list of rules.","It is a story about a dog.","It is a diary entry."],"The passage moves from a description to activities to the main point.","676adbe5ac5b3e27"],
+    ["Read the passage: 「わたしたちは、買い物のときにマイバッグを使うとよいと思います。ごみを減らすことができるからです。レジぶくろを使わない人が増えると、ごみの量も減ると考えられています。」 What does the writer think?","We should bring our own bags when shopping.",["Plastic bags are always the best choice.","Shopping is bad for people.","Bags should be thrown away after one use."],"The first sentence is the writer's claim, or main opinion.","c2cd749563d02ad4"],
+    ["Read the passage: 「わたしたちは、買い物のときにマイバッグを使うとよいと思います。ごみを減らすことができるからです。レジぶくろを使わない人が増えると、ごみの量も減ると考えられています。」 What reason does the writer give?","Because it can reduce garbage.",["Because bags are cheap.","Because bags are pretty.","Because shops ask for money."],"The second sentence gives the reason: it can reduce garbage.","4a68b96fcad009a5"],
+    ["Read the passage: 「わたしたちは、買い物のときにマイバッグを使うとよいと思います。ごみを減らすことができるからです。レジぶくろを使わない人が増えると、ごみの量も減ると考えられています。」 Which sentence is the claim?","The first sentence.",["The second sentence.","The third sentence.","No sentence is a claim."],"The claim is the opinion stated at the beginning: bring your own bags.","1d1332ef892ec3e3"],
+    ["Read the passage: 「わたしたちは、買い物のときにマイバッグを使うとよいと思います。ごみを減らすことができるからです。レジぶくろを使わない人が増えると、ごみの量も減ると考えられています。」 How does the writer support the claim?","With a reason, and the idea that less garbage follows.",["With a poem.","With a joke.","With a quote from a famous person."],"The writer gives a reason and then an idea about what happens when more people act this way.","8b2583550bdec645"],
+    ["Read the passage: 「わたしたちは、買い物のときにマイバッグを使うとよいと思います。ごみを減らすことができるからです。レジぶくろを使わない人が増えると、ごみの量も減ると考えられています。」 Why does the writer explain the garbage idea in the last sentence?","To support the claim with a wider result, so readers believe it.",["To change the topic to shopping hours.","To end the essay with a question only.","To show that bags are expensive."],"Adding a wider result makes the reason more convincing.","58e172b6935e6dda"]
+  ]
+}

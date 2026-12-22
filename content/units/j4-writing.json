@@ -1,0 +1,43 @@
+{
+  "id": "j4-writing",
+  "g": 4,
+  "s": "japanese",
+  "t": "Writing reports: structure, facts, and 5W1H",
+  "ja": "作文・報告文",
+  "status": "beta",
+  "words": [
+    ["report","報告文（調べたことを伝える文）"],
+    ["fact","事実"],
+    ["opinion","意見"],
+    ["5W1H","いつ・どこ・だれ・なに・なぜ・どのように"],
+    ["heading","見出し"],
+    ["source","情報の出どころ（出典）"],
+    ["summary","まとめ"],
+    ["paragraph","段落"],
+    ["graph","グラフ"],
+    ["investigation","調べること"]
+  ],
+  "qs": [
+    ["What are the three parts of a report, in order?","Beginning (why you investigated), middle (facts), ending (summary and thoughts).",["Ending, middle, beginning.","Only facts, with no beginning or ending.","Opinions first, then facts."],"A report usually starts with the reason, gives the facts, and ends with a summary.","6b7f41e542229d47"],
+    ["Which sentence is a FACT?","Cherry trees bloom in spring in many parts of Japan.",["Cherry trees are the most beautiful trees.","Cherry trees should be planted in every school.","Cherry blossoms are fun to look at."],"A fact can be checked, while the other sentences give the writer's feelings or ideas.","d1f8135d2616d72b"],
+    ["Which sentence is an OPINION?","I think our park is the nicest place to play.",["Our park has a pond and two benches.","The park opens at seven in the morning.","The park is in the center of our town."],"I think shows the writer's own view, so it is an opinion.","8b88062e15f81565"],
+    ["In 5W1H, what does 「どのように」 (how) ask about?","The way or method of something.",["The place where something happened.","The time when it happened.","The person who did it."],"どのように asks about the way or method of what happened.","cc87831d2f9cf010"],
+    ["Which 5W1H word asks about a person?","だれ",["どこ","いつ","なに"],"だれ asks about a person, while どこ asks about place.","88a5ce9f315b221a"],
+    ["Which 5W1H word asks about time?","いつ (when)",["どこ (where)","だれ (who)","なぜ (why)"],"いつ asks about when something happened.","fbf2e7a11b6535d1"],
+    ["Why is 「なぜ」 (why) important in a report?","It explains the reason behind what happened.",["It names the place.","It counts the people.","It gives the time."],"The reason helps readers understand the situation clearly.","25a72b6b6c7c6a35"],
+    ["Why should a report answer 5W1H questions?","So that readers understand the whole situation clearly.",["So the report is longer than others.","So the writer can hide the facts.","So the report can skip the reason."],"Answering the 5W1H questions gives readers a complete picture.","1716468d9cac002d"],
+    ["Why should a report say where its information came from?","So readers can check the information themselves.",["So the writer can earn more money.","So the report becomes a poem.","So readers do not need to read the report."],"Showing the source lets readers check whether the facts are correct.","5d2d87e0aece253b"],
+    ["How do you show the source of a fact in a report?","Write the book title, website, or person you asked at the end.",["Write only your own name.","Write the date you were born.","Do not show any source."],"Listing the source at the end lets readers find the same information.","40c551b68192bf07"],
+    ["Which phrase introduces a summary?","まとめると",["たとえば","ところで","しかし"],"まとめると introduces the main points in short, so it signals a summary.","82382c9014dfa50f"],
+    ["What does 「たとえば」 do in a sentence?","It gives an example.",["It shows a time order.","It ends the report.","It adds a surprise."],"たとえば introduces an example to make the idea clearer.","5476c91fb2a9dd9c"],
+    ["Why do writers say 「〜と思います」 for an opinion?","To show that it is their own idea, not a fact.",["To make the sentence shorter.","To prove the idea is true.","To make the report sound like a poem."],"「〜と思います」 shows that the statement is the writer's opinion.","7230f52bbdd7d2ce"],
+    ["What is the main purpose of a 報告文?","To tell others what you found out in your investigation.",["To sell a product to readers.","To tell only a made-up story.","To write a poem about feelings."],"A 報告文 shares the results of a study with other people.","06aa6fe2ce2c32f7"],
+    ["What is a 見出し (heading) in a report?","A short title for a section.",["A picture drawn at the end.","A list of sources.","The writer's name."],"A heading helps readers find each section quickly.","4debffe1a7742dd3"],
+    ["What is a good rule for a paragraph (段落)?","One paragraph is about one main topic.",["Put many topics in one paragraph.","Write one very long sentence.","Use no sentences at all."],"Keeping one topic in each paragraph makes the report clear.","5e6cbc7ec4c6a98d"],
+    ["Which is a good source for a report about our school?","An interview with a teacher or a school record.",["A rumor a friend heard.","A dream you had last night.","A guess without checking."],"A teacher's words or a school record can be checked and are reliable.","cc0275840d9d7413"],
+    ["Why use a graph in a report?","To show numbers clearly so readers can compare them.",["To make the report longer.","To decorate the report.","To hide the numbers from readers."],"A graph helps readers see and compare numbers quickly.","1a4e61d46fdd9fd0"],
+    ["How can you make a report easy to read?","Use headings and short paragraphs.",["Use one very long paragraph.","Put all facts into one sentence.","Hide the main point in the middle."],"Headings and short paragraphs help readers follow the structure.","54fdce75b80d9594"],
+    ["Why do you write a summary at the end of a report?","To repeat the main points for the reader.",["To add new facts that were not checked.","To say goodbye to the teacher.","To make the last page look colorful."],"A summary helps readers remember the most important points.","6a12669353fde1ee"],
+    ["How do you begin a report about a school trip?","State what you investigated and why.",["Start with a joke about the bus.","Start with an unrelated story about dogs.","Start with your favorite food only."],"The beginning should tell the reader the topic and the reason for the investigation.","a2260f555db7cfd6"]
+  ]
+}

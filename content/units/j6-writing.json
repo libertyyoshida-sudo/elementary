@@ -1,0 +1,41 @@
+{
+  "id": "j6-writing",
+  "g": 6,
+  "s": "japanese",
+  "t": "Writing an opinion essay (iken-bun)",
+  "ja": "意見文",
+  "status": "beta",
+  "words": [
+    ["opinion essay (意見文)","意見文"],
+    ["claim (主張)","主張"],
+    ["reason (理由)","理由"],
+    ["example (例)","例"],
+    ["counter-argument (反論)","反論"],
+    ["introduction (序論)","序論"],
+    ["body (本論)","本論"],
+    ["conclusion (結論)","結論"]
+  ],
+  "qs": [
+    ["What is the 主張 (claim) in a 意見文 (opinion essay)?","The main opinion the writer wants readers to agree with.",["A list of facts from a book.","A short story at the beginning.","The writer's name at the end."],"The claim is the writer's main opinion, and the reasons and examples support it.","05eebeb3e71d2de3"],
+    ["What is the purpose of a 理由 (reason) in a 意見文?","To explain why the claim is true.",["To end the writing politely.","To make the title longer.","To quote a famous person's name."],"A reason gives the logic that supports the claim.","3f37815bd2429d5f"],
+    ["What is an 例 (example) in a 意見文?","A specific case that makes a reason clear.",["A question asked to the reader.","A sentence repeated three times.","A number placed in the title."],"An example is a concrete case, such as a real event, that helps readers understand the reason.","e71dcdd82a0d2aa2"],
+    ["Which word is best for starting an example?","たとえば",["しかし","だから","ところで"],"「たとえば」 means 'for example' and introduces a specific case.","3e276ca3a66a1afa"],
+    ["Which word is best for starting a counter-argument (反論)?","しかし",["だから","たとえば","また"],"「しかし」 means 'however' and introduces a different view or a problem.","d03d93f4c2ef26b0"],
+    ["Why should a 意見文 include a counter-argument (反論)?","To show you considered other views, which makes your claim more convincing.",["To make your opinion less clear.","To make the essay longer by repeating yourself.","To avoid giving any reasons."],"Answering other views shows that your claim is well thought out.","932a2f164fd4237c"],
+    ["Where should the claim (主張) usually be placed in a 意見文?","Usually in the introduction (序論), and often repeated in the conclusion.",["Only after a long story.","In the middle of the reasons.","Only in a footnote at the very bottom."],"Readers should know your opinion early, so the claim is usually stated in the introduction.","dc90dde0e75009d7"],
+    ["What should the 結論 (conclusion) do?","Restate the claim and sum up the main reasons.",["Introduce a brand-new topic.","Tell a funny story.","Ask many questions with no answer."],"The conclusion reminds readers of the claim and finishes the writing clearly.","af93dd879a1fce3a"],
+    ["Which sentence states a fact that can be checked?","Mount Fuji is 3,776 meters high.",["Mount Fuji is the most beautiful mountain.","Everyone should climb Mount Fuji.","Mount Fuji is too tall to be fun."],"A fact can be checked with numbers or records; the others are opinions.","fda7089847b30aad"],
+    ["Which is the best evidence for a reason?","A number from a report or a clear example.",["A rumor that a friend heard.","A feeling that it must be true.","The same sentence written three times."],"Good evidence can be checked, such as numbers or real examples.","f6ca6e6c07d41fe8"],
+    ["How many main parts does a 意見文 usually have?","Usually three: introduction (序論), body (本論), and conclusion (結論).",["One: only the claim.","Two: a question and an answer.","Five parts, all the same length."],"Most 意見文 are organized into an introduction, a body, and a conclusion.","5947572a91c5ee67"],
+    ["Why should you write 「わたしは…と考える」 in a 意見文?","To show clearly that the sentence is your opinion.",["To make the sentence shorter.","To prove that the sentence is a fact.","To ask the reader a question."],"This phrase marks the sentence as your own opinion, which readers can then agree with or question.","b8071c96c5fc2828"],
+    ["How can you politely disagree with another view in a 意見文?","Say 'Some people think…', then give 'However, …' and your reason.",["Say only 'You are wrong.'","Ignore the other view completely.","Change the subject to lunch."],"Stating the other view fairly and then responding with reasons is respectful and convincing.","07a57f6b6234be76"],
+    ["What is the difference between a reason and an example?","A reason explains why the claim is true; an example shows a specific case.",["They are exactly the same thing.","A reason is always a number.","An example is always a question."],"A reason gives the logic, and an example makes the reason concrete.","4abf3db242bd228c"],
+    ["What does 「なぜなら」 introduce?","A reason for the claim.",["A conclusion.","A new example.","A counter-argument."],"「なぜなら」 means 'because' and introduces the reason for the claim.","ac3a88b5e72105eb"],
+    ["Which sentence is a good claim (主張) for a 意見文?","I think students should read at least one book each week.",["Schools exist in many countries.","Students go to school in the morning.","Mornings are cold in winter."],"A good claim is an opinion that can be supported with reasons.","6ea556123cf072eb"],
+    ["Why is a 結論 (conclusion) needed in a 意見文?","To remind readers of the claim and finish clearly.",["To add a new reason at the very end.","To make the essay longer.","To hide the claim from readers."],"A conclusion gathers the main points so the reader knows what the writer wants.","6b4253e7ef5f2bc0"],
+    ["What is the 本論 (body) used for?","To give reasons and examples that support the claim.",["To say goodbye to readers.","To state the title of the essay.","To list the writer's hobbies."],"The body is the middle part, where the writer develops the reasons with examples.","d3dd8756d7957813"],
+    ["Why should a 意見文 have a clear structure?","So the reader can follow the writer's thinking easily.",["So that the writing looks longer.","So that the writer can avoid giving reasons.","So that the title can be hidden."],"A clear structure helps readers see how the claim, reasons, and examples connect.","dfdf4a63c107940c"],
+    ["What is a 反論 (counter-argument) in a 意見文?","An opposite opinion that the writer considers and answers.",["A list of friends who agree.","A claim repeated at the start.","A question with no answer."],"A counter-argument is an opposing view, which the writer answers to strengthen their claim.","d116c563ea4a5175"],
+    ["What does the 序論 (introduction) do?","It introduces the topic and the writer's claim.",["It repeats the conclusion word for word.","It lists all the examples.","It ends with a thank-you message."],"The introduction tells readers what the topic is and what the writer thinks about it.","87b98f953623685f"]
+  ]
+}

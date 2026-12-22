@@ -1,0 +1,43 @@
+{
+  "id": "j4-speech",
+  "g": 4,
+  "s": "japanese",
+  "t": "Group discussion: roles, agreeing, and summarizing",
+  "ja": "話し合い",
+  "status": "beta",
+  "words": [
+    ["discussion","話し合い"],
+    ["moderator","司会（進行役）"],
+    ["recorder","記録係"],
+    ["agree","賛成する"],
+    ["disagree","反対する"],
+    ["summary","まとめ"],
+    ["reason","理由"],
+    ["topic","話題"],
+    ["polite","ていねいに"],
+    ["opinion","意見"]
+  ],
+  "qs": [
+    ["What is the main job of the 司会 (moderator) in a 話し合い?","To keep the discussion moving and let everyone speak.",["To decide the answer alone.","To speak more than anyone else.","To bring snacks for everyone."],"The moderator guides the discussion so that it runs smoothly and fairly.","0bca2a5f4a78c67b"],
+    ["What does a 記録係 (recorder) do?","Writes down the main ideas that were said.",["Stops other people from speaking.","Decides the final answer.","Sends the group home early."],"The recorder takes notes so the group can remember what was discussed.","22239ae6085ee8b8"],
+    ["How can you agree politely with someone?","「〇〇さんの意見に賛成です。」 and then add your own point.",["Say nothing and look away.","Say 'That is wrong' and leave.","Laugh and change the topic."],"Saying you agree first shows respect, and then you can add your own idea.","570da4f6ab69b694"],
+    ["How can you disagree politely?","「その考えも分かります。でも、私は〜と思います。」",["「それは変です。」 and stop listening.","「どうでもいいです。」","「あなたはいつも間違っています。」"],"You first accept the other idea, then say your own view kindly.","73895f44c205baad"],
+    ["Why is 「その考えも分かります。でも」 a polite way to disagree?","It respects the other idea before sharing your own.",["It ends the discussion right away.","It makes everyone laugh.","It changes the topic to lunch."],"Showing that you understand the other idea makes your disagreement easier to hear.","f008359a68540db1"],
+    ["Which phrase helps you summarize what was said?","「つまり、〜ということですね。」",["「ところで、〜」","「たとえば、〜」","「それは違う。」"],"つまり means in short, so it is used to sum up what people said.","8568d5f4f41048d1"],
+    ["Why is a summary useful at the end of a discussion?","So everyone understands what was decided.",["So the discussion can continue for hours.","So nobody needs to speak.","So the teacher can leave early."],"A summary makes sure everyone agrees on the result.","3a5ea329e9d4d3b0"],
+    ["How do you ask someone for their opinion politely?","「〇〇さんは、どう思いますか。」",["「まだ何も言わないで。」","「あなたの意見は聞きません。」","「早く言って。」"],"Asking a question politely invites the other person to share.","cb1e6f1d5095dc1f"],
+    ["What is a basic rule of a 話し合い?","One person speaks at a time, and the others listen.",["Everyone talks at the same time.","The loudest person speaks the most.","Only the teacher is allowed to speak."],"Listening to each other is necessary so that all ideas can be heard.","c2f073935d60774e"],
+    ["What should you do before giving your own opinion?","Listen carefully to the other people's ideas.",["Shout your idea first.","Interrupt the speaker.","Leave the group until it ends."],"Listening first helps you respond to what others actually said.","0d37076f3e9eae3c"],
+    ["Why should you give a reason with your opinion?","So others can understand your idea and think about it.",["So your opinion is harder to understand.","So you can talk longer than others.","So nobody has to reply."],"A reason helps others see why you think so, which makes the discussion better.","2ad0fdce59a58461"],
+    ["What is the 話題 (topic) of a discussion?","The subject being talked about.",["A snack shared by the group.","A rule about the classroom.","A timer for each speaker."],"The topic is the main subject that the group is discussing.","e8bfcbe57f2c944a"],
+    ["Which statement is an OPINION in a discussion?","I think we should have a longer lunch break.",["Lunch starts at 12:10 every day.","Our class has 30 students.","We have five classes today."],"I think shows the speaker's own idea, so it is an opinion.","616b2c56751ff2e2"],
+    ["What does 賛成 (さんせい) mean?","To agree.",["To oppose.","To ask a question.","To cancel."],"賛成 means agreeing with an idea, while 反対 means opposing it.","d79baff793484598"],
+    ["What does 反対 (はんたい) mean?","To oppose or disagree.",["To agree completely.","To repeat the idea.","To be silent."],"反対 means disagreeing with an idea.","2cef6a7cba5cec3f"],
+    ["How can you politely ask someone to say it again slowly?","「もう一度、ゆっくり言ってもらえますか。」",["「黙って聞いて。」","「そんなことも分からないの。」","「早く。」"],"Asking politely with 「もう一度」 and 「ゆっくり」 is kind and clear.","09a8c28c6d218365"],
+    ["Why should the 司会 not decide everything alone?","So everyone has a fair chance to share ideas.",["So the discussion finishes in five minutes.","So the moderator can skip lunch.","So the teacher does not need to watch."],"A fair discussion gives every member a chance to speak.","720034357729b524"],
+    ["What should you do if you do not understand what someone said?","Ask a polite question to check.",["Pretend that you understand.","Leave the discussion quietly.","Answer for the speaker."],"Asking a question helps the group avoid misunderstandings.","ea30bcf5f59f3612"],
+    ["What is the main purpose of a 話し合い?","To share ideas and decide together.",["To win an argument against a friend.","To finish early and go home.","To find out who speaks the loudest."],"A 話し合い helps a group make a decision that everyone understands.","01b4bcd41aa643ff"],
+    ["Which word is used to give a reason?","なぜなら",["たとえば","さて","しかし"],"なぜなら introduces the reason for what you said, like because.","fe24b9b994cbc08a"],
+    ["How can you add to someone's idea politely?","「〇〇さんの意見に付け足して、〜と思います。」",["Repeat their words exactly and sit down.","Say 'That is not what I meant' and leave.","Change the topic to a new game."],"Adding to another idea shows that you listened and want to build on it.","1d38c2382af94ecb"]
+  ]
+}

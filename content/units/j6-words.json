@@ -1,0 +1,41 @@
+{
+  "id": "j6-words",
+  "g": 6,
+  "s": "japanese",
+  "t": "Changing words and vocabulary",
+  "ja": "言葉の変化と語彙",
+  "status": "beta",
+  "words": [
+    ["Japanese-origin word (和語)","和語"],
+    ["Chinese-origin word (漢語)","漢語"],
+    ["loanword from another language (外来語)","外来語"],
+    ["honorific language (敬語)","敬語"],
+    ["respectful form (尊敬語)","尊敬語"],
+    ["humble form (謙譲語)","謙譲語"],
+    ["polite form (丁寧語)","丁寧語"],
+    ["dialect (方言)","方言"],
+    ["standard Japanese (共通語)","共通語"]
+  ],
+  "qs": [
+    ["What is 外来語 (gairaigo)?","A word borrowed from another language, usually written in katakana.",["A word made from Chinese kanji.","A polite form used with teachers.","A word used only in one region."],"外来語 came into Japanese from other languages, such as English, and are usually written in katakana.","e43119edfb219eda"],
+    ["Which word is a 外来語?","テーブル (table)",["つくえ (desk, a Japanese-origin word)","学校 (school, a Chinese-origin word)","やま (mountain, a Japanese-origin word)"],"テーブル comes from the English word 'table' and is written in katakana.","d0877261d1df4a12"],
+    ["「学校」 is which kind of word?","漢語 (Chinese-origin word)",["和語 (Japanese-origin word)","外来語 (loanword)","方言 (dialect)"],"「学校」 is made of two kanji from Chinese, so it is a 漢語.","1c3ff895a2ab9610"],
+    ["Which word is a 和語 (Japanese-origin word)?","はな (flower)",["花弁 (petal)","フラワー (flower)","花瓶 (vase)"],"「はな」 is a native Japanese word, while 花弁 and 花瓶 are Chinese-origin words and フラワー is a loanword.","217bb4e38ed1a3d2"],
+    ["Why are 外来語 usually written in katakana?","To show that they came from another language.",["Because they are older than kanji.","Because katakana is easier for adults to read.","Because only children use them."],"Katakana is used for words from other languages, so readers can see they came from outside Japan.","dbd2c116e33ec980"],
+    ["The 尊敬語 (respectful form) of 「食べる」 is…","召し上がる (めしあがる)",["いただく (humble form)","食べます (polite form)","食べてあげる"],"召し上がる shows respect for the person who eats, so it is a 尊敬語.","ac178d6d0fdac710"],
+    ["The 謙譲語 (humble form) of 「見る」 is…","拝見する (はいけんする)",["ご覧になる (respectful form)","見ます (polite form)","見てもらう"],"拝見する lowers the speaker's action to show respect to the person they are speaking to.","7abbedab8c74305b"],
+    ["The 謙譲語 (humble form) of 「行く」 is…","伺う (うかがう)",["いらっしゃる (respectful form)","行かれる (respectful form)","行きます (polite form)"],"伺う is a humble word for 行く, used when you go to someone else's place.","55568beca8ac63cf"],
+    ["The 尊敬語 (respectful form) of 「言う」 is…","おっしゃる",["申す (humble form)","言います (polite form)","言ってあげる"],"おっしゃる shows respect when talking about what a teacher or a customer says.","b68f58acfbb9cac3"],
+    ["Which is the 尊敬語 (respectful form) of 「来る」?","いらっしゃる",["参る (humble form)","来ます (polite form)","来てあげる"],"いらっしゃる shows respect for the person who comes, so it is a 尊敬語.","c4be0be12cbf03e6"],
+    ["Which is a 丁寧語 (polite form)?","行きます (ikimasu)",["いらっしゃる (respectful form)","伺う (humble form)","召し上がる (respectful form)"],"丁寧語 uses ます and です to be polite to the listener, so 行きます is a 丁寧語.","159e774a2b3155ca"],
+    ["Why do we NOT use 尊敬語 (honorific form) for our own family when speaking to a customer?","Because family is on our side (内), so we do not raise them above the customer.",["Because family members dislike polite words.","Because 尊敬語 is only used in writing.","Because customers do not know the family."],"Toward outsiders, we treat our own family as part of our side and do not use honorific words for them.","b48ba867572c33e7"],
+    ["Why do we use 尊敬語 (respectful form) when talking about our teacher's action?","To show respect for the person who does the action.",["To make the teacher feel younger.","To change the verb into a question.","To shorten the sentence."],"尊敬語 raises the status of the person who acts, so we show respect to them.","513d07a9cd9eba0d"],
+    ["What is 方言 (hōgen, dialect)?","A way of speaking used in one particular region.",["A foreign language learned at school.","A special written style for poems.","A new word invented on television."],"方言 are local words and accents that differ from standard Japanese in each area.","ed6923e0f70a0695"],
+    ["What is 共通語 (kyōtsūgo, standard Japanese)?","The Japanese that people across the country can understand.",["Japanese spoken only in Tokyo.","Old Japanese used only in books.","A language spoken by foreigners in Japan."],"共通語 lets people from different regions understand each other.","865c10ab27a16a56"],
+    ["「おおきに」 is a word from which dialect area?","関西 (Kansai)",["東北 (Tohoku)","九州 (Kyushu)","北海道 (Hokkaido)"],"おおきに is a common Kansai dialect expression that means thank you.","9a28b3259d68f1d3"],
+    ["Why do dialects differ from place to place?","Because people in separate areas changed their words in different ways.",["Because the government ordered each region to speak differently.","Because dialects were written in English.","Because dialects have no grammar."],"Dialects formed over time as separate groups of people used and changed words in their own ways.","ddc0e9e1da437689"],
+    ["Why do words change over time?","Because people use words in new ways as daily life changes.",["Because dictionaries forbid old words.","Because kanji were removed from schools.","Because only old people speak Japanese."],"Language changes as people's lives, tools, and ideas change, and new ways of using words spread.","d6a5d0cc4b2bbdec"],
+    ["「ノート」 is which kind of word?","外来語 (loanword from English 'note')",["和語 (Japanese-origin word)","漢語 (Chinese-origin word)","敬語 (honorific language)"],"「ノート」 comes from the English word 'note' and is written in katakana.","8f66a45ae1112a61"],
+    ["Which katakana spelling is correct for 'coffee'?","コーヒー",["コヒー","コーヒ","コフィー"],"Katakana shows a long vowel with a ー mark, so 'coffee' is written コーヒー.","be9bdaf3e9e154e9"]
+  ]
+}

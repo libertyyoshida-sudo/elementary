@@ -1,0 +1,40 @@
+{
+  "id": "j6-debate",
+  "g": 6,
+  "s": "japanese",
+  "t": "Exchanging opinions (iken kōkan)",
+  "ja": "意見交換",
+  "status": "beta",
+  "words": [
+    ["exchange of opinions (意見交換)","意見交換"],
+    ["summarize (まとめる)","まとめる"],
+    ["disagree politely (反対する)","反対する"],
+    ["reason (理由)","理由"],
+    ["evidence (根拠)","根拠"],
+    ["topic (話題)","話題"],
+    ["discussion (話し合い)","話し合い"],
+    ["respect (尊重)","尊重"]
+  ],
+  "qs": [
+    ["What is the purpose of 意見交換 (exchanging opinions)?","To share different opinions and understand each other better.",["To win every argument.","To stop others from speaking.","To read a book aloud."],"Discussion helps people learn from different ideas, not just to win.","ab527b9b9967e518"],
+    ["Why ask a question when someone has given an opinion?","To understand the reason behind their opinion.",["To change the topic quickly.","To show that you are bored.","To make the speaker stop talking."],"Asking why helps you understand their thinking before you respond.","5db3dd69815339f6"],
+    ["Which phrase is a polite way to disagree?","○○さんの意見もわかりますが、わたしは…と考えます。",["それは、ちがう。","そんなの、おかしいよ。","あなたの意見はまちがっている。"],"Saying that you understand the other idea first, then giving your own view, keeps the discussion respectful.","29980c8a37efb11b"],
+    ["What does it mean to summarize (まとめる) someone's opinion?","To say the main points in fewer words.",["To repeat every word the speaker said.","To add an unrelated story.","To say only 'I agree.'"],"A summary shortens the speaker's main points so everyone can check their understanding.","8e29d270b4d62a20"],
+    ["Why summarize someone's opinion during a discussion?","To check that you understood the others' points correctly.",["To make the meeting end faster by ignoring others.","To prove that you did not listen.","To change the topic to something else."],"A summary lets the speaker say whether you understood them correctly.","dbe4d3cbbeed7227"],
+    ["Why should you listen to the end before you respond?","To understand the whole opinion before you respond.",["To finish your own talk first.","To get a turn to speak quickly.","Because you should wait for your turn, even if you know the answer."],"If you wait until the speaker finishes, you can respond to what they really meant.","48611807a34ad93a"],
+    ["What is a good first step when forming your own opinion?","Decide what you think and find a reason for it.",["Copy a friend's opinion without thinking.","Wait until the meeting ends.","Choose an answer at random."],"A good opinion has a clear position and a reason you can explain.","3e18626e584f346b"],
+    ["Why should a group agree on the topic first?","So everyone talks about the same question.",["So the topic can be changed many times.","So nobody needs to talk.","So the teacher can leave early."],"A shared topic keeps the discussion focused and useful.","ec6117b59fb9f8a5"],
+    ["If someone's idea seems weak, what is the respectful response?","Ask what evidence or reason they have.",["Laugh at the idea.","Say the idea is stupid.","Ignore the idea completely."],"Asking for evidence respects the person and helps everyone think more deeply.","b982e924a15495b4"],
+    ["Which is a good way to start a discussion?","Say what the question is and what you think.",["Talk about your favorite food.","Start by shouting an answer.","Wait until everyone is tired."],"Stating the topic and your view gives others a clear starting point.","125df87241fc6b1f"],
+    ["Which question helps a discussion go deeper?","どうしてそう考えたのですか。 (Why do you think so?)",["今日の給食は何ですか。","もう話し合いは終わりですか。","お昼ごはんはどこで食べますか。"],"Asking 'why' invites a reason, which deepens the talk.","e1344bd2a585ba81"],
+    ["Why do we say 「わたしは…と考えます」 in a discussion?","To show that the opinion is yours, not a fact.",["To make the sentence a question.","To end the discussion quickly.","To show that you are certain it is true."],"The phrase marks your own opinion, so others can respond to it.","2d66a53361ef5d83"],
+    ["How do you make a discussion fair?","Give everyone a chance to speak.",["Let the loudest student speak most.","Let the teacher decide everything.","Skip the students who are shy."],"Fair turns let every member share their ideas.","c3639120bd86cf30"],
+    ["What does 「意見を出し合う」 mean?","To share opinions with each other.",["To hide opinions from others.","To take turns sleeping.","To vote for the teacher."],"「出し合う」 means that each person gives their own ideas to the group.","042d67894942d53d"],
+    ["What should you do if you disagree but want to keep a good relationship?","Respect the other person's feelings while stating your view.",["Stop talking to them completely.","Tell them loudly that they are wrong.","Pretend to agree and say nothing."],"Respect and clear reasons let you disagree without hurting the friendship.","75cf90f13c57d71d"],
+    ["Which sentence is a good way to summarize (まとめる)?","まとめると、〇〇さんは…と考えているのですね。",["わたしは、そう思いません。","ところで、昼ごはんは何にしますか。","はい。"],"A good summary repeats the other person's main point in your own words.","81e096386b902c83"],
+    ["How should you respond when you did not understand?","Ask a clear question, such as 'Could you explain more?'",["Stay silent and nod.","Say 'I don't care.'","Change to a different topic."],"Asking clearly helps the discussion move forward.","5c06864ee0207559"],
+    ["What does 「○○さんの意見に付け加えると」 do?","It builds on someone's idea by adding your own.",["It takes the idea as your own without credit.","It interrupts the speaker.","It changes the meeting time."],"Adding to someone's idea shows you listened and keeps the talk connected.","78d69695a0dfb9c9"],
+    ["Why should you say the reason for your opinion?","So others can understand and check your opinion.",["So the discussion ends quickly.","So you can win the argument.","So the teacher can grade you."],"A reason helps others understand your thinking and respond to it.","d6002cbfc60e1732"],
+    ["What helps a discussion stay on topic?","Looking back at the question and staying with it.",["Starting a new game.","Talking loudly over others.","Writing only your name on the paper."],"Returning to the question keeps everyone focused on the same goal.","5d14d8b8a89e748d"]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "j5-kanji",
+  "g": 5,
+  "s": "japanese",
+  "t": "Kanji (grade 5): readings",
+  "ja": "漢字（5年）",
+  "status": "beta",
+  "words": [
+    ["kanji","漢字"],
+    ["on reading (based on Chinese sounds)","音読み"],
+    ["kun reading (Japanese word)","訓読み"],
+    ["reading","読み方"],
+    ["compound word (two or more kanji)","熟語"],
+    ["okurigana (kana after a kanji)","送り仮名"],
+    ["grade 5 kanji","5年生の漢字"],
+    ["stroke count","画数"],
+    ["meaning","意味"]
+  ],
+  "qs": [
+    ["How do you read 「移動」 (to move from place to place)?","いどう",["いとう","いろう","いかい"],"移 has the on reading イ, so 移動 is read いどう.","59fd9cc8c728d6ed"],
+    ["What is the kun reading of 「移」 in 「移る」 (to move to another place)?","うつる",["いる","ことる","うごる"],"移る is read うつる and means to move to another place.","4b1795652c1f5bd1"],
+    ["What is the on reading of 「易」 in 「貿易」(trade)?","えき",["やさしい","かい","ぼう"],"貿易 is read ぼうえき, and 易 has the on reading えき.","8bc0aaf45035c7fe"],
+    ["What is the kun reading of 「易」 in 「易しい」(easy)?","やさしい",["えきしい","いしい","いやさしい"],"易しい is read やさしい, using the kun reading of 易.","72986a4bb42acfee"],
+    ["How do you read 「演説」(a speech)?","えんぜつ",["えんせつ","ようぜつ","えんせい"],"演 is read えん and 説 is read ぜつ in 演説.","b4949d29aba7f6e7"],
+    ["How do you read 「応援」(support)?","おうえん",["おうかん","いえん","ようえん"],"応 has the on reading オウ, so 応援 is read おうえん.","d4b4fa99b7771bdd"],
+    ["What is the kun reading of 「応」 in 「応える」(to respond)?","こたえる",["おうえる","いこたえる","たえる"],"応える is read こたえる and means to answer or respond to someone.","fee31b2ded570f32"],
+    ["How do you read 「快晴」(clear sky)?","かいせい",["かいしょう","ようせい","こころせい"],"快 is read かい and 晴 is read せい in 快晴.","1bd5739da7b79779"],
+    ["What is the kun reading of 「快」 in 「快い」(pleasant)?","こころよい",["かいい","おうい","かいよい"],"快い is read こころよい and means pleasant or comfortable.","1aa29e6556ef953e"],
+    ["How do you read 「解答」(an answer)?","かいとう",["げとう","かいたん","かいどう"],"解 is read かい and 答 is read とう in 解答.","1c7ebdd1368ac5b2"],
+    ["What is the kun reading of 解 in 「解く」 (to solve)?","と(く)",["かい(く)","げ(く)","とき(る)"],"解く is read とく and means to solve a problem or to untie something.","e82de6184e583e56"],
+    ["Why does one kanji sometimes have an on reading and a kun reading?","On readings came from Chinese sounds; kun readings match Japanese words.",["Because the kanji was invented twice.","Because one reading is for writing and one is for speaking only.","Because the kanji has two different strokes."],"Many kanji came from China with Chinese sounds (on), and Japanese people matched them to Japanese words (kun).","15e64cf60eb7a6cd"],
+    ["How do you read 「危険」 (danger)?","きけん",["きげん","きかん","あぶけん"],"険 has the on reading ケン, but it becomes け in 危険 (きけん).","e81a87c7c6269726"],
+    ["What is the kun reading of 「険」 in 「険しい」 (steep)?","けわしい",["かたしい","けんしい","あぶしい"],"険しい is read けわしい and describes a steep or hard road.","33e635e788de2c5e"],
+    ["How do you read 「雑誌」(magazine)?","ざっし",["ぞうし","ざっしゅ","ざっす"],"雑 is read ざつ, and 雑誌 is read ざっし with a small っ.","694177d40fb7cca6"],
+    ["How do you read 「採点」 (grading a test)?","さいてん",["さんてん","しゅうてん","とてん"],"採 has the on reading サイ, so 採点 is read さいてん.","364949ce9abe74c2"],
+    ["What is the kun reading of 「採」 in 「採る」 (to pick or to collect)?","とる",["さる","かる","ひろる"],"採る is read とる and means to pick, to gather or to hire.","bdf52a365670f3cc"],
+    ["How do you read 「指導」 (guidance)?","しどう",["しとう","しゅどう","しだう"],"導 has the on reading ドウ, so 指導 is read しどう.","b34d654581c2aeee"],
+    ["What is the kun reading of 「導」 in 「導く」 (to lead or to guide)?","みちびく",["どうく","ひきく","つれく"],"導く is read みちびく and means to lead someone to a place.","d76ba37fae17db91"],
+    ["How do you read 「境界」(a border)?","きょうかい",["けいかい","さかいかい","きょうがい"],"境 is read きょう and 界 is read かい in 境界.","c45b55925ecf2fa3"],
+    ["How do you read 「境目」(a dividing line)?","さかいめ",["きょうめ","けいめ","さかいもく"],"境 uses its kun reading さかい here, so the word is read さかいめ.","9a8277984777e4c4"]
+  ]
+}

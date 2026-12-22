@@ -1,0 +1,41 @@
+{
+  "id": "j6-story",
+  "g": 6,
+  "s": "japanese",
+  "t": "Reading stories (monogatari)",
+  "ja": "物語を読む",
+  "status": "beta",
+  "words": [
+    ["story (物語)","物語"],
+    ["theme (テーマ)","テーマ"],
+    ["feeling (心情)","心情"],
+    ["character (登場人物)","登場人物"],
+    ["scene (場面)","場面"],
+    ["personification (擬人法)","擬人法"],
+    ["simile (直喩)","直喩"],
+    ["metaphor (隠喩)","隠喩"],
+    ["expression (表現)","表現"]
+  ],
+  "qs": [
+    ["Read: 「ゆうたは、大切にしていたサッカーボールを、友だちのけんじに貸した。けんじは、そのボールを公園の池に落としてしまった。ゆうたは、何も言わなかった。その夜、ゆうたは、ふとんの中で、そっと目をふいた。」 How does Yuta feel?","Sad about the ball, but he keeps his feelings inside.",["Happy that the ball is in the pond.","Angry and shouting at Kenji.","Bored and sleepy all day."],"He says nothing and quietly wipes his eyes, which shows he is sad but holds his feelings in.","8c3b13210258b3c0"],
+    ["Read: 「ゆうたは、大切にしていたサッカーボールを、友だちのけんじに貸した。けんじは、そのボールを公園の池に落としてしまった。ゆうたは、けんじとのなかを大切にしたくて、何も言わなかった。その夜、ゆうたは、ふとんの中で、そっと目をふいた。」 What is the theme (テーマ) of this story?","Friendship can matter more than a thing.",["Balls should never be lent to friends.","Ponds are dangerous for children.","Soccer is harder than baseball."],"Yuta keeps quiet to protect his friendship, so the story is about valuing people over things.","50956c2ecbea7094"],
+    ["Read: 「ゆうたは、大切にしていたサッカーボールを、友だちのけんじに貸した。けんじは、そのボールを公園の池に落としてしまった。ゆうたは、何も言わなかった。その夜、ゆうたは、ふとんの中で、そっと目をふいた。」 What does 「そっと目をふいた」 show?","He was quietly sad or crying.",["He was getting ready to play soccer.","He had dust in his eye and was laughing.","He was very angry with the pond."],"Wiping eyes quietly at night shows that he was sad, but he did not want others to see.","1f34adb804b03d40"],
+    ["Read: 「明日は、かけっこの大会だ。ミナは、走るのが得意ではない。朝の練習では、いつも一番うしろだった。でも、先生が『最後まで、がんばったね』と言った。ミナの心は、少しあたたかくなった。」 How did Mina feel after the teacher spoke?","Warm inside and a little encouraged.",["Angry that the teacher spoke to her.","Sure that she would win the race.","Glad that she did not have to run."],"The teacher's words made Mina feel warm and encouraged, even though she is not fast.","15657c84047da524"],
+    ["Read: 「明日は、かけっこの大会だ。ミナは、走るのが得意ではない。朝の練習では、いつも一番うしろだった。でも、先生が『最後まで、がんばったね』と言った。ミナの心は、少しあたたかくなった。」 Why did the teacher's words warm Mina's heart?","Because she was praised for trying hard, not only for being fast.",["Because the teacher gave her a prize.","Because the race was canceled.","Because she was the fastest in practice."],"The teacher praised her effort, which made Mina feel valued even though she was not the fastest.","a52a39c2cc3d5aa4"],
+    ["Read: 「明日は、かけっこの大会だ。ミナは、走るのが得意ではない。朝の練習では、いつも一番うしろだった。でも、先生が『最後まで、がんばったね』と言った。ミナの心は、少しあたたかくなった。」 What is the theme of this story?","Trying your best matters, even if you are not the fastest.",["Only fast runners are important in a class.","Races should never be held at school.","Teachers should not praise students."],"The story shows that effort is important, not only speed.","7b5e480834b0db5a"],
+    ["Read: 「まどの外で、風がまどをたたいた。風は『あそぼうよ』と言っていた。わたしは、本をとじて、まどを開けた。冷たい空気が、ほほをなでた。」 What technique is 「風は『あそぼうよ』と言っていた」?","擬人法 (personification)",["直喩 (simile with 'like')","反復 (repetition)","体言止め (ending with a noun)"],"Giving a human action, such as speaking, to the wind is personification.","15a13aca06164ed9"],
+    ["Read: 「まどの外で、風がまどをたたいた。風は『あそぼうよ』と言っていた。わたしは、本をとじて、まどを開けた。冷たい空気が、ほほをなでた。」 Why does the writer use personification here?","To make the wind seem lively and friendly, like a playmate.",["To tell readers that it is winter.","To warn readers about a storm.","To show that the wind is dangerous."],"Personification makes the wind feel friendly and makes the scene come alive.","3ca20c0727225e63"],
+    ["Read: 「ひろしの心は、冷たい石のように、かたくなっていた。けれど、友だちの一言で、少しずつ、氷がとけていくようだった。」 What technique is 「冷たい石のように」?","直喩 (simile)",["隠喩 (metaphor)","擬人法 (personification)","体言止め (ending with a noun)"],"Comparing two things with 「のように」 is a simile.","6078dd5ec46eba34"],
+    ["Read: 「ひろしの心は、冷たい石のように、かたくなっていた。けれど、友だちの一言で、少しずつ、氷がとけていくようだった。」 How did Hiroshi's heart change?","It softened little by little after a friend's words.",["It became colder and harder.","It did not change at all.","It broke into pieces right away."],"The melting ice shows that his heart slowly warmed up after his friend's words.","1c9b709df2f177a6"],
+    ["Read: 「ひろしは、だまってくつをぬいだ。かたい顔のまま、ろうかを歩いていった。ろうかの先で、一度だけふりむいたが、何も言わなかった。」 What does 「かたい顔」 show?","He looks serious or upset.",["He is very hungry.","He has a cold.","He is laughing happily."],"A stiff face shows that Hiroshi is serious or upset, even though he says nothing.","9ab5afc238d654a5"],
+    ["Read: 「ひろしは、だまってくつをぬいだ。かたい顔のまま、ろうかを歩いていった。ろうかの先で、一度だけふりむいたが、何も言わなかった。」 Why does the author show Hiroshi's feelings through his actions?","So readers can imagine his feelings from what he does.",["Because the author forgot the word for anger.","To make the story end quickly.","Because stories must be very short."],"Showing actions lets readers understand the feelings without the author saying them directly.","429c4b3aa29b8231"],
+    ["Read: 「夏休みの最後の日、ぼくは祖母の家のえんがわに座っていた。夕日で空は赤く、ひぐらしが鳴き、ふうりんが小さく鳴っていた。ぼくは、来年もここに来ようと思った。」 What time of day is shown in this scene?","Evening.",["Early morning.","Midnight.","Noon."],"夕日 (the setting sun) and the ひぐらし cicada show that it is evening.","e09a7841071fa298"],
+    ["Read: 「夏休みの最後の日、ぼくは祖母の家のえんがわに座っていた。空は赤く、ふうりんが小さく鳴っていた。ぼくは、来年もここに来ようと思った。」 What does the sound of the wind chime show?","A calm, quiet feeling at the end of summer.",["A storm is coming soon.","Someone is shouting for help.","The boy is very cold."],"The soft sound of the wind chime creates a calm and peaceful mood.","ebd22ea791b42aef"],
+    ["Read: 「夏休みの最後の日、ぼくは祖母の家のえんがわに座っていた。空は赤く、ふうりんが小さく鳴っていた。ぼくは、来年もここに来ようと思った。」 How does the boy feel at the end?","He wants to come back next year.",["He wants to leave and never return.","He is angry at his grandmother.","He wants to go home right now."],"The last sentence shows that he hopes to visit again next year.","e843916e5c407280"],
+    ["Read: 「さくらは、クラスの発表会で、まちがえてしまった。みんなが笑ったので、さくらは顔が赤くなった。次の日、友だちのはるかが『ドキドキしたね。わたしもよくまちがえるよ』と言ってくれた。さくらは、少しほっとした。」 What changed Sakura's feelings?","Haruka's kind words.",["The teacher gave her a prize.","She won the class contest.","Everyone forgot about the mistake."],"Haruka's kind words told Sakura that others also make mistakes, so Sakura felt relieved.","0a8baedf6e11dcc3"],
+    ["Read: 「さくらは、クラスの発表会で、まちがえてしまった。みんなが笑ったので、さくらは顔が赤くなった。次の日、友だちのはるかが『ドキドキしたね。わたしもよくまちがえるよ』と言ってくれた。さくらは、少しほっとした。」 How did Sakura feel at first?","Embarrassed, with her face turning red.",["Proud and happy.","Very sleepy.","Hungry and cold."],"Her face turning red shows that she felt embarrassed after the mistake.","9790a1aa85903dab"],
+    ["Read: 「さくらは、クラスの発表会で、まちがえてしまった。みんなが笑ったので、さくらは顔が赤くなった。次の日、友だちのはるかが『ドキドキしたね。わたしもよくまちがえるよ』と言ってくれた。さくらは、少しほっとした。」 What does 「ほっとした」 mean?","Relieved and calm.",["Angry and loud.","Surprised and scared.","Tired and bored."],"「ほっとした」 means you feel relieved after a worry is gone.","856b3323520cbbb4"],
+    ["Read: 「『ねえ、今日もいっしょに帰ろう』と、リナが言った。ユイは、うつむいて、うなずいた。でも、ユイの声は、とても小さかった。」 What does 「ユイの声は、とても小さかった」 suggest?","Yui may be shy or unsure about something.",["Yui is very loud and happy.","Yui cannot hear anything.","Yui is speaking another language."],"A very small voice and looking down suggest that Yui may be shy or unsure.","6a359d1548c86417"],
+    ["Read: 「『ねえ、今日もいっしょに帰ろう』と、リナが言った。ユイは、ランドセルを背おって、うなずいた。でも、ユイの声は、とても小さかった。」 Why does the author write 「うなずいた」?","To show that Yui agreed without saying much.",["To show that she was falling asleep.","To show that she was leaving forever.","To show that she was angry at Rina."],"Nodding is an action that shows agreement without words, which fits her small voice.","d193aa6e1143c14e"]
+  ]
+}
