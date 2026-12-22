@@ -1,0 +1,19 @@
+{
+  "id": "m8-lin",
+  "g": 8,
+  "s": "math",
+  "t": "Linear functions",
+  "ja": "一次関数",
+  "status": "beta",
+  "gen": "jhLin",
+  "words": [
+    ["linear function","一次関数"],
+    ["slope","傾き"],
+    ["y-intercept","切片"],
+    ["rate of change","変化の割合"],
+    ["x-intercept","x切片"],
+    ["graph","グラフ"],
+    ["equation of a line","直線の式"],
+    ["coordinates","座標"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "m9-poly",
+  "g": 9,
+  "s": "math",
+  "t": "Expanding and factoring",
+  "ja": "多項式（展開・因数分解）",
+  "status": "beta",
+  "gen": "jhPoly",
+  "words": [
+    ["expand","展開する"],
+    ["factor","因数分解する"],
+    ["common factor","共通因数"],
+    ["difference of squares","平方の差"],
+    ["perfect square","完全平方式"],
+    ["product","積"],
+    ["sum","和"],
+    ["term","項"]
+  ]
+}

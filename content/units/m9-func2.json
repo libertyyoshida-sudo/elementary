@@ -1,0 +1,19 @@
+{
+  "id": "m9-func2",
+  "g": 9,
+  "s": "math",
+  "t": "Functions y = ax²",
+  "ja": "関数 y=ax²",
+  "status": "beta",
+  "gen": "jhFunc2",
+  "words": [
+    ["quadratic function","二次関数"],
+    ["parabola","放物線"],
+    ["vertex","頂点"],
+    ["axis of symmetry","対称軸"],
+    ["rate of change","変化の割合"],
+    ["square","2乗"],
+    ["coordinates","座標"],
+    ["proportional to the square","2乗に比例"]
+  ]
+}

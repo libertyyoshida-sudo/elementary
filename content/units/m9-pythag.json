@@ -1,0 +1,19 @@
+{
+  "id": "m9-pythag",
+  "g": 9,
+  "s": "math",
+  "t": "Pythagorean theorem",
+  "ja": "三平方の定理",
+  "status": "beta",
+  "gen": "jhPythag",
+  "words": [
+    ["Pythagorean theorem","三平方の定理"],
+    ["right triangle","直角三角形"],
+    ["hypotenuse","斜辺"],
+    ["leg","直角をはさむ辺"],
+    ["diagonal","対角線"],
+    ["square root","平方根"],
+    ["exact value","正確な値"],
+    ["side length","辺の長さ"]
+  ]
+}
