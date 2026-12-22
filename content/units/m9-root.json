@@ -1,0 +1,19 @@
+{
+  "id": "m9-root",
+  "g": 9,
+  "s": "math",
+  "t": "Square roots",
+  "ja": "平方根",
+  "status": "beta",
+  "gen": "jhRoot",
+  "words": [
+    ["square root","平方根"],
+    ["radical sign","根号"],
+    ["simplify","簡単にする"],
+    ["rationalize","有理化する"],
+    ["denominator","分母"],
+    ["perfect square","平方数"],
+    ["approximate value","近似値"],
+    ["irrational number","無理数"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "m8-sim",
+  "g": 8,
+  "s": "math",
+  "t": "Simultaneous equations",
+  "ja": "連立方程式",
+  "status": "beta",
+  "gen": "jhSim",
+  "words": [
+    ["simultaneous equations","連立方程式"],
+    ["elimination","加減法"],
+    ["substitution","代入法"],
+    ["solution","解"],
+    ["unknown","未知数"],
+    ["sum","和"],
+    ["difference","差"],
+    ["check","検算する"]
+  ]
+}

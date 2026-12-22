@@ -36,6 +36,13 @@ function clockSvg(h, m) {
 }
 
 // ───────── math generators ─────────
+const pf = ts => { let s = ""; for (const [c, v] of ts) { if (!c) continue; const ab = Math.abs(c), body = v ? (ab === 1 ? "" : ab) + v : String(ab); s += s ? (c < 0 ? " - " : " + ") + body : (c < 0 ? "-" : "") + body; } return s || "0"; };
+const QS = (q, a, cands, x) => {
+  a = String(a); const w = [];
+  for (const c of cands) { const s = String(c); if (s !== a && !w.includes(s) && !/NaN|undefined|Infinity/.test(s)) w.push(s); }
+  if (/^-?\d+$/.test(a)) for (let k = 1; w.length < 3; k++) for (const s of [String(+a + k), String(+a - k)]) if (s !== a && !w.includes(s) && w.length < 3) w.push(s);
+  return { q, a, w: w.length > 3 ? shuffle(w).slice(0, 3) : w, x };
+};
 const GEN = {
   add20() { const a = r(1, 10), b = r(1, 10); return Q(`What is ${a} + ${b}?`, a + b, `${a} + ${b} = ${a + b}`); },
   sub20() { const a = r(10, 20), b = r(1, a); return Q(`What is ${a} − ${b}?`, a - b, `${a} − ${b} = ${a - b}`); },
@@ -321,6 +328,118 @@ const GEN = {
   volume() {
     if (Math.random() < .3) { const a = r(2, 10); return Q(`A cube has edges of ${a} cm. What is its volume?`, a ** 3, `${a} × ${a} × ${a} = ${a ** 3} cm³.`, " cm³", [a * a, a * 12]); }
     const l = r(2, 12), w = r(2, 10), h = r(2, 10); return Q(`A box is ${l} cm × ${w} cm × ${h} cm. What is its volume?`, l * w * h, `Length × width × height = ${l} × ${w} × ${h} = ${l * w * h} cm³.`, " cm³", [l + w + h, l * w]);
+  },  jhPos() {
+    const t = r(0, 5), nz = () => { let v = 0; while (!v) v = r(-9, 9); return v; }, p = n => n < 0 ? `(${n})` : `${n}`;
+    if (t === 0) { const a = nz(), b = nz(); return QS(`Calculate: ${p(a)} + ${p(b)}`, a + b, [a - b, -(a + b), Math.abs(a) + Math.abs(b), b - a], `Same signs: add the absolute values and keep the sign. Different signs: subtract the smaller absolute value from the larger and keep the sign of the larger. ${p(a)} + ${p(b)} = ${a + b}.`); }
+    if (t === 1) { const a = nz(), b = nz(); return QS(`Calculate: ${p(a)} - ${p(b)}`, a - b, [a + b, b - a, -(a + b), a - Math.abs(b)], `Subtracting ${p(b)} is the same as adding ${-b}. ${p(a)} + ${p(-b)} = ${a - b}.`); }
+    if (t === 2) { const a = nz(), b = nz(); return QS(`Calculate: ${p(a)} × ${p(b)}`, a * b, [-(a * b), a + b, a - b, a * b + 1], `Same signs give a positive product; different signs give a negative product. |${a}| × |${b}| = ${Math.abs(a * b)}, so the answer is ${a * b}.`); }
+    if (t === 3) { let b = nz(), k = nz(); if (Math.abs(b) < 2) b = 3; return QS(`Calculate: ${p(b * k)} ÷ ${p(b)}`, k, [-k, b * k, b + k, k + 1], `Divide the absolute values, then decide the sign: ${b * k} ÷ ${b} gives ${k}.`); }
+    if (t === 4) { const n = r(2, 9); return r(0, 1) ? QS(`Calculate: (-${n})²`, n * n, [-n * n, -2 * n, 2 * n], `(-${n})² = (-${n}) × (-${n}) = ${n * n}. The minus sign is inside the brackets, so it is also squared.`) : QS(`Calculate: -${n}²`, -n * n, [n * n, -2 * n, 2 * n], `-${n}² means -(${n} × ${n}) = -${n * n}. The square applies only to ${n}.`); }
+    const set = new Set(); while (set.size < 4) set.add(r(-12, 12)); let arr = [...set]; const abs = arr.map(Math.abs); if (new Set(abs).size < 4) return GEN.jhPos();
+    const big = arr.reduce((m, v) => Math.abs(v) > Math.abs(m) ? v : m);
+    return QS(`Which number is farthest from 0 on the number line: ${arr.join(", ")}?`, big, arr.filter(v => v !== big), `The distance from 0 is the absolute value. |${big}| = ${Math.abs(big)} is the largest.`);
+  },
+  jhLetter() {
+    const t = r(0, 3), nz = () => { let v = 0; while (!v) v = r(-6, 6); return v; };
+    if (t === 0) { const x = nz(), a = r(2, 6), b = nz(); const v = a * x + b; return QS(`Find the value of ${pf([[a, "x"], [b, ""]])} when x = ${x}.`, v, [a * x - b, a + x + b, a * (x + b), -v], `Substitute x = ${x}: ${a} × (${x}) + (${b}) = ${v}.`); }
+    if (t === 1) { const a = r(2, 6), b = nz(), x = nz(), y = nz(); const v = a * x + b * y; return QS(`Find the value of ${pf([[a, "a"], [b, "b"]])} when a = ${x} and b = ${y}.`, v, [a * x - b * y, a * y + b * x, a + x + b + y, -v], `Substitute: ${a} × (${x}) + (${b}) × (${y}) = ${a * x} + (${b * y}) = ${v}.`); }
+    if (t === 2) { let a = nz(), b = nz(), c = nz(); if (a + b === 0) b = a; const s = a + b; return QS(`Simplify: ${pf([[a, "x"], [b, "x"], [c, ""]])}`, pf([[s, "x"], [c, ""]]), [pf([[s, "x²"], [c, ""]]), pf([[a * b, "x"], [c, ""]]), pf([[s + c, "x"]]), pf([[a - b, "x"], [c, ""]])], `Like terms have the same letter part. Add the coefficients: ${a} + (${b}) = ${s}. The constant ${c} stays separate.`); }
+    const n = r(2, 9); return QS(`Tom buys ${n} pencils at x dollars each and one eraser at y dollars. Which expression gives the total cost in dollars?`, `${n}x + y`, [`${n}(x + y)`, `${n} + x + y`, `x + ${n}y`], `${n} pencils cost ${n} × x = ${n}x dollars. Add the eraser, y dollars: ${n}x + y.`);
+  },
+  jhEq1() {
+    const t = r(0, 3); let x0 = 0; while (!x0) x0 = r(-7, 9);
+    const wr = (cs) => cs.map(v => `x = ${v}`);
+    if (t === 0) { const a = r(2, 7), b = r(1, 9) * (r(0, 1) ? 1 : -1), d = a * x0 + b; return QS(`Solve: ${pf([[a, "x"], [b, ""]])} = ${d}`, `x = ${x0}`, wr([-x0, x0 + 1, x0 - 1, d + b, d - b]), `Move ${b} to the other side: ${a}x = ${d} - (${b}) = ${a * x0}. Divide both sides by ${a}: x = ${x0}.`); }
+    if (t === 1) { let a = r(2, 8), c = r(1, 7); while (Math.abs(a - c) < 2) { a = r(2, 8); c = r(1, 7); } const b = r(-9, 9), d = (a - c) * x0 + b; return QS(`Solve: ${pf([[a, "x"], [b, ""]])} = ${pf([[c, "x"], [d, ""]])}`, `x = ${x0}`, wr([-x0, x0 + 1, x0 - 1, x0 * 2]), `Collect x terms on the left and numbers on the right: ${a - c}x = ${d - b}. Divide both sides by ${a - c}: x = ${x0}.`); }
+    if (t === 2) { const a = r(2, 5), b = r(1, 5) * (r(0, 1) ? 1 : -1), res = a * (x0 + b); return QS(`Solve: ${a}(x ${b < 0 ? "-" : "+"} ${Math.abs(b) || 0}) = ${res}`, `x = ${x0}`, wr([-x0, res / a + b, x0 + 1, res - b]), `Divide both sides by ${a}: x ${b < 0 ? "-" : "+"} ${Math.abs(b)} = ${x0 + b}. So x = ${x0}.`); }
+    const k = r(2, 6), m = r(1, 8) * (r(0, 1) ? 1 : -1), b = r(1, 6) * (r(0, 1) ? 1 : -1), d = m + b; return QS(`Solve: x/${k} ${b < 0 ? "-" : "+"} ${Math.abs(b)} = ${d}`, `x = ${k * m}`, wr([m, -k * m, k * m + k, k * d]), `Move ${b} to the right: x/${k} = ${m}. Multiply both sides by ${k}: x = ${k * m}.`);
+  },
+  jhProp() {
+    const t = r(0, 4);
+    if (t === 0) { const a = r(2, 9) * (r(0, 3) ? 1 : -1), x = r(2, 8); return QS(`y is proportional to x, and y = ${a}x. What is y when x = ${x}?`, a * x, [a + x, a * x + 1, -a * x, a * x - 1], `y = ${a} × ${x} = ${a * x}.`); }
+    if (t === 1) { const a = r(2, 8), p = r(2, 6); let s = r(2, 9); if (s === p) s++; return QS(`y is proportional to x. When x = ${p}, y = ${a * p}. What is y when x = ${s}?`, a * s, [a * p + s - p, a * p * s, p * s, a + s], `The ratio y/x is constant: ${a * p}/${p} = ${a}. So y = ${a} × ${s} = ${a * s}.`); }
+    if (t === 2) { const p = r(2, 6), q = r(2, 8), A = p * q, divs = [1, 2, 3, 4, 6, 8, 9, 12, 18, 24].filter(d => A % d === 0 && d !== p); const s = pick(divs); return QS(`y is inversely proportional to x. When x = ${p}, y = ${q}. What is y when x = ${s}?`, A / s, [q * s, q + s - p, A * s, q - s + p], `The product xy is constant: ${p} × ${q} = ${A}. So y = ${A} ÷ ${s} = ${A / s}.`); }
+    if (t === 3) { const a = r(2, 7), p = r(2, 6); return QS(`The point (${p}, ${a * p}) is on the graph of a proportion y = ax. What is a?`, a, [a * p, p, a + p, -a], `a = y ÷ x = ${a * p} ÷ ${p} = ${a}.`); }
+    const a = r(2, 9); return QS(`Which equation shows that y is inversely proportional to x?`, `y = ${a}/x`, [`y = ${a}x`, `y = x + ${a}`, `y = x/${a}`], `In an inverse proportion, xy is a constant, so y = (constant)/x = ${a}/x.`);
+  },
+  jhExpr() {
+    const t = r(0, 3), nz = () => { let v = 0; while (!v) v = r(-6, 6); return v; };
+    const a = nz(), b = nz(); let c = nz(), d = nz();
+    if (t === 0) { if (a + c === 0) c = a; if (b + d === 0) d = b; const e = pf([[a, "x"], [b, "y"]]), f = pf([[c, "x"], [d, "y"]]); return QS(`Calculate: (${e}) + (${f})`, pf([[a + c, "x"], [b + d, "y"]]), [pf([[a - c, "x"], [b - d, "y"]]), pf([[a + c, "x"], [b - d, "y"]]), pf([[a * c, "x²"], [b * d, "y²"]]), pf([[a + c + b + d, "x"]])], `Add like terms: x: ${a} + (${c}) = ${a + c}; y: ${b} + (${d}) = ${b + d}.`); }
+    if (t === 1) { if (a === c) c = a + 1 || 2; if (b === d) d = b + 1 || 2; const e = pf([[a, "x"], [b, "y"]]), f = pf([[c, "x"], [d, "y"]]); return QS(`Calculate: (${e}) - (${f})`, pf([[a - c, "x"], [b - d, "y"]]), [pf([[a - c, "x"], [b + d, "y"]]), pf([[a + c, "x"], [b - d, "y"]]), pf([[a + c, "x"], [b + d, "y"]]), pf([[c - a, "x"], [d - b, "y"]])], `Subtracting changes every sign in the second bracket: x: ${a} - (${c}) = ${a - c}; y: ${b} - (${d}) = ${b - d}.`); }
+    if (t === 2) { const p = nz(), q = nz(); return QS(`Calculate: (${pf([[p, "x"]])}) × (${pf([[q, "x"]])})`, pf([[p * q, "x²"]]), [pf([[p * q, "x"]]), pf([[p + q, "x²"]]), pf([[p * q, "x³"]]), pf([[p + q, "x"]])], `Multiply the numbers: ${p} × (${q}) = ${p * q}. Multiply the letters: x × x = x².`); }
+    const p = r(2, 5), q = nz(), s = nz(); return QS(`Expand: ${p}x(${pf([[q, "x"], [s, ""]])})`, pf([[p * q, "x²"], [p * s, "x"]]), [pf([[p * q, "x²"], [s, ""]]), pf([[p * q, "x"], [p * s, "x"]]), pf([[p * q, "x²"], [p + s, "x"]]), pf([[p * q, "x²"], [-p * s, "x"]])], `Multiply ${p}x by each term: ${p}x × (${q}x) = ${p * q}x² and ${p}x × (${s}) = ${p * s}x.`);
+  },
+  jhSim() {
+    const t = r(0, 2);
+    if (t === 2) { let x0 = r(4, 12), y0 = r(1, 9); if (x0 <= y0) x0 = y0 + r(1, 4); const S1 = x0 + y0, D = x0 - y0; return QS(`The sum of two numbers is ${S1} and their difference is ${D}. What is the larger number?`, x0, [y0, S1, D, x0 + 1, x0 - 1], `Let the numbers be x and y: x + y = ${S1}, x - y = ${D}. Adding gives 2x = ${S1 + D}, so x = ${x0}.`); }
+    let x0 = r(1, 6), y0 = r(-3, 6), a1, b1, a2, b2, tries = 0;
+    do { a1 = r(1, 4); b1 = r(1, 4) * (r(0, 1) ? 1 : -1); a2 = r(1, 4); b2 = r(1, 4) * (r(0, 1) ? 1 : -1); tries++; } while ((a1 * b2 - a2 * b1 === 0 || (a1 === a2 && b1 === b2)) && tries < 50);
+    if (a1 * b2 - a2 * b1 === 0) { a1 = 1; b1 = 1; a2 = 1; b2 = -1; }
+    const c1 = a1 * x0 + b1 * y0, c2 = a2 * x0 + b2 * y0, e1 = `${pf([[a1, "x"], [b1, "y"]])} = ${c1}`, e2 = `${pf([[a2, "x"], [b2, "y"]])} = ${c2}`;
+    const ans = `x = ${x0}, y = ${y0}`;
+    if (t === 0) return QS(`Solve the simultaneous equations: ${e1} and ${e2}`, ans, [`x = ${y0}, y = ${x0}`, `x = ${-x0}, y = ${y0}`, `x = ${x0}, y = ${-y0}`, `x = ${x0 + 1}, y = ${y0}`, `x = ${x0}, y = ${y0 + 1}`], `Eliminate one letter, solve for the other, then substitute back. The solution is x = ${x0}, y = ${y0}.`);
+    return QS(`What is the value of x in the solution of ${e1} and ${e2}?`, x0, [y0, -x0, x0 + 1, x0 - 1, c1], `Eliminate y, solve for x. Check: ${a1} × ${x0} + (${b1}) × ${y0} = ${c1}, and ${a2} × ${x0} + (${b2}) × ${y0} = ${c2}.`);
+  },
+  jhLin() {
+    const t = r(0, 4); let a = 0; while (!a) a = r(-5, 5); let b = 0; while (!b) b = r(-8, 8);
+    const eq = pf([[a, "x"], [b, ""]]);
+    if (t === 0) { const x1 = r(-3, 3), dx = r(1, 4), x2 = x1 + dx, y1 = a * x1 + b, y2 = a * x2 + b; return QS(`A line passes through (${x1}, ${y1}) and (${x2}, ${y2}). What is its slope?`, a, [-a, a + 1, a - 1, b, dx], `Slope = change in y ÷ change in x = (${y2} - (${y1})) ÷ (${x2} - (${x1})) = ${a}.`); }
+    if (t === 1) return QS(`What is the y-intercept of the line y = ${eq}?`, b, [a, -b, a + b, -a], `The y-intercept is where x = 0: y = ${b}.`);
+    if (t === 2) { const x = r(-4, 5); return QS(`Find y when x = ${x} on the line y = ${eq}.`, a * x + b, [a * x - b, a + x + b, -(a * x + b), a * (x + b)], `Substitute x = ${x}: y = ${a} × (${x}) + (${b}) = ${a * x + b}.`); }
+    if (t === 3) { const x1 = r(-3, 4), y1 = a * x1 + b; return QS(`A line has slope ${a} and passes through (${x1}, ${y1}). Which is its equation?`, `y = ${eq}`, [`y = ${pf([[a, "x"], [y1 + a * x1, ""]])}`, `y = ${pf([[a, "x"], [y1, ""]])}`, `y = ${pf([[-a, "x"], [b, ""]])}`, `y = ${pf([[a, "x"], [-b, ""]])}`, `y = ${pf([[a + 1, "x"], [b, ""]])}`], `Use y = ${pf([[a, "x"]])} + b. Put in (${x1}, ${y1}): ${y1} = ${a * x1} + b, so b = ${b}.`); }
+    const x0 = r(-5, 5) || 2, bb = -a * x0; return QS(`Where does the line y = ${pf([[a, "x"], [bb, ""]])} cross the x-axis?`, `(${x0}, 0)`, [`(${-x0}, 0)`, `(0, ${bb})`, `(${bb}, 0)`, `(0, ${x0})`], `On the x-axis y = 0. ${pf([[a, "x"]])} ${bb < 0 ? "-" : "+"} ${Math.abs(bb)} = 0 gives x = ${x0}.`);
+  },
+  jhProb() {
+    const t = r(0, 4);
+    if (t === 0) { const opts = [["an even number", 3], ["a number greater than 4", 2], ["a multiple of 3", 2], ["a prime number", 3], ["a number less than 3", 2], ["a number greater than 1", 5], ["a number less than 6", 5]]; const [d, n] = pick(opts); return QS(`A fair die is rolled once. What is the probability of getting ${d}?`, frac(n, 6), [frac(n + 1, 6), frac(n, 12), frac(6 - n, 6), frac(1, 6), frac(n - 1, 6), frac(n, 5)].filter(s => s !== "0"), `There are 6 equally likely outcomes. ${n} of them give ${d}. Probability = ${n}/6 = ${frac(n, 6)}.`); }
+    if (t === 1) { const R = r(2, 7), B = r(2, 7); return QS(`A bag has ${R} red balls and ${B} blue balls. One ball is drawn at random. What is the probability that it is red?`, frac(R, R + B), [frac(R, B), frac(B, R + B), frac(1, R + B), frac(R + 1, R + B), frac(R, R + B + 1)], `Favorable outcomes: ${R}. All outcomes: ${R} + ${B} = ${R + B}. Probability = ${R}/${R + B}.`); }
+    if (t === 2) { const opts = [["two heads", "1/4"], ["exactly one head", "1/2"], ["at least one head", "3/4"], ["no heads", "1/4"]]; const [d, a] = pick(opts); return QS(`Two fair coins are tossed. What is the probability of getting ${d}?`, a, ["1/4", "1/2", "3/4", "1/3", "2/3", "1/8"], `The outcomes are HH, HT, TH, TT, each equally likely. ${d}: ${a === "1/4" ? 1 : a === "1/2" ? 2 : 3} of the 4 outcomes.`); }
+    if (t === 3) { let s = r(2, 12); if (s === 7) s = 8; const n = 6 - Math.abs(s - 7); return QS(`Two fair dice are rolled. What is the probability that the sum is ${s}?`, frac(n, 36), [frac(n + 1, 36), frac(n, 11), frac(1, 11), frac(n, 12), frac(n - 1, 36)].filter(v => v !== "0"), `There are 6 × 6 = 36 equally likely outcomes. ${n} outcomes give a sum of ${s}. Probability = ${n}/36 = ${frac(n, 36)}.`); }
+    const p = r(1, 17) * 5; return QS(`The probability of rain tomorrow is ${p}%. What is the probability that it does NOT rain?`, `${100 - p}%`, [`${p}%`, `${Math.max(100 - p - 10, 0)}%`, `${Math.min(100 - p + 10, 99)}%`, `${100 - p}`, `${p / 100}`], `Probabilities of an event and its opposite add up to 100%. 100% - ${p}% = ${100 - p}%.`);
+  },
+  jhPoly() {
+    const t = r(0, 4), nz = () => { let v = 0; while (!v) v = r(-9, 9); return v; };
+    const fc = (a, b) => { const [m, n] = a <= b ? [a, b] : [b, a]; const f = k => k > 0 ? `x + ${k}` : `x - ${-k}`; return `(${f(m)})(${f(n)})`; };
+    let a = nz(), b = nz(); while (t === 1 && a === b) b = nz();
+    if (t === 0) return QS(`Expand: (x ${a < 0 ? "-" : "+"} ${Math.abs(a)})(x ${b < 0 ? "-" : "+"} ${Math.abs(b)})`, pf([[1, "x²"], [a + b, "x"], [a * b, ""]]), [pf([[1, "x²"], [a * b, "x"], [a + b, ""]]), pf([[1, "x²"], [a + b, "x"], [-a * b, ""]]), pf([[1, "x²"], [a + b, "x"], [a + b, ""]]), pf([[1, "x²"], [a - b, "x"], [a * b, ""]])], `Multiply each pair of terms: x² + ((${a}) + (${b}))x + (${a}) × (${b}) = ${pf([[1, "x²"], [a + b, "x"], [a * b, ""]])}.`);
+    if (t === 1) return QS(`Factor: ${pf([[1, "x²"], [a + b, "x"], [a * b, ""]])}`, fc(a, b), [fc(-a, -b), fc(a, -b), fc(-a, b), fc(a + 2, b)], `Find two numbers whose sum is ${a + b} and whose product is ${a * b}: ${a} and ${b}.`);
+    if (t === 2) return QS(`Expand: (x ${a < 0 ? "-" : "+"} ${Math.abs(a)})²`, pf([[1, "x²"], [2 * a, "x"], [a * a, ""]]), [pf([[1, "x²"], [a * a, ""]]), pf([[1, "x²"], [a, "x"], [a * a, ""]]), pf([[1, "x²"], [2 * a, "x"], [-a * a, ""]]), pf([[1, "x²"], [2 * a, "x"], [2 * a, ""]])], `(x + a)² = x² + 2ax + a². Here a = ${a}.`);
+    if (t === 3) { const n = r(2, 9); return QS(`Factor: x² - ${n * n}`, `(x + ${n})(x - ${n})`, [`(x - ${n})²`, `(x + ${n})²`, `x(x - ${n})`], `x² - n² = (x + n)(x - n). Here n = ${n}.`); }
+    const g = r(2, 5); let p = r(1, 4), q = r(1, 6); while (gcd(p, q) > 1) { p = r(1, 4); q = r(1, 6); } return QS(`Factor completely: ${pf([[g * p, "x²"], [g * q, "x"]])}`, `${g}x(${pf([[p, "x"], [q, ""]])})`, [`${g}x(${pf([[p, "x"], [-q, ""]])})`, `${g}x(${pf([[q, "x"], [p, ""]])})`, `${g}(${pf([[p, "x"], [q, ""]])})`, `x(${pf([[g * p, "x"], [g * q, ""]])})`].filter(s => s !== `${g}x(${pf([[p, "x"], [q, ""]])})`), `Both terms share ${g}x. Take it out: ${g}x(${pf([[p, "x"], [q, ""]])}).`);
+  },
+  jhRoot() {
+    const t = r(0, 4);
+    if (t === 0) { const a = r(2, 6), b = pick([2, 3, 5, 6, 7]); return QS(`Simplify: √${a * a * b}`, `${a}√${b}`, [`${b}√${a}`, `${a * a}√${b}`, `${a}√${a * b}`, `${a + b}√${b}`], `${a * a * b} = ${a * a} × ${b}, so √${a * a * b} = √${a * a} × √${b} = ${a}√${b}.`); }
+    if (t === 1) { const n = r(2, 13); return QS(`Solve: x² = ${n * n}`, `x = ±${n}`, [`x = ${n}`, `x = -${n}`, `x = ±${n * n}`, `x = ±${n * n / 2 | 0}`], `Both ${n} and -${n} give ${n * n} when squared, so x = ±${n}.`); }
+    if (t === 2) { const n = r(3, 10), N = n * n + r(1, 2 * n), v = Math.round(Math.sqrt(N)); return QS(`Which integer is closest to √${N}?`, v, [v + 1, v - 1, v + 2, Math.floor(N / 2)], `${n * n} ≤ ${N} < ${(n + 1) ** 2}, and √${N} ≈ ${Math.sqrt(N).toFixed(2)}, which is closest to ${v}.`); }
+    if (t === 3) { const a = pick([2, 3, 5, 6, 7]), c = r(2, 4); return QS(`Calculate: √${a} × √${a * c * c}`, a * c, [a + a * c * c, a * a * c * c, a * c * c, a * c + 1], `√${a} × √${a * c * c} = √${a * a * c * c} = ${a * c}.`); }
+    const q = pick([2, 3, 5, 7]), m = r(2, 5), p = q * m; return QS(`Rationalize the denominator: ${p}/√${q}`, `${m}√${q}`, [`${p}√${q}`, `${m}`, `${q}√${m}`, `${m + 1}√${q}`], `Multiply top and bottom by √${q}: ${p}√${q}/${q} = ${m}√${q}.`);
+  },
+  jhQuad() {
+    const t = r(0, 4); let a = 0, b = 0; while (!a || !b || Math.abs(a) === Math.abs(b)) { a = r(-8, 8); b = r(-8, 8); }
+    const [m, n] = a < b ? [a, b] : [b, a], A = (u, v) => `x = ${Math.min(u, v)} or x = ${Math.max(u, v)}`;
+    if (t === 0) { const f = k => k > 0 ? `x - ${k}` : `x + ${-k}`; return QS(`Solve: (${f(a)})(${f(b)}) = 0`, A(a, b), [A(-a, -b), A(a, -b), A(-a, b), A(a + 1, b)], `A product is 0 when one factor is 0: x = ${a} or x = ${b}.`); }
+    if (t === 1) return QS(`Solve: ${pf([[1, "x²"], [-(a + b), "x"], [a * b, ""]])} = 0`, A(a, b), [A(-a, -b), A(a, -b), A(-a, b), A(a + 1, b)], `The roots ${a} and ${b} have sum ${a + b} and product ${a * b}, so the left side is (x - (${a}))(x - (${b})). Hence x = ${a} or x = ${b}.`);
+    if (t === 2) { const A1 = r(1, 3), B = r(-6, 6), C = r(-6, 6), D = B * B - 4 * A1 * C; return QS(`What is the discriminant b² - 4ac of ${pf([[A1, "x²"], [B, "x"], [C, ""]])} = 0?`, D, [B * B + 4 * A1 * C, B * B - 2 * A1 * C, -B * B - 4 * A1 * C, B - 4 * A1 * C], `a = ${A1}, b = ${B}, c = ${C}. b² - 4ac = ${B * B} - 4 × ${A1} × (${C}) = ${D}.`); }
+    const k = r(3, 12), N = k * (k + 1); return QS(`The product of two consecutive positive integers is ${N}. What is the smaller integer?`, k, [k + 1, k - 1, Math.floor(N / 2), k + 2], `Let the integers be x and x + 1: x(x + 1) = ${N}, so x² + x - ${N} = 0, (x + ${k + 1})(x - ${k}) = 0. x = ${k}.`);
+  },
+  jhFunc2() {
+    const t = r(0, 3); let a = 0; while (!a) a = r(-4, 4);
+    const ax = k => `y = ${k === 1 ? "" : k === -1 ? "-" : k}x²`;
+    if (t === 0) { const x = r(-5, 5) || 3, v = a * x * x; return QS(`For y = ${pf([[a, "x²"]])}, what is y when x = ${x}?`, v, [(a * x) ** 2, -v, a * 2 * x, a + x * x], `y = ${a} × (${x})² = ${a} × ${x * x} = ${v}.`); }
+    if (t === 1) { const p = r(1, 4) * (r(0, 1) ? 1 : -1), q = a * p * p; return QS(`y is proportional to the square of x. When x = ${p}, y = ${q}. Which equation is correct?`, ax(a), [ax(-a), ax(q), ax(a + 2), ax(2 * a)], `y = ax². Substitute: ${q} = a × ${p * p}, so a = ${a}.`); }
+    if (t === 2) { const p = r(0, 3), q = p + r(1, 3), v = a * (p + q); return QS(`For y = ${pf([[a, "x²"]])}, what is the rate of change as x goes from ${p} to ${q}?`, v, [a * (q - p), a * p * q, a * (q * q - p * p), a * (p * p + q * q)], `Change in y: ${a * q * q} - (${a * p * p}) = ${a * (q * q - p * p)}. Change in x: ${q - p}. Rate = ${v}.`); }
+    const p = r(1, 4), q = a * p * p; return QS(`The point (${p}, ${q}) is on y = ${pf([[a, "x²"]])}. Which other point is also on the graph?`, `(${-p}, ${q})`, [`(${p}, ${-q})`, `(${-p}, ${-q})`, `(${q}, ${-p})`, `(${-q}, ${p})`], `The graph is symmetric about the y-axis, since (-x)² = x². So (${-p}, ${q}) is also on it.`);
+  },
+  jhPythag() {
+    const t = r(0, 4), tr = pick([[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25]]), k = tr[2] > 20 ? 1 : r(1, 3), [a, b, c] = tr.map(v => v * k);
+    const isR = (x, y, z) => x * x + y * y === z * z;
+    if (t === 0) return QS(`A right triangle has legs ${a} cm and ${b} cm. How long is the hypotenuse?`, `${c} cm`, [`${a + b} cm`, `${a * a + b * b} cm`, `${c + 1} cm`, `${c - 1} cm`], `c² = ${a}² + ${b}² = ${a * a} + ${b * b} = ${c * c}, so c = ${c}.`);
+    if (t === 1) return QS(`A right triangle has a hypotenuse of ${c} cm and one leg of ${a} cm. How long is the other leg?`, `${b} cm`, [`${c - a} cm`, `${c + a} cm`, `${b + 1} cm`, `${c * c - a * a} cm`], `b² = ${c}² - ${a}² = ${c * c} - ${a * a} = ${b * b}, so b = ${b}.`);
+    if (t === 2) { const w = [[a, b, c + 1], [a, b + 1, c], [a + 1, b + 1, c + 1], [a + 1, b, c]].filter(([x, y, z]) => !isR(x, y, z)); return QS(`Which set of side lengths forms a right triangle?`, `${a}, ${b}, ${c}`, w.map(v => v.join(", ")), `Check a² + b² = c²: ${a * a} + ${b * b} = ${c * c}. Only this set works.`); }
+    if (t === 3) return QS(`A rectangle is ${a} cm wide and ${b} cm tall. How long is its diagonal?`, `${c} cm`, [`${a + b} cm`, `${a * b} cm`, `${a * a + b * b} cm`, `${c - 1} cm`], `The diagonal is the hypotenuse of a right triangle: √(${a}² + ${b}²) = √${c * c} = ${c}.`);
+    const [u, v] = pick([[1, 1], [1, 2], [2, 3], [1, 3], [1, 4]]), N = u * u + v * v; return QS(`A right triangle has legs ${u} cm and ${v} cm. What is the exact length of its hypotenuse?`, `√${N} cm`, [`${u + v} cm`, `√${u + v} cm`, `${N} cm`, `√${N + 1} cm`, `${N + 1} cm`, `√${N + 3} cm`], `c² = ${u}² + ${v}² = ${N}, so c = √${N} cm.`);
   },
 };
 

@@ -1,0 +1,19 @@
+{
+  "id": "m7-letter",
+  "g": 7,
+  "s": "math",
+  "t": "Letters and expressions",
+  "ja": "文字と式",
+  "status": "beta",
+  "gen": "jhLetter",
+  "words": [
+    ["variable","文字"],
+    ["expression","式"],
+    ["coefficient","係数"],
+    ["term","項"],
+    ["like terms","同類項"],
+    ["substitute","代入する"],
+    ["value","値"],
+    ["constant term","定数項"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "m7-eq1",
+  "g": 7,
+  "s": "math",
+  "t": "Linear equations",
+  "ja": "一次方程式",
+  "status": "beta",
+  "gen": "jhEq1",
+  "words": [
+    ["equation","方程式"],
+    ["solution","解"],
+    ["solve","解く"],
+    ["unknown","未知数"],
+    ["transpose","移項する"],
+    ["both sides","両辺"],
+    ["linear equation","一次方程式"],
+    ["bracket","かっこ"]
+  ]
+}

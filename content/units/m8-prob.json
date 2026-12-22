@@ -1,0 +1,19 @@
+{
+  "id": "m8-prob",
+  "g": 8,
+  "s": "math",
+  "t": "Probability",
+  "ja": "確率",
+  "status": "beta",
+  "gen": "jhProb",
+  "words": [
+    ["probability","確率"],
+    ["outcome","起こり方"],
+    ["event","事象"],
+    ["equally likely","同様に確からしい"],
+    ["fair die","正しいさいころ"],
+    ["coin","硬貨"],
+    ["at least","少なくとも"],
+    ["opposite event","余事象"]
+  ]
+}

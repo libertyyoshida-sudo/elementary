@@ -1,0 +1,19 @@
+{
+  "id": "m7-prop",
+  "g": 7,
+  "s": "math",
+  "t": "Proportion and inverse proportion",
+  "ja": "比例と反比例",
+  "status": "beta",
+  "gen": "jhProp",
+  "words": [
+    ["proportion","比例"],
+    ["inverse proportion","反比例"],
+    ["constant of proportionality","比例定数"],
+    ["variable","変数"],
+    ["coordinates","座標"],
+    ["graph","グラフ"],
+    ["origin","原点"],
+    ["product","積"]
+  ]
+}

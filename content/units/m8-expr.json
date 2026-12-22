@@ -1,0 +1,19 @@
+{
+  "id": "m8-expr",
+  "g": 8,
+  "s": "math",
+  "t": "Calculating with expressions",
+  "ja": "式の計算",
+  "status": "beta",
+  "gen": "jhExpr",
+  "words": [
+    ["monomial","単項式"],
+    ["polynomial","多項式"],
+    ["degree","次数"],
+    ["like terms","同類項"],
+    ["expand","展開する"],
+    ["coefficient","係数"],
+    ["distribute","分配する"],
+    ["simplify","簡単にする"]
+  ]
+}

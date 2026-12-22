@@ -1,0 +1,20 @@
+{
+  "id": "m7-pos",
+  "g": 7,
+  "s": "math",
+  "t": "Positive and negative numbers",
+  "ja": "正負の数",
+  "status": "beta",
+  "gen": "jhPos",
+  "words": [
+    ["positive number","正の数"],
+    ["negative number","負の数"],
+    ["absolute value","絶対値"],
+    ["opposite sign","符号が反対"],
+    ["sum","和"],
+    ["difference","差"],
+    ["product","積"],
+    ["quotient","商"],
+    ["square","2乗"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "m9-quad",
+  "g": 9,
+  "s": "math",
+  "t": "Quadratic equations",
+  "ja": "二次方程式",
+  "status": "beta",
+  "gen": "jhQuad",
+  "words": [
+    ["quadratic equation","二次方程式"],
+    ["solution","解"],
+    ["factorization","因数分解"],
+    ["discriminant","判別式"],
+    ["quadratic formula","解の公式"],
+    ["root","解"],
+    ["consecutive integers","連続する整数"],
+    ["product","積"]
+  ]
+}
