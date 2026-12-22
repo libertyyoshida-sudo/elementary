@@ -1,0 +1,43 @@
+{
+  "id": "u1-beat",
+  "g": 1,
+  "s": "music",
+  "t": "Beat and rhythm",
+  "ja": "拍とリズム",
+  "status": "beta",
+  "words": [
+    ["beat (pulse)","拍"],
+    ["rhythm","リズム"],
+    ["clapping along (tebyoshi, 手拍子)","手拍子"],
+    ["ta (one sound on one beat)","タ"],
+    ["ti-ti (two short sounds in one beat)","ティ・ティ"],
+    ["steady beat","一定の拍"],
+    ["tempo (speed of the beat)","速さ"],
+    ["keep the beat (hyo wo toru, 拍をとる)","拍をとる"],
+    ["music sheet","楽譜"],
+    ["sing together","みんなで歌う"]
+  ],
+  "qs": [
+    ["What is the beat (hyo, 拍) in music?","a steady pulse that you can clap or tap along with",["the loudest sound in the whole song","the name of a musical instrument","the first word of the song"],"The beat is the steady pulse of music, like a heartbeat that keeps going at the same speed.","6035e1016bc54271"],
+    ["Why do we clap on the beat when we sing together?","so the whole group keeps the same speed",["so the song becomes longer","so no one has to listen","so the words are hidden"],"Clapping on the beat helps everyone sing and move at the same speed.","f7b22c1b1792d419"],
+    ["How can you find the beat in a song?","listen for the steady pulse and tap along with it",["count only the words in the title","wait until the song is over","watch only the highest note"],"You find the beat by listening for the steady pulse and tapping evenly with it.","31c6870874b67704"],
+    ["What does ta (タ) mean in a rhythm pattern?","one sound on one beat",["two sounds on one beat","a rest with no sound","one long sound across two beats"],"Ta is one sound that fills one beat.","512f1bd8af153ac7"],
+    ["What does ti-ti (ティ・ティ) mean in a rhythm pattern?","two short sounds on one beat",["one long sound on one beat","one silent beat","one sound across three beats"],"Ti-ti fits two quick sounds into one beat.","15c3ff0f5a106d74"],
+    ["Which clapping matches the rhythm ta, ti-ti, ta, ta?","clap, two quick claps, clap, clap",["clap, clap, two quick claps, clap","two quick claps, clap, clap, clap","clap, two quick claps, clap, pause"],"Ta is one clap, ti-ti is two quick claps on one beat, and the last two ta are single claps.","5c4c93349f50ab40"],
+    ["How many beats are in the rhythm ta, ti-ti, ta, ta?","four",["two","three","five"],"Ti-ti fits two sounds into one beat, so the pattern still fills four beats.","d8c04e6c822b4bb1"],
+    ["Why do we use ti-ti in a rhythm?","to vary the rhythm while the beat stays steady",["to make the song slower","to stop the beat from being heard","to show that the song has ended"],"Two sounds in one beat change the rhythm, but the steady beat keeps going.","c54dd7fd71c9ef9c"],
+    ["What is rhythm (rizumu, リズム) in music?","a pattern of long and short sounds",["the highest note in a song","how loud the music is","the name of a musical instrument"],"Rhythm is the pattern of long and short sounds, counted against the beat.","c81f2f5e8352f922"],
+    ["What is the difference between the beat and the rhythm?","the beat is steady, and the rhythm is a pattern of sounds on it",["the beat is for drums, and the rhythm is for singing","the beat means high sounds, and the rhythm means low sounds","they are the same thing with two names"],"The beat is the steady pulse, and rhythm is the pattern of sounds made on top of it.","316bfc8d5da25768"],
+    ["How can you say tebyoshi (手拍子) in English?","clapping along to the beat",["hand puppet","handwriting practice","hand-washing song"],"Tebyoshi (手拍子) means clapping along with the music, so you can say clapping along to the beat.","a175cdc9508ac442"],
+    ["What should you do when the music gets faster?","clap faster so you stay with the same beat",["keep clapping at the old speed","stop clapping until the music ends","clap only on the first sound"],"When the music speeds up, your claps must speed up too so you stay with the beat.","fc217715b9a5202d"],
+    ["What should you do if you lose the beat while singing?","listen to the group and find the beat again",["stop singing and sit down for the rest of the song","sing louder than everyone else","keep singing faster and faster"],"If you lose the beat, listen to the group and catch up with the steady pulse.","4a8a5db5e08d9ce7"],
+    ["If you walk in time with a song, what does each step match?","one beat",["a whole song","a high note","a loud sound"],"Each step can match one beat, which is the steady pulse of the music.","b2b2ac2f77bada0b"],
+    ["What does a rhythm of four ta sounds (ta, ta, ta, ta) look like on the beat?","one sound on each of four beats",["two sounds on each beat","one long sound across four beats","four sounds all on the first beat"],"Four ta sounds fall one on each of four beats.","a6d5b6f88a0cb1c4"],
+    ["What is an easy way to show the beat with your body?","clap or tap your knee evenly",["wave your arms only at the end","jump only on the high notes","hold your breath for the whole song"],"Clapping or tapping evenly on your knee shows the steady beat clearly.","0b36a1343837b5d7"],
+    ["Why do we say ta and ti-ti out loud before we clap a rhythm?","to practise the pattern before we clap or play it",["to make the teacher stop the lesson","because ta and ti-ti are song titles","to replace the beat with words"],"Saying the rhythm words first helps us learn the pattern before we clap or play it.","f0d604def6715d4e"],
+    ["How do you say hyo wo toru (拍をとる) in English?","to keep the beat",["to take a break","to count the notes","to make a long sound"],"Hyo wo toru (拍をとる) means keeping the beat by clapping or tapping along with the music.","807a4b4ad006ea73"],
+    ["A song is played very slowly. What happens to the beat?","the beats come more slowly and are spaced farther apart",["the beats come faster","there are no beats at all","the beats become louder"],"A slow song has beats that come more slowly, so each beat is spaced farther apart.","2aa11923cce22c67"],
+    ["Which rhythm has the most sounds in one beat?","ti-ti, with two sounds",["ta, with one sound","a long sound across two beats","one silent beat"],"Ti-ti puts two sounds into one beat, so it has more sounds than ta in the same time.","15f09eaaa5d390d5"],
+    ["What is tempo (hayasa, 速さ) in music?","how fast or slow the beat goes",["how high or low the sound is","how loud or soft the sound is","the name of the song"],"Tempo is how fast or slow the beat goes, so a fast song has quick beats.","e272e08ff4ee09cf"]
+  ]
+}

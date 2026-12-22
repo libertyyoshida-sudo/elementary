@@ -1,0 +1,42 @@
+{
+  "id": "u3-recorder",
+  "g": 3,
+  "s": "music",
+  "t": "Soprano recorder",
+  "ja": "リコーダー",
+  "status": "beta",
+  "words": [
+    ["soprano recorder","ソプラノリコーダー"],
+    ["tonguing (saying tu)","タンギング"],
+    ["thumb hole","親指の穴"],
+    ["mouthpiece (utaguchi)","歌口"],
+    ["finger hole","指穴"],
+    ["finger pad","指の腹"],
+    ["fingering","運指"],
+    ["fingering chart","運指表"],
+    ["breath","息"],
+    ["recorder case","ケース"]
+  ],
+  "qs": [
+    ["Which recorder do students usually learn in grade 3 music class?","the soprano recorder (ソプラノリコーダー)",["the bass recorder (バスリコーダー)","a snare drum","a xylophone"],"Students usually learn the soprano recorder, which is small and high-pitched.","140a12484a60779b"],
+    ["Which hand goes on the top holes of the recorder?","the left hand",["the right hand","either hand, whichever you like","the hand that holds the case"],"The left hand covers the top holes, and the right hand covers the holes below.","aacb81c53dbc3dff"],
+    ["Where is the thumb hole on the soprano recorder?","on the back, covered by the left thumb",["on the front, covered by the right thumb","at the bottom end","inside the mouthpiece"],"The thumb hole is on the back, and the left thumb covers it when you play.","50b35a191ca39aea"],
+    ["What is tonguing (タンギング) on the recorder?","using the tongue to say 'tu' at the start of each note",["pressing the holes with the tongue","humming a melody while blowing","moving the tongue to change the pitch"],"Tonguing means touching the tongue to start each note clearly, as if saying tu.","16b9593fa4f230b3"],
+    ["Why do we tongue each note (saying 'tu')?","to start each note clearly and separate the notes",["to make the sound louder all the time","to stop the air from coming out","to tune the recorder while playing"],"Tonguing starts each note cleanly so that the notes do not blur together.","c54c0d5a2c59db4c"],
+    ["How should you cover the finger holes?","with the finger pads, covering each hole fully",["with the fingernails, lightly","by touching only the edges","by covering the holes only halfway"],"Covering each hole fully with the finger pad stops air from leaking and keeps the sound clear.","f86ad26156e55991"],
+    ["What can happen if a finger hole is only partly covered?","the note can sound unclear or wrong",["the note becomes twice as long","the recorder becomes lighter","the note is always played louder"],"A partly covered hole lets air leak out, so the note may sound unclear or wrong.","a6dca8b7b003577d"],
+    ["How should you blow into the recorder?","gently and steadily",["as hard as you can","in short, hard bursts","by sucking the air in"],"Gentle, steady breath gives a clear and stable sound.","0d6c26266491d19d"],
+    ["What is a good posture when playing the recorder?","sit up straight and hold the recorder in front of you",["lie down on the floor","bend far forward","hold it behind your back"],"Sitting up straight helps you breathe well and keeps the recorder steady.","4c44f86bfbe1d2ee"],
+    ["What is the top end of the recorder that you put your mouth on called?","the mouthpiece (utaguchi, 歌口)",["the thumb hole","the bell","the cleaning rod"],"The mouthpiece (歌口) is the top part where you blow air into the recorder.","5401ac8a8b88f4ae"],
+    ["What is the main job of the thumb hole?","to help hold the recorder and play some notes",["to let out water after playing","to make the recorder lighter only","to make the sound louder only"],"The thumb hole helps support the recorder and is used for some notes.","9267155d3013cfb0"],
+    ["What is a fingering chart (運指表) for?","to see which holes to cover for each note",["to choose the speed of a song","to write down the lyrics","to list the names of composers"],"A fingering chart shows which holes to cover to play each note.","c87aecb8447ba329"],
+    ["Why do we keep the recorder in a case when it is not in use?","to protect it from damage and dust",["to make it heavier for practice","to keep it warm for the next song","to make the sound louder"],"A case protects the recorder from dust and damage.","a2d7c1c2fb42ddc6"],
+    ["What should you do with the recorder after you play it?","wipe out the water and clean it",["leave the water inside to dry","shake it hard to remove the water","put it in a bag with food"],"Wiping out the water keeps the recorder clean and in good condition.","54f8d07ad9439c4e"],
+    ["Why do we practice slowly at first?","to check that each finger covers the right hole",["to make the song last longer","to play the notes louder","to finish before the others"],"Slow practice lets us make sure each finger covers the right hole before we play faster.","9a1b3f14fe313a02"],
+    ["What does 'soprano' mean in soprano recorder?","the high-sounding recorder that many students learn first",["the lowest recorder in the family","a recorder made of metal","a recorder named after its colour"],"Soprano means the higher-pitched recorder, which many students learn first.","0ccd460f72474309"],
+    ["How do you say 'to play the recorder' (rikoodaa wo fuku, リコーダーを吹く) in English?","to play the recorder",["to hit the recorder","to write the recorder","to sing the recorder"],"We say to play the recorder, because the recorder is an instrument we play.","252a163ac86621dc"],
+    ["How do you say 'finger holes' (yubi-ana, 指穴) in English?","finger holes",["key buttons","string pegs","valves"],"The holes you cover with your fingers on a recorder are called finger holes.","b4ec3f6e3cd6c1c0"],
+    ["How do you say 'to blow air into' (ki wo fukikomu, 息を吹き込む) in English?","to blow air into",["to suck air out of","to shake the air","to hum into"],"We say blow air into when we push breath into a wind instrument.","b665eefb2354cf2c"],
+    ["How do you say 'fingering' (unshi, 運指) in English?","fingering",["tonguing","breathing","tuning"],"Fingering (運指) means which fingers cover which holes to play a note.","44decc970ef27cb5"]
+  ]
+}
