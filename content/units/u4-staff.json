@@ -1,0 +1,43 @@
+{
+  "id": "u4-staff",
+  "g": 4,
+  "s": "music",
+  "t": "Staff and note names",
+  "ja": "五線譜と音名",
+  "status": "beta",
+  "words": [
+    ["staff (five lines)","五線譜"],
+    ["treble clef","ト音記号"],
+    ["line","線"],
+    ["space","間"],
+    ["note name (onmei)","音名"],
+    ["do re mi (scale name, kaimei)","階名"],
+    ["bar line (shosetsusen)","小節線"],
+    ["measure (shosetsu)","小節"],
+    ["note","音符"],
+    ["pitch (how high or low a sound is)","音の高さ"],
+    ["Japanese note name ha","ハ（C）"]
+  ],
+  "qs": [
+    ["What are the five horizontal lines used to write music called?","the staff (gosensho, 五線譜)",["the bar line (shosetsusen, 小節線)","the treble clef (to-on kigo, ト音記号)","the time signature (hyoushi kigo, 拍子記号)"],"Music is written on five lines called the staff (五線譜), and notes sit on or between them.","632df3ffd83f6eac"],
+    ["How many lines does a staff have?","five",["three","four","six"],"A staff (五線譜) always has five lines, which is why it is called gosensho.","6eab29df05ac5aaf"],
+    ["How many spaces does a staff have between its five lines?","four",["five","three","six"],"Five lines make four spaces between them.","a164c671c6e0821d"],
+    ["Which sign is written at the very beginning of the staff and curls around the G line?","the treble clef (to-on kigo, ト音記号)",["the bar line (shosetsusen, 小節線)","the rest (kyufu, 休符)","the dynamic mark forte (f)"],"The treble clef (ト音記号) curls around the G line, so the other notes can be named from it.","20dce276339a980f"],
+    ["Which note is on the bottom line of the treble clef staff?","E",["C","F","G"],"From the bottom, the lines of the treble clef staff are E, G, B, D and F.","fb0e058bdb39e5f0"],
+    ["Which note is on the second line from the bottom of the treble clef staff?","G",["E","B","D"],"The second line from the bottom is G, the line that the treble clef curls around.","eaee8b37189e487d"],
+    ["Which note is on the top line of the treble clef staff?","F",["D","A","G"],"The top line of the treble clef staff is F, after E, G, B and D.","126f9ae416703928"],
+    ["Which note names are in the four spaces of the treble clef staff, from bottom to top?","F, A, C, E",["E, G, B, D","C, D, E, F","G, B, D, F"],"The four spaces from bottom to top are F, A, C and E.","b2a19cc9c94aa4c8"],
+    ["Which note is in the first space from the bottom of the treble clef staff?","F",["E","G","A"],"The first space from the bottom is F, between the bottom line E and the second line G.","6dd00fdd28f7ecdd"],
+    ["What is the treble clef also called?","the G clef",["the F clef","the C clef","the bass clef"],"The treble clef (ト音記号) is also called the G clef because it marks the G line.","37844899f2d67e5b"],
+    ["In Japanese note names, which note is ha (ハ)?","C",["D","E","G"],"In Japanese note names, ha (ハ) is C, ni (ニ) is D, and ho (ホ) is E.","0eed30a8cf912532"],
+    ["In Japanese note names, what is to (ト) in English?","G",["D","B","F"],"In Japanese note names, to (ト) is the same note as G, the fifth note counting from C.","54868972ecd46fa6"],
+    ["In Japanese note names, what is ho (ホ) in English?","E",["D","F","G"],"In Japanese note names, ho (ホ) is E, the third note counting from C.","6a95e8f3eaa1524d"],
+    ["In Japanese note names, what is i (イ) in English?","A",["B","G","C"],"In Japanese note names, i (イ) is A, the sixth note counting from C.","a61afe415353ba07"],
+    ["Why do musicians use note names such as C, D, E, F and G?","to name the exact pitch of each note",["to show how fast the song should be played","to show how loud each note should be","to count the beats in each measure"],"Note names name a fixed pitch, so a C always means the same height of sound.","489dff9b65caef54"],
+    ["Why do notes get higher on the staff for higher sounds?","so the picture on the staff matches how high or low each sound is",["so the staff shows how long each sound lasts","so the staff shows which instrument to use","so the staff shows where to breathe"],"Higher positions on the staff show higher pitches, so the written notes match the sounds.","ce1c95e28f91aacd"],
+    ["Which direction do we read notes on the staff?","from left to right",["from right to left","from top to bottom","from bottom to top"],"Music is read from left to right, like English writing, while pitch goes up from bottom to top.","c51aedab6ba9f5ed"],
+    ["Why do we write a bar line (shosetsusen, 小節線) on the staff?","to show where each measure ends, so the beats are easy to count",["to show the loudest note in the song","to show where the singer should breathe","to show that the song is finished"],"Bar lines (小節線) mark the edges of each measure, which makes the beats easy to follow.","675774aa1ea0cf15"],
+    ["Why do Japanese children learn both note names and do re mi (kaimei, 階名)?","note names give fixed pitches, while do re mi name the steps of a scale",["they are the same thing in two different languages","do re mi is only used for drums","note names are only used for singing"],"Note names (音名) name fixed pitches, and do re mi (階名) name the steps of a scale.","61a2179a54347088"],
+    ["What is the Japanese word for do re mi names?","kaimei (階名)",["onmei (音名)","onbu kigo (音部記号)","hyoushi (拍子)"],"Kaimei (階名) is the Japanese word for do re mi, while onmei (音名) is for C, D, E.","09d599fb478c6264"]
+  ]
+}
