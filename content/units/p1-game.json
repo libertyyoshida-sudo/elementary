@@ -1,0 +1,43 @@
+{
+  "id": "p1-game",
+  "g": 1,
+  "s": "pe",
+  "t": "Tag and ball games",
+  "ja": "ゲーム（ボール・鬼遊び）",
+  "status": "beta",
+  "words": [
+    ["tag","鬼ごっこ (onigokko)"],
+    ["tail tag","しっぽ取り (shippo-tori)"],
+    ["freeze tag","氷鬼 (kōri-oni)"],
+    ["the chaser","鬼 (oni)"],
+    ["dodgeball","ドッジボール"],
+    ["basket toss","玉入れ (tama-ire)"],
+    ["referee","審判 (shinpan)"],
+    ["fair play","フェアプレー"],
+    ["rules","ルール"],
+    ["team","チーム"]
+  ],
+  "qs": [
+    ["Why do we agree on the rules before a tag game (onigokko, 鬼ごっこ)?","so everyone knows how to play and plays fairly",["so the teacher can take a rest","so the strongest child always wins","so the game can be made shorter"],"Agreeing on rules first means everyone knows what to do and the game is fair.","f4fbb7130465f11a"],
+    ["What is the most important part of fair play?","following the rules and respecting others",["winning at any cost","hiding the rules from new players","changing the rules when you are losing"],"Fair play means following the rules and treating everyone with respect.","7e110b7db7ca62dd"],
+    ["What should a player do after being tagged in a tag game?","stop, accept it, and follow the game's rules",["keep running without stopping","push the tagger","refuse to change roles"],"Accepting the tag and following the rules keeps the game fun and fair.","1d2340ac74ec9631"],
+    ["Why should we not push or grab others when running in a tag game?","it can cause falls and injuries",["it makes the tag count faster","it helps the team score more","the rules say we must"],"Pushing or grabbing is unsafe and goes against the rules.","72683e00f232c767"],
+    ["In tail tag (shippo-tori, しっぽ取り), what do players try to do?","take the tails from other players' belts",["tag each other on the shoulder","throw a ball to hit others","hold hands to make a chain"],"In tail tag, players try to take the paper or cloth tails from others.","ae872985767f4c8b"],
+    ["In freeze tag (kōri-oni, 氷鬼), what happens to a player who is tagged?","they stop and wait for a teammate to touch them",["they sit out until the game ends","they run to the other side of the field","they switch sides with the chaser"],"A tagged player freezes until a teammate touches them to free them.","d9b34969bad3be91"],
+    ["What is dodgeball (dojji-bōru, ドッジボール) about?","throwing a ball to hit players on the other team",["catching a ball on a stick","kicking the ball into a goal","hitting a ball with a bat"],"In dodgeball, players throw balls at the other team and try to catch balls to stay in the game.","a0b0ff804e2560f8"],
+    ["Why do we avoid throwing balls at the head in dodgeball?","to keep everyone safe from injuries",["because it gives fewer points","because the referee cannot see it","because the rules say faces are worth more"],"Aiming at the head can cause serious injuries, so we aim at the body.","eb521033d66ce789"],
+    ["Why do we catch a ball with both hands when we can?","to keep control and avoid dropping or hurting ourselves",["to show off to others","to make the ball bounce higher","to make the game last longer"],"Using both hands gives better control and lowers the risk of a dropped ball.","f5456dcd00411964"],
+    ["What is the English word for the person who makes decisions in a game (shinpan, 審判)?","referee",["captain","coach","spectator"],"A referee makes decisions and keeps the game fair.","a181fae35a4dbe6f"],
+    ["Why do we accept the referee's decision in a game?","to keep the game fair and respectful",["to argue until we win","because referees are always right about everything","to leave the game early"],"Accepting decisions respects the referee and keeps the game going smoothly.","920437f3add8ac74"],
+    ["What is good sportsmanship?","shaking hands and saying thank you after the game",["celebrating loudly over the other team","ignoring the other team after the game","blaming teammates for losing"],"Good sportsmanship means respecting both teams before and after the game.","a2cdc07ad05bed63"],
+    ["Why do we stop throwing when the signal sounds in the basket toss (tama-ire, 玉入れ)?","so both teams stop together and the balls can be counted fairly",["so the strongest player throws last","so the game is quicker","so the basket breaks less"],"Both teams throw at the same time and stop together at the signal, so the count is fair.","c8e7c4674ac7948a"],
+    ["Why should players stay inside the playing area?","to keep the game organized and safe",["so they can leave early","to hide from the other team","so the teacher does not have to count"],"Staying in the area keeps the game organized and prevents players from getting lost or hurt.","a2055fe654a65b1e"],
+    ["What is a good reason to change the rules of a game?","when everyone agrees and the change is fair",["when you are losing","when the strongest player asks","when the teacher is not looking"],"Rules should change only when everyone agrees and the change is fair to all players.","cab6f7d792fde0a9"],
+    ["Why should we keep the playing area clear of bags and shoes?","so no one trips while running",["so the ball bounces better","so the teacher can find them","so the field looks clean for visitors"],"Items on the ground can cause trips and falls during the game.","f9c8217c9eec8ee9"],
+    ["Why do we cheer for both teams in a fair game?","to show respect for everyone who plays",["to make the other team nervous","to help the teacher count points","to get a higher score"],"Cheering for everyone shows respect and makes the game enjoyable.","1bd2d76dfe88cc4e"],
+    ["What should we do when a player is hurt during a game?","stop the game and tell the teacher",["keep playing and ask them later","throw the ball at them","ignore them until the game ends"],"Stopping the game and telling the teacher makes sure the injured player gets help.","dbeb9a508af661ae"],
+    ["Why do we pass the ball to teammates who are open?","to help the team move the ball and include everyone",["to keep the ball for yourself","to pass only to the fastest friend","to make the other team lose the ball"],"Passing to open teammates helps the team work together and keeps everyone involved.","2be586c744fb41b3"],
+    ["In onigokko (鬼ごっこ), what is the oni?","the chaser",["the winner","the referee","the captain"],"The oni is the player who chases the others in a tag game.","87505d9633404957"],
+    ["Why should a tag player not run into a wall or fence?","to avoid crashing into hard objects",["to make the game quicker","because walls are safe bases","to scare the other team"],"Running toward hard objects can cause injuries, so we keep away from them.","1d46aaa21332d5c5"]
+  ]
+}
