@@ -1,0 +1,42 @@
+{
+  "id": "h5-nutrition",
+  "g": 5,
+  "s": "home",
+  "t": "Nutrition and a balanced meal",
+  "ja": "栄養を考えた食事",
+  "status": "beta",
+  "words": [
+    ["nutrients (eiyo, 栄養)","栄養"],
+    ["body-building foods (red group)","体をつくる食品（赤）"],
+    ["energy foods (yellow group)","エネルギーのもと（黄）"],
+    ["body-conditioning foods (green group)","体の調子を整える食品（緑）"],
+    ["balanced meal","バランスのよい食事"],
+    ["ichiju-sansai (一汁三菜)","一汁三菜"],
+    ["side dish (okazu, おかず)","おかず"],
+    ["school lunch (kyushoku, 給食)","給食"],
+    ["itadakimasu (いただきます)","いただきます"],
+    ["food group (shokuhin-gun, 食品群)","食品群"]
+  ],
+  "qs": [
+    ["Which group of foods helps build the body, such as meat, fish, eggs, and beans?","body-building foods (red group)",["energy foods (yellow group)","body-conditioning foods (green group)","sweets and sugary drinks"],"Body-building foods (red group) help us grow and repair our bodies.","19e83dbf1c80a566"],
+    ["Which group gives us energy to move and think, such as rice, bread, and noodles?","energy foods (yellow group)",["body-building foods (red group)","body-conditioning foods (green group)","fresh vegetables and fruit"],"Energy foods (yellow group) give us the energy we need for work, study, and play.","029580eb52a622ff"],
+    ["Which group helps keep the body healthy, such as vegetables, fruit, and seaweed?","body-conditioning foods (green group)",["body-building foods (red group)","energy foods (yellow group)","oil and butter"],"Body-conditioning foods (green group) help keep our body working well.","c9f71901fdd2dafd"],
+    ["Why should we eat foods from all three groups every day?","so the body gets the nutrients it needs to grow and stay healthy",["so we can eat only our favorite foods","so we can skip breakfast","so food lasts longer in the fridge"],"Eating from all three groups gives the body a mix of the nutrients it needs.","01545367768697fb"],
+    ["Which English phrase means a meal with foods from all three groups in good amounts?","balanced meal",["favorite meal","big meal","quick meal"],"A balanced meal has foods from all three groups in good amounts.","431427a983968ba8"],
+    ["What does ichiju-sansai (一汁三菜) mean?","rice, one soup, and three side dishes",["rice, three soups, and one side dish","one soup and one dessert","four side dishes with no rice"],"Ichiju-sansai (一汁三菜) is the usual Japanese meal of rice, one soup, and three side dishes.","d8e8c72cd8815b19"],
+    ["Why is the ichiju-sansai (一汁三菜) meal good for nutrition?","it mixes many kinds of foods from the three groups",["it uses only rice and noodles","it has no vegetables at all","it includes only sweets and fruit"],"Many small dishes give a mix of foods from all three groups in one meal.","3f4e5d830beb1e22"],
+    ["Why do we eat breakfast every day?","to get energy and nutrients to start the day",["to make the body sleep longer","to skip lunch","to save money on dinner"],"Breakfast gives us energy and nutrients so we can learn and move well in the morning.","e4b44b4c9dfeef52"],
+    ["How do you say eiyo (栄養) in English?","nutrients",["vitamins","calories","recipes"],"Nutrients are the substances in food that the body needs to live and grow.","84a0aad2b2637f67"],
+    ["Why should we chew our food well?","to help digest food and feel full",["to finish meals faster","to make food colder","to avoid talking at the table"],"Chewing well helps the stomach digest food and is good for our health.","aee6856b444f5d6d"],
+    ["How do you say shokuhin-gun (食品群) in English?","food group",["food list","food class","food shelf"],"A food group is a set of foods with similar nutrients, such as the red group.","ebd13d395e69b029"],
+    ["Which of these is a side dish (okazu, おかず)?","grilled fish",["rice","miso soup","green tea"],"Side dishes (おかず) are eaten with rice, such as grilled fish or cooked vegetables.","43e3b070306f5987"],
+    ["What does itadakimasu (いただきます) show before a meal?","thanks for the food and for the people who made it",["a request to start the cooking","a warning that the food is hot","a count of how many people are eating"],"Itadakimasu (いただきます) is said before eating to thank everyone who helped bring the food to us.","c1abceedaaaf387f"],
+    ["Which is a healthy snack choice?","fresh fruit",["candy only","soda every day","salty chips every hour"],"Fresh fruit gives vitamins and natural sugar, and it is a better choice than sweets.","05a3fb0db424a032"],
+    ["How do you say okazu (おかず) in English?","side dish",["main dish","dessert","snack"],"A side dish is a smaller dish eaten with the main food, such as rice.","ab3fda64707547e3"],
+    ["What might happen if a child eats mostly sweets and few vegetables?","the body may lack nutrients it needs",["the body grows taller and stronger","the body needs no nutrients from vegetables","the child gets all vitamins from sugar"],"A diet with few vegetables may lack vitamins and minerals that the body needs.","a2ef7372a24a351f"],
+    ["Why is school lunch (kyushoku, 給食) planned with balanced foods?","so students get balanced nutrition in one meal",["so students can skip classroom cleaning","so the menu is always the same dish","so cooks do not need to plan the menu"],"School lunch is planned so that students get a mix of nutrients at school.","7cdf853f2efb6f42"],
+    ["How do you say kyushoku (給食) in English?","school lunch",["packed lunch","picnic","snack time"],"School lunch (給食) is the meal served at school to students.","5fb55f5efc22901f"],
+    ["Why do we wash fruits and vegetables before eating them?","to remove dirt and germs",["to make them cooler","to make them sweeter","to keep their vitamins for next time"],"Washing removes dirt and germs, so fruits and vegetables are clean to eat.","fe833c3a062c337f"],
+    ["Which drink is a good choice with most meals?","water",["soda","sweet juice with lots of sugar","energy drink"],"Water is a simple drink that does not add extra sugar to a meal.","86fbc72a64eb7c6b"]
+  ]
+}

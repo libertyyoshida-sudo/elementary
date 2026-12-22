@@ -1,0 +1,42 @@
+{
+  "id": "a2-play",
+  "g": 2,
+  "s": "art",
+  "t": "Shaping play with found materials",
+  "ja": "造形遊び",
+  "status": "beta",
+  "words": [
+    ["shaping play (zōkei-asobi, 造形遊び)","造形遊び"],
+    ["found materials","身の回りの材料"],
+    ["cardboard box","段ボール箱"],
+    ["paper cup","紙コップ"],
+    ["stacking (putting one thing on another)","積み重ねること"],
+    ["balance","つり合い"],
+    ["stable (does not fall over)","安定している"],
+    ["join (connect two parts)","つなぐ"],
+    ["take turns","順番にやること"],
+    ["reuse (use again)","再び使うこと"]
+  ],
+  "qs": [
+    ["What do children mainly use in shaping play (zōkei-asobi, 造形遊び)?","materials we find around us, such as boxes, paper cups, and sticks",["ready-made kits with written instructions for one model","only special paint bought from a shop","computer software on a tablet"],"Shaping play mainly uses everyday materials such as boxes, paper cups, and sticks to make and play with new things.","75a9f9c30aac2cce"],
+    ["Why do children often use cardboard boxes and paper cups in shaping play?","they are easy to find, light, and can be joined and stacked in many ways",["they are the only materials allowed at school","they cannot be changed once they are used","they must be used exactly as the box says"],"Everyday materials are easy to get and change, so children can try many shapes and ideas.","8a1ee6ad7e60e751"],
+    ["How can you keep a tall tower of boxes from falling over?","put the biggest box at the bottom and smaller boxes on top",["put the smallest box at the bottom and the biggest on top","line all the boxes up side by side","stack the boxes on a tilted desk"],"A wide, heavy base at the bottom helps the tower stay balanced and stable.","9f3fbf8c8d2ef034"],
+    ["Why is it useful to try different ways of joining materials?","to find new shapes and ideas by trying different ways",["to finish the work as fast as possible","to make the work heavy so it stays on the desk","to hide the materials from other groups"],"Trying different ways of joining helps us discover new forms and ideas.","8ebaa19183345410"],
+    ["What is the main goal of shaping play?","to enjoy making things and to think of our own ideas",["to copy a picture exactly as the book shows","to win a prize for the most expensive work","to learn the names of all the tools"],"Shaping play is about enjoying making and playing with our own ideas, not copying.","615967b345e5475f"],
+    ["Which word means materials we find around us and can reuse?","found materials",["finished products","school supplies","store-bought kits"],"Found materials are things like boxes and sticks that we find and reuse in our work.","4a93e40157f964bf"],
+    ["Why should you think about balance when you build with materials?","so the work will not fall over when someone touches it",["so the work will change color in the light","so the work becomes lighter to carry","so the work can be sold after class"],"Good balance keeps a shape stable, so it stands without falling over.","c590a7dbb3ba0ae1"],
+    ["Why do friends build a large shape together in a group?","to combine ideas and make something bigger than one person could make",["to finish before the bell without talking","to let one person do all the work","to hide their work from the teacher"],"Working together lets a group combine ideas and build bigger works.","87299fa46beacc4d"],
+    ["What is a good way to share a table during group play?","take turns and tell the group what you plan to make",["take all the materials for yourself","push others away from your part","cover your work so no one can see it"],"Taking turns and sharing your plan helps everyone join in fairly.","7b3df786b57eed6e"],
+    ["What should you do with the materials when shaping play is over?","put them back in their place and clean the table",["take them home for your own use","leave them on the floor for the next class","hide them under the table"],"Cleaning up keeps the room tidy and lets other classes use the materials.","abb210f4ea2d2ddd"],
+    ["Which is a good way to start a shaping play work?","look at the materials and think about what they could become",["copy a shape from a book without changing it","wait for the teacher to draw the shape first","throw away any material you do not know"],"Looking at materials and imagining what they could become is a good first step.","f365c05b8417686d"],
+    ["Why do we use found materials instead of buying new ones every time?","to reuse things and think about art with what is near us",["because new materials are not allowed at school","because found materials never break","because new paper is too thick to cut"],"Reusing found materials helps us save things and be creative with what we have.","726d39eeaccc1cc2"],
+    ["What is the difference between shaping play and drawing a picture?","shaping play builds 3D works from materials, and drawing makes flat pictures",["shaping play uses only pencils, and drawing uses boxes","they are the same activity with two different names","drawing is done only with a computer"],"In shaping play we build things in space; in drawing we show ideas on a flat surface.","1bd48ed7bc188c3b"],
+    ["How do you say 'zōkei-asobi' (造形遊び) in English?","shaping play",["drawing practice","craft homework","free reading time"],"Shaping play is the usual English name for zōkei-asobi (造形遊び), meaning making and playing with materials.","fa1c1254a820c50a"],
+    ["Why should you check for a safe place before building a tall shape?","so the shape will not hit people or fall on someone",["so the teacher can see it from the hallway","so the shape will be painted later","so the shape becomes heavier"],"A safe place keeps the shape from falling on people, so everyone stays safe.","66a7c589b2f6a0ef"],
+    ["Why do children change their first idea while playing with materials?","because trying new things can show better ways to make the shape",["because the first idea is always wrong","because the teacher asks for a new idea every day","because the materials disappear after one try"],"Trying things out often shows new possibilities, so changing an idea is part of play.","82fccacfeeb81fa9"],
+    ["What does stacking mean in shaping play?","putting one thing on top of another",["cutting things into small pieces","wrapping things in paper","pressing things flat"],"Stacking means placing pieces one on another, like building a tower of boxes.","8a030af6da06d1c4"],
+    ["Why should you keep the floor clear while building?","so no one trips over the materials on the floor",["so the floor can be used as a stage","so the teacher can take photos","so the floor stays cold"],"A clear floor keeps everyone safe from tripping over materials.","226f62f05a0ae51e"],
+    ["Why is it helpful to build with a partner?","to share ideas and help each other keep the shape balanced",["so one person can build alone for both","so the work must be done in silence","so only one person gets credit for it"],"Working with a partner lets you share ideas and support each other.","306123a3fc472197"],
+    ["How can you explain your shaping play work to a foreigner in one sentence?","I built a tall tower with boxes and paper cups with my friends.",["I drew a tower with a pencil on paper.","I copied a tower from a book exactly.","I bought a ready-made tower from a shop."],"A clear sentence says what materials you used and what you built.","e963e782ad4be5a5"]
+  ]
+}

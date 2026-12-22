@@ -1,0 +1,43 @@
+{
+  "id": "h5-clean",
+  "g": 5,
+  "s": "home",
+  "t": "Tidying and cleaning",
+  "ja": "整理整頓と掃除",
+  "status": "beta",
+  "words": [
+    ["tidying (seiri, 整理)","整理"],
+    ["putting in order (seiton, 整頓)","整頓"],
+    ["sweeping (haku, 掃く)","掃く"],
+    ["wiping (fuku, ふく)","ふく"],
+    ["broom (hoki, ほうき)","ほうき"],
+    ["dustpan (chiritori, ちりとり)","ちりとり"],
+    ["feather duster (hataki, はたき)","はたき"],
+    ["cleaning cloth (zokin, 雑巾)","雑巾"],
+    ["detergent (senzai, 洗剤)","洗剤"],
+    ["year-end cleaning (osoji, 大掃除)","大掃除"],
+    ["cleaning duty (soji toban, 掃除当番)","掃除当番"]
+  ],
+  "qs": [
+    ["Why do we clean from high places to low places?","so dust that falls down is cleaned up last",["so the floor is cleaned first","so the cleaning cloth gets dirty faster","so the room gets colder"],"Cleaning from high to low lets dust fall down, and the floor is cleaned last.","ae1a6592bfa6e684"],
+    ["What is the right order to clean a room?","high places first, then tables, then the floor last",["the floor first, then the shelves","tables first, then the floor, then the shelves","the floor first, then tables, then the shelves"],"We clean high places first so that dust falls down and is removed when we clean the floor.","c56a157bcdb6225a"],
+    ["Why do we sweep (haku, 掃く) the floor before wiping it?","so dust and grit are removed and do not smear when wiped",["so the floor dries faster","so the broom gets wet","so the floor looks shiny"],"Sweeping first removes loose dust, so wiping does not spread it around.","7988c4f519206faf"],
+    ["Which tool is used to sweep dust from the floor?","broom (hoki, ほうき)",["feather duster (hataki, はたき)","cleaning cloth","dustpan alone"],"A broom (ほうき) is used to sweep dust and small rubbish into a pile.","09e890f5eea2138b"],
+    ["What is a dustpan (chiritori, ちりとり) used for?","to collect the dust and rubbish swept from the floor",["to hold water for wiping","to store cleaning cloths","to hold food for pets"],"A dustpan (ちりとり) is held under the swept dust so it can be thrown away.","8f99cfedf7a4cb3b"],
+    ["Why do we wipe the floor with a damp cleaning cloth (zokin, 雑巾)?","to pick up dirt that sticks to the floor",["to dry the floor after mopping","to make dust fly into the air","to dry out the broom"],"A damp cloth picks up dirt that a broom cannot remove.","f3b8d8b40e32f149"],
+    ["Why do we wring out a cleaning cloth before wiping?","so the floor is not too wet and slippery",["so the cloth gets heavier to hold","so the dirt sticks to the cloth more","so the water becomes warm"],"A cloth that is too wet leaves the floor slippery and can cause falls.","08bb10c5bdbf16ac"],
+    ["Why do we open windows while cleaning?","to let fresh air in and carry dust out of the room",["to let the dust stay inside","to make the room colder for the food","to let insects in to help"],"Fresh air carries dust out of the room while we clean.","62ce49ec47e7746a"],
+    ["How do you say hoki (ほうき) in English?","broom",["mop","brush","vacuum"],"A broom is used to sweep dust and small rubbish from the floor.","9ee7a9d1b6c86c93"],
+    ["How do you say chiritori (ちりとり) in English?","dustpan",["dust bin","dust mask","dust cloth"],"A dustpan is a small flat tool that holds swept dust.","e2bce1c7751be3c6"],
+    ["Why do we put things in order (seiton, 整頓) after tidying?","so we can find and use them easily next time",["so the room looks empty","so we can hide things from the family","so things can be thrown away"],"Putting things in order means placing them where they are easy to find and use.","118f556ab9134d6d"],
+    ["What is the difference between tidying (seiri, 整理) and putting in order (seiton, 整頓)?","tidying removes unneeded things; putting in order makes the rest easy to use",["they are the same thing","tidying means washing things, and putting in order means folding them","tidying places things, and putting in order removes them"],"Tidying (整理) removes unneeded items, while putting in order (整頓) arranges what remains for easy use.","7769fc3c741cf50d"],
+    ["How do you say osoji (大掃除) in English?","the big cleaning before the New Year",["daily cleaning","cleaning only the desk","cleaning only the windows"],"Osoji (大掃除) is the big house cleaning done at the end of the year, before the New Year.","469e04530616d17d"],
+    ["Why should we use detergent (senzai, 洗剤) carefully?","to protect our skin and keep surfaces safe",["to make the floor sticky","to make the water warmer","to make the cloth heavier"],"Detergents can irritate skin, so we use the right amount and wear gloves if needed.","aafa2a3cf79ca41c"],
+    ["Why do we use a feather duster (hataki, はたき) on high shelves?","to knock dust down from high places before sweeping",["to wipe the floor","to mix the dust into the air","to make noise while cleaning"],"A feather duster (はたき) knocks dust from high places so it can be swept up from the floor.","b7b181f064a2724c"],
+    ["Why do classes take turns with cleaning duty (soji toban, 掃除当番)?","so everyone shares the work and the room stays clean",["so only the strongest students clean","so the teacher can rest","so cleaning is done once a month"],"Taking turns shares the work fairly and keeps the classroom and school clean.","b9b7892443ee6f74"],
+    ["How do you say soji toban (掃除当番) in English?","cleaning duty",["cleaning rule","cleaning class","cleaning party"],"Cleaning duty is a turn to clean the classroom or school.","95b8eee855f08f86"],
+    ["Why do we wipe the desk after eating?","to remove crumbs and germs",["to keep the desk warm","to protect the desk from ink","to make the desk shine forever"],"Wiping removes crumbs and germs, which keeps the desk clean and healthy.","e15c3dadf71bd7f2"],
+    ["What should you do if you find broken glass while cleaning?","tell an adult and clean it with a dustpan and gloves",["pick it up quickly with bare hands","sweep it under the cupboard","leave it until someone else finds it"],"Broken glass can cut skin, so an adult should help and the glass should be cleared safely.","ed2563e184c41f9b"],
+    ["What is the purpose of cleaning (soji, 掃除) at school?","to keep the place clean and comfortable for everyone",["to earn points for the class","to finish homework faster","to pass a test"],"School cleaning keeps shared places clean and comfortable for all students.","13588d01ca0504d3"]
+  ]
+}

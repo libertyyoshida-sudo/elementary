@@ -1,0 +1,43 @@
+{
+  "id": "a6-design",
+  "g": 6,
+  "s": "art",
+  "t": "Design for people and messages",
+  "ja": "デザイン",
+  "status": "beta",
+  "words": [
+    ["design (planning how things work)","デザイン"],
+    ["universal design (for everyone)","ユニバーサルデザイン"],
+    ["pictogram (a picture sign)","ピクトグラム"],
+    ["packaging (wrapper of a product)","パッケージ"],
+    ["logo (mark for a company)","ロゴマーク"],
+    ["poster (a large printed message)","ポスター"],
+    ["usability (how easy a thing is to use)","使いやすさ"],
+    ["sign (a board that shows information)","案内表示"],
+    ["purpose (the job a design must do)","目的"],
+    ["clear message (easy to understand)","わかりやすさ"]
+  ],
+  "qs": [
+    ["What should a designer think about first when making a poster?","what message it should give to the people who see it",["which paper is the most expensive","how to hide the message from readers","how many colors the printer can use"],"Deciding the message first guides every other choice in the poster's design.","a51d55bc5a22f07d"],
+    ["Why do signs often use pictograms (pikutoguramu, ピクトグラム) instead of many words?","so people who read other languages can still understand them quickly",["so signs look more like art than information","so the signs are harder to read at a glance","so people must read the words slowly"],"Pictograms show meaning with a picture, so many people can understand them quickly.","dc65567cc5e88ae5"],
+    ["What is universal design (yunibāsaru dezain, ユニバーサルデザイン)?","a design that as many people as possible can use",["a design only for people with special needs","a design that uses only one color","a design that only famous artists can make"],"Universal design means things are made so that people of all ages and abilities can use them.","5994432fa97f50a9"],
+    ["Why do designers make the letters on a sign large and clear?","so people can read them quickly from a distance",["so the sign costs less to make","so fewer people notice the sign","so the sign can be read only up close"],"Large, clear letters can be read quickly, even when people are walking past or far away.","d9fd5f56dd5c63cb"],
+    ["How can a designer make a chart easier for everyone to read?","use colors that differ in brightness and add words or shapes",["use only red and green with no labels","use many shades that look almost the same","use pale colors with thin lines"],"Adding labels and different brightness helps people who cannot tell some colors apart.","1c828f31efe3973f"],
+    ["What is a logo (rogomāku, ロゴマーク) mainly used for?","to show who a company or group is, in a simple mark",["to list all the prices of products","to hide the name of the company","to show the exact address of the office"],"A logo is a simple mark that helps people recognize a company or group.","a93234aba46f1ae7"],
+    ["What does packaging (pakkēji, パッケージ) do for a product?","protects the product and tells people what is inside",["makes the product heavier to carry","hides the price from buyers","replaces the product when it breaks"],"Packaging protects the product and gives buyers information about it.","23b321d93007e834"],
+    ["How do designers make a message clear?","use simple shapes, few words and colors that fit the message",["use as many words and colors as possible","use small, pale letters that are hard to see","use shapes that are hard to recognize"],"Simple shapes and few words help people understand the message at a glance.","da20e93042d7d282"],
+    ["Why should a designer ask other people to try a sign or a product?","to find out whether it is easy to understand and use",["to make the design look older","to keep the design secret from everyone","to prove that the design cost less"],"Testing with others shows problems that the designer may not notice.","73be7daf733734c0"],
+    ["Which design choice helps people with weak eyesight read a sign?","large letters that clearly stand out from the background",["small letters in light gray","letters that overlap a busy picture","colors that are close to each other in brightness"],"Large letters that stand out are easier to see for people with weak eyesight.","d8452fa417031865"],
+    ["What is the best order for making a poster?","plan the message, sketch ideas, make the final design, check it",["make the final design, sketch ideas, plan the message, check it","check it, make the final design, sketch ideas, plan the message","sketch ideas, plan the message, check it, make the final design"],"First you plan the message, then you try ideas, make the final design, and check it.","dbc13819e0842d14"],
+    ["Why are some product lids designed with wide, easy-to-grip shapes?","so people with weak grip or small hands can open them easily",["so only adults can open the lid","so the lid is harder to lose","so the product looks heavier"],"A wide, easy-to-grip shape helps many people use the product without difficulty.","a62977271c9c733d"],
+    ["Why are signs often placed at eye level?","so people can see them easily without looking far up or down",["so signs can be hung where no one walks","so the signs are hidden from most people","so people must bend down to read them"],"Eye-level signs can be read without strain, so more people can understand them.","b39315ebb69780d5"],
+    ["Why is a simple shape good for a logo?","so people can remember it easily",["so the logo needs many colors to print","so the logo can hide the company name","so the logo must be very large to be seen"],"Simple shapes are easy to remember and recognize, even when they are small.","9c38104148caabb9"],
+    ["Why do designers use only a few colors on a poster?","so the message stands out and is easy to read",["so the poster costs more to print","so people cannot see the pictures well","so the poster uses up extra paint"],"Using only a few colors keeps the poster simple, so the main message stands out.","854701f156a47c9d"],
+    ["What is the main difference between a logo and a poster?","a logo is a mark for an identity, while a poster gives a message",["a logo is always made of words only","a poster is never printed on paper","a logo is used only on food packages"],"A logo represents who someone is, while a poster is made to share a message.","e2bc7062bd837fdb"],
+    ["What should the label on a food package tell people?","what the food is and how to store or use it",["only the designer's name","the secret recipe of the factory","only a picture with no words"],"Labels give buyers the information they need to use the food safely.","c1257d42e960b57b"],
+    ["How can a designer make a sign easy to find?","place it where people look first, such as near the entrance",["hide it behind other signs","put it high on a wall where no one looks","use the same color as the wall"],"A sign is easy to find when it is placed where people naturally look or walk.","bbe88729e83ad27c"],
+    ["What is design (dezain, デザイン) in art class?","planning how something will look and work for people",["copying a famous painting exactly","making a drawing as fast as possible","decorating only the surface of an object"],"Design means planning the shape, color and use of something so it works well for people.","73107a7b958adfa5"],
+    ["Why do signs often use arrows?","to show the direction people should go",["to decorate the sign","to show that the sign is old","to make the sign heavier"],"An arrow quickly shows which way to go, so people do not need to read long words.","5cdc667f162f6598"],
+    ["Why does a designer think about where a product will be used?","because the place decides which size, shape and material work best",["because products are never used outside the factory","because color matters more than anything else","because the designer must always use the same place"],"A product for a kitchen, a school or the outdoors needs different sizes, shapes and materials.","7ade21871e0238c6"]
+  ]
+}
