@@ -156,3 +156,5 @@ dialog.account .note{color:var(--mute);font-size:.85em}
 .draft{background:var(--acc);color:#fff;font-weight:800;font-size:12px;border-radius:8px;padding:2px 8px;margin-inline-start:6px}
 .beta{background:var(--mute)}
 .draftbar{margin:0;padding:8px 16px;text-align:center;font-weight:800;background:var(--acc);color:#fff}
+.subj-chip{border-color:var(--c,var(--sunink))}
+.subj-chip.on{background:var(--c,var(--sunink));border-color:var(--c,var(--sunink));color:#fff}

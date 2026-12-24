@@ -446,7 +446,7 @@ const GEN = {
 // ───────── state ─────────
 const SUB = Object.fromEntries(SUBJECTS.map(s => [s.id, s]));
 const UNIT = Object.fromEntries(UNITS.map(u => [u.id, u]));
-let S = { view: "home", grade: 0, quiz: null, cards: null };
+let S = { view: "home", grade: 0, subject: "", quiz: null, cards: null };
 // While logged in, records live under a per-user key, so logging out shows the device's own records again
 const recordKey = k => { let id = null; try { id = localStorage.getItem("er-signed-in"); } catch {} return id && id !== "1" ? `${k}:${id}` : k; };
 let best = store.get(recordKey("er-best"), {});
@@ -471,8 +471,11 @@ async function withUnits(ids, then) {
   try { await needed(ids); S.msg = ""; then(); }
   catch (e) { console.warn(e); S.msg = "Could not load this lesson. Check your connection and try again."; render(); }
 }
-const sampleQ = g => {
-  const us = UNITS.filter(u => !g || u.g === g);
+const pool = () => UNITS.filter(u => (!S.grade || u.g === S.grade) && (!S.subject || u.s === S.subject));
+const scopeName = () => [S.subject ? SUB[S.subject].t : "", S.grade ? gradeName(S.grade) : ""].filter(Boolean).join(" · ") || "All grades";
+const mixPlan = us => { const m = shuffle(us), per = Math.ceil(QN / Math.max(1, m.length)); return m.slice(0, QN).map(u => [u, per]); };
+const sampleQ = () => {
+  const us = pool();
   if (!us.length) return null;
   const u = UNIT[S.pending] ?? pick(us); // while one is loading, keep waiting for it rather than start another
   if (!u.gen && !u.qs) {
@@ -618,11 +621,12 @@ document.addEventListener("pointermove", readCurve);
 document.addEventListener("pointerdown", readCurve);
 
 function home() {
-  const g = S.grade, us = UNITS.filter(u => !g || u.g === g);
+  const g = S.grade, us = pool();
   const done = us.filter(u => best[u.id] != null).length;
-  const sample = S.sample ||= sampleQ(g);
-  const sampleBox = !sample ? `<div class="try" id="try"><div id="tryhoot">${hoot("happy", line("hello", Math.floor(Date.now() / 60000)))}</div><p class="lbl">${us.length ? "Loading a question…" : "No units for this grade yet."}</p></div>` : "";
+  const sample = S.sample ||= sampleQ();
+  const sampleBox = !sample ? `<div class="try" id="try"><div id="tryhoot">${hoot("happy", line("hello", Math.floor(Date.now() / 60000)))}</div><p class="lbl">${us.length ? "Loading a question…" : "No units for this choice yet."}</p></div>` : "";
   const grades = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].filter(n => !n || UNITS.some(u => u.g === n)).map(n => `<button class="chip${n === g ? " on" : ""}" data-grade="${n}">${n ? `${gradeName(n)}${hints ? ` <small>${gradeJa(n)}</small>` : ""}` : "All grades"}</button>`).join("");
+  const subjects = [{ id: "", t: "All subjects", ja: "全科目", color: "" }, ...SUBJECTS.filter(s => UNITS.some(u => u.s === s.id))].map(s => `<button class="chip subj-chip${s.id === S.subject ? " on" : ""}" data-subject="${s.id}" aria-pressed="${s.id === S.subject}" ${s.color ? `style="--c:${s.color}"` : ""}>${esc(s.t)}${hints ? ` <small>${esc(s.ja)}</small>` : ""}</button>`).join("");
   const sections = SUBJECTS.map(s => {
     const list = us.filter(u => u.s === s.id).sort((a, b) => a.g - b.g);
     if (!list.length) return "";
@@ -642,8 +646,9 @@ function home() {
       ${S.msg ? `<p role="alert"><b>${esc(S.msg)}</b></p>` : ""}
       ${todaysGoal()}
       ${todaysReview()}
-      <div class="chips">${grades}</div>
-      <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>Mixed quiz from ${g ? gradeName(g) : "all grades"}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
+      <div class="chips" aria-label="Grade">${grades}</div>
+      <div class="chips" aria-label="Subject">${subjects}</div>
+      <div class="meta"><b>${done}</b> of ${us.length} units tried · <button class="link" data-mix>${S.subject ? "Focus quiz" : "Mixed quiz"} · ${esc(scopeName())}</button>${miss.length ? ` · <button class="link" data-miss>Review ${miss.length} mistake${miss.length > 1 ? "s" : ""}</button>` : ""}</div>
     </div>
     ${sampleBox || (sample ? `
     <div class="try" id="try">
@@ -655,7 +660,7 @@ function home() {
       <p class="tx" id="tx" hidden></p>
     </div>` : "")}
   </div></header>
-  <main class="wrap">${sections}</main>`;
+  <main class="wrap">${sections || `<p class="lbl">No units for this choice yet.</p>`}</main>`;
 }
 
 function quiz() {
@@ -744,9 +749,10 @@ document.addEventListener("click", e => {
   const t = /** @type {HTMLElement} */ (e.target).closest("button"); if (!t) return;
   const d = t.dataset;
   if (d.grade != null) { S.grade = +d.grade; S.sample = S.pending = null; render(); }
+  else if (d.subject != null) { S.subject = d.subject; S.sample = S.pending = null; render(); }
   else if (d.quiz) { const u = UNIT[d.quiz]; withUnits([u.id], () => startQuiz(`${gradeName(u.g)} · ${u.t}`, questionsFor(u), u.id)); }
   else if (d.cards) withUnits([d.cards], () => { S.cards = { unitId: d.cards, i: 0, flip: false }; go("cards"); });
-  else if (d.mix != null) { const us = shuffle(UNITS.filter(u => !S.grade || u.g === S.grade)).slice(0, QN); withUnits(us.map(u => u.id), () => startQuiz(`Mixed quiz · ${S.grade ? gradeName(S.grade) : "All grades"}`, us.map(u => questionsFor(u, 1)[0]))); }
+  else if (d.mix != null) { const plan = mixPlan(pool()); if (plan.length) withUnits(plan.map(([u]) => u.id), () => startQuiz(`${S.subject ? "Focus quiz" : "Mixed quiz"} · ${scopeName()}`, shuffle(plan.flatMap(([u, n]) => questionsFor(u, n))).slice(0, QN))); }
   else if (d.miss != null) startQuiz("My mistakes", shuffle(miss).slice(0, QN));
   else if (d.review != null) startQuiz("Today's review", shuffle(window.ER_REVIEW.due).map(d => d.question ?? { ...GEN[d.gen](), u: d.unit }));
   else if (d.party != null) t.closest(".party").remove();
@@ -788,7 +794,7 @@ document.addEventListener("keydown", e => {
 });
 
 // Keep the current quiz or cards if the page reloads in the viewer
-window.claude?.hot?.snapshot?.(() => ({ view: S.view, grade: S.grade, quiz: S.quiz, cards: S.cards }));
+window.claude?.hot?.snapshot?.(() => ({ view: S.view, grade: S.grade, subject: S.subject, quiz: S.quiz, cards: S.cards }));
 const start = d => { if (d && d.view && VIEWS[d.view] && (d.view === "home" || d.quiz || d.cards)) Object.assign(S, d); render(); };
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
 }
