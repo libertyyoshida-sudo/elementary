@@ -18,8 +18,8 @@
     ["please","おねがいします"]
   ],
   "qs": [
-    ["What is a good way to listen to a friend?","Look at the speaker and nod.",["Look at the window.","Talk while they talk.","Look at your phone."],"Looking at the speaker and nodding show that you are listening.","10b2d82449a650ea"],
-    ["Why should we wait until the speaker finishes before we talk?","So we can hear the whole message.",["So the speaker gets bored.","So we can leave the room.","So we can talk louder."],"Waiting lets us understand the whole message before we answer.","7808b4dd2702cc3e"],
+    ["What is a good way to listen to a friend?","Look at the speaker and nod.",["Look at the window and think about lunch.","Talk while they talk.","Look at your phone."],"Looking at the speaker and nodding show that you are listening.","10b2d82449a650ea"],
+    ["Why should we wait until the speaker finishes before we talk?","So we can hear the whole message.",["So the speaker gets bored.","So we can plan our own talk while they are still speaking.","So we can talk louder."],"Waiting lets us understand the whole message before we answer.","7808b4dd2702cc3e"],
     ["How do you say 'Good morning' to your teacher in Japanese?","おはようございます",["さようなら","いただきます","ごちそうさまでした"],"おはようございます is used in the morning.","500fd54f1d77bbfe"],
     ["How do you say 'Thank you' in Japanese?","ありがとう",["ごめんなさい","こんにちは","おやすみなさい"],"ありがとう means thank you.","c8413208ca2fa7d1"],
     ["What do you say before you start eating?","いただきます",["ごちそうさまでした","おやすみなさい","ただいま"],"いただきます is said before eating, to thank for the food.","9c5a63b28a53b1b7"],
@@ -27,17 +27,17 @@
     ["What do you say when you come home?","ただいま",["おかえり","いってきます","おやすみ"],"ただいま means I'm home. おかえり is what the family says back.","a70a57578d8fca4f"],
     ["How do you ask a question in class?","Raise your hand and wait to be called.",["Shout the question across the room.","Interrupt while the teacher is speaking.","Talk to a friend until the teacher notices."],"Raising a hand lets everyone take turns.","2107f10917d1afdd"],
     ["Why do we take turns when speaking in class?","So everyone gets a chance to speak.",["So the class can be quiet and nobody speaks.","So only the loudest student speaks.","So the teacher can leave early."],"Taking turns gives everyone a chance to speak and listen.","81c69a3cd93149d8"],
-    ["How do you ask someone for help politely?","Say 'Please' (おねがいします) and explain what you need.",["Shout your request across the room.","Point without saying anything.","Wait silently until they guess."],"Politely asking helps the other person understand what you need.","14710478e08f9e25"],
-    ["Why do we ask questions when we listen?","To learn more about what the speaker said.",["To stop the speaker from talking.","To show that we are bored.","To change the subject without listening."],"Questions help us understand the speaker better.","5ef1b3953db01f5d"],
-    ["What should you do when someone asks you a question?","Listen to the whole question, then answer.",["Answer before they finish.","Laugh and say nothing.","Change the question to something else."],"Listening to the whole question first helps you answer well.","2b3d21cb16d88c18"],
+    ["How do you ask someone for help politely?","Say 'Please' (おねがいします) and say what you need.",["Shout your request across the room until someone notices you.","Point without saying anything.","Wait silently until they guess."],"Politely asking helps the other person understand what you need.","14710478e08f9e25"],
+    ["Why do we ask questions when we listen?","To learn more about what the speaker said.",["To stop the speaker from talking.","To show that we are bored.","To change the subject without listening to what they said."],"Questions help us understand the speaker better.","5ef1b3953db01f5d"],
+    ["What should you do when someone asks you a question?","Listen to the whole question, then answer.",["Answer before they finish.","Laugh and say nothing.","Change the question to something else before you answer it."],"Listening to the whole question first helps you answer well.","2b3d21cb16d88c18"],
     ["Why should we look at the speaker's face?","It shows we are paying attention.",["It makes the speaker smaller.","It is required for reading books.","It lets us talk at the same time."],"Looking at the speaker shows respect and helps us understand.","2020136b4d2f3cb5"],
-    ["What does うなずく mean in English?","nod",["shake your head","raise your hand","clap"],"うなずく means to nod, a short downward movement of the head to show yes or agreement.","e49b06c55b94fae7"],
+    ["What does うなずく mean in English?","nod your head",["shake your head","raise your hand","clap"],"うなずく means to nod, a short downward movement of the head to show yes or agreement.","e49b06c55b94fae7"],
     ["What does あいさつ mean in English?","greeting",["lesson","homework","story"],"あいさつ means a greeting, such as good morning.","5fddd363e3dcc115"],
-    ["What does じゅんばん mean in English?","turn (order)",["lunch","answer","friend"],"順番 means turn or order, as in taking turns.","a8a165c9153221e0"],
-    ["What can you say when you did not hear something?","もういちど おねがいします。",["わかりました。","いやです。","さようなら。"],"Ask politely to say it again: もういちど おねがいします.","e3928e6dd6bf83ef"],
+    ["What does じゅんばん mean in English?","turn (order)",["lunch break","answer the question","friend"],"順番 means turn or order, as in taking turns.","a8a165c9153221e0"],
+    ["What can you say when you did not hear something?","もういちど おねがいします。",["わかりました。ありがとうございます。","いやです。","さようなら。"],"Ask politely to say it again: もういちど おねがいします.","e3928e6dd6bf83ef"],
     ["Why do we speak clearly and slowly to a friend who is listening?","So the friend can understand easily.",["So the friend gets confused.","So nobody hears the message.","So the talk takes longer on purpose."],"Speaking clearly helps the listener understand the message.","9d1d19b450eaf3e0"],
-    ["Why do we say thank you after someone helps us?","To show we are grateful and polite.",["To end the talk immediately.","To ask for money.","To show we want more help."],"ありがとう shows gratitude for the help.","9af3b3541d75dacc"],
-    ["When a classmate finishes speaking, what is a good thing to do?","Say what you think or ask a question.",["Start talking over them.","Turn away and leave.","Say nothing and laugh."],"After they finish, you can answer or ask.","ae8d077c5c769581"],
-    ["What is a good way to start a conversation?","Say a greeting, then ask a simple question.",["Say nothing and walk away.","Shout the answer first.","Read a book aloud."],"A greeting and a simple question make it easy to start talking.","81952de85c20cfb2"]
+    ["Why do we say thank you after someone helps us?","To show we are grateful and polite.",["To end the talk immediately so we can leave.","To ask for money.","To show we want more help."],"ありがとう shows gratitude for the help.","9af3b3541d75dacc"],
+    ["When a classmate finishes speaking, what is a good thing to do?","Say what you think or ask a question.",["Start talking over them before they finish their sentence.","Turn away and leave.","Say nothing and laugh."],"After they finish, you can answer or ask.","ae8d077c5c769581"],
+    ["What is a good way to start a conversation?","Say a greeting, then ask a simple question.",["Say nothing and walk away.","Shout the answer first without waiting for a question.","Read a book aloud."],"A greeting and a simple question make it easy to start talking.","81952de85c20cfb2"]
   ]
 }
