@@ -309,7 +309,7 @@
   {"id": "e8-compare", "s": "english", "g": 8, "ja": "比較"},
   {"id": "e8-passive", "s": "english", "g": 8, "ja": "受け身"},
   {"id": "e8-conj", "s": "english", "g": 8, "ja": "接続詞"},
-  {"id": "e8-there", "s": "english", "g": 8, "ja": "there is / are"},
+  {"id": "e7-there", "s": "english", "g": 7, "ja": "there is / are"},
   {"id": "e8-modal", "s": "english", "g": 8, "ja": "助動詞（must・should）"},
   {"id": "e9-perfect", "s": "english", "g": 9, "ja": "現在完了"},
   {"id": "e9-relative", "s": "english", "g": 9, "ja": "関係代名詞"},
