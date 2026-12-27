@@ -17,7 +17,7 @@
   ],
   "qs": [
     ["Triangle ABC has AB = 5 cm, BC = 5 cm, and CA = 3 cm. What kind of triangle is it?","An isosceles triangle",["An equilateral triangle","A triangle with no equal sides","A rectangle"],"Two sides (AB and BC) are equal, so it is an isosceles triangle.","a061f9fb4bd41c91"],
-    ["Which triangle has all three sides the same length?","An equilateral triangle",["An isosceles triangle","A triangle with no equal sides","A rectangle"],"A triangle whose three sides are equal is called an equilateral triangle.","3ee2933bc561e9ca"],
+    ["Which triangle has all three sides the same length?","An equilateral triangle",["An isosceles triangle, with 2 equal sides","A triangle with no equal sides","A rectangle, with 4 right angles"],"A triangle whose three sides are equal is called an equilateral triangle.","3ee2933bc561e9ca"],
     ["Each side of an equilateral triangle is 4 cm. What is its perimeter?","12 cm",["8 cm","16 cm","4 cm"],"Add the three sides: 4 + 4 + 4 = 12 cm.","025e058730a0458c"],
     ["An isosceles triangle has two sides of 6 cm and one side of 4 cm. What is its perimeter?","16 cm",["14 cm","12 cm","18 cm"],"6 + 6 + 4 = 16 cm, so the perimeter is 16 cm.","1637727964397588"],
     ["An isosceles triangle has sides of 5 cm, 5 cm, and 8 cm. What is its perimeter?","18 cm",["15 cm","13 cm","20 cm"],"5 + 5 + 8 = 18 cm.","08d835bf9147cda9"],

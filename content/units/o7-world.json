@@ -25,7 +25,7 @@
   ],
   "qs": [
     ["Which continent is the largest in area?","Asia",["Africa","North America","Europe"],"Asia is the largest continent, and Africa is the second largest (アジア州).","2050f6e6da6490f3"],
-    ["Which ocean is the largest in the world?","the Pacific Ocean",["the Atlantic Ocean","the Indian Ocean","the Arctic Ocean"],"The Pacific Ocean covers the largest area of the world's oceans (太平洋).","2b82434a5006440a"],
+    ["Which ocean is the largest in the world?","the Pacific Ocean",["the Atlantic Ocean, the second largest","the Indian Ocean, south of Asia","the Arctic Ocean, at the North Pole"],"The Pacific Ocean covers the largest area of the world's oceans (太平洋).","2b82434a5006440a"],
     ["Which continent does Japan belong to?","Asia",["Oceania","Europe","Africa"],"Japan is an island country in the eastern part of Asia (アジア州).","9687ba83eb872a80"],
     ["Which continent has the Sahara Desert in its north and the Equator crossing its middle?","Africa",["Australia","North America","Europe"],"Africa has the Sahara Desert in the north, and the Equator crosses the middle of the continent (アフリカ州).","f1a5e62b6df9432c"],
     ["Which line marks 0 degrees latitude?","the Equator",["the Prime Meridian","the Date Line","the North Pole"],"The Equator is the line at 0 degrees latitude, and it divides the Northern and Southern Hemispheres (赤道).","bb96ee82bea484f9"],

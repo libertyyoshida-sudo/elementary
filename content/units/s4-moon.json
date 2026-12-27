@@ -21,7 +21,7 @@
     ["pattern","並び方"]
   ],
   "qs": [
-    ["The moon moves across the sky like the sun: from…","east to west",["west to east","north to south","it does not move"],"The moon rises in the east and sets in the west.","e91c574df20df4e3"],
+    ["The moon moves across the sky like the sun: from…","east to west",["west to east, slowly","north to south","it does not move"],"The moon rises in the east and sets in the west.","e91c574df20df4e3"],
     ["Stars have different…","colors and brightness",["shapes like squares","sounds","smells"],"Some stars look red, some white or blue.","45f28bc01f476360"],
     ["What is the summer triangle made of?","three bright stars",["three moons","three planets","three clouds"],"Vega, Altair and Deneb.","987dd60e367ba727"],
     ["The shape of the moon changes in about…","one month",["one day","one year","one week"],"The moon goes through its shapes in about one month.","f6a33b05d436ade8"],
@@ -40,6 +40,6 @@
     ["In which season are the stars of the summer triangle easy to see in the evening?","summer",["winter","spring","autumn"],"The summer triangle is best seen on summer evenings.","c5c3d08b334acca2"],
     ["Which of these stars is part of the summer triangle?","Vega (ベガ)",["Rigel (リゲル)","Sirius (シリウス)","Polaris (ポラリス)"],"Vega, Altair and Deneb make up the summer triangle.","304517bb39133c90"],
     ["Which way do stars seem to move across the sky during the night?","from east to west",["from west to east","from north to south","they do not move at all"],"Stars seem to move from east to west, but the pattern of each group stays the same.","9a7d296027ac6799"],
-    ["When a full moon rises in the east, what time of day is it?","around sunset",["around noon","around midnight","around sunrise"],"A full moon rises in the east at about the time the sun sets.","300cee51f394df00"]
+    ["When a full moon rises in the east, what time of day is it?","around sunset, as the sun sets",["around noon, when the sun is high","around midnight, when the sky is dark","around sunrise, when the sky is pink"],"A full moon rises in the east at about the time the sun sets.","300cee51f394df00"]
   ]
 }

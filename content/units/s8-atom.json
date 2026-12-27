@@ -28,7 +28,7 @@
     ["What is the chemical symbol for magnesium?","Mg",["Ma","Mn","Mo"],"Mg is the symbol for magnesium; Mn and Mo are symbols for other elements.","296b0cc6fa48f85a"],
     ["What is the chemical symbol for copper?","Cu",["Co","Cp","Cr"],"Cu is the symbol for copper; Co is cobalt and Cr is chromium.","147dc66d78b17518"],
     ["What is the chemical formula of magnesium oxide?","MgO",["Mg₂O","MgO₂","Mg₂O₃"],"Magnesium and oxygen atoms combine one to one, so the formula is MgO.","9f25e3dd5c6c1a66"],
-    ["Which of these substances is an element?","O₂ (oxygen gas)",["H₂O (water)","CO₂ (carbon dioxide)","NaCl (sodium chloride)"],"An element is made of only one kind of atom, and O₂ contains only oxygen atoms.","ca9b58787ce51745"],
+    ["Which of these substances is an element?","O₂ (gas)",["H₂O (water)","CO₂ (carbon dioxide)","NaCl (sodium chloride)"],"An element is made of only one kind of atom, and O₂ contains only oxygen atoms.","ca9b58787ce51745"],
     ["Which of these substances is a compound?","H₂O (water)",["H₂ (hydrogen gas)","O₂ (oxygen gas)","Cu (copper)"],"A compound is made of two or more kinds of atoms joined together, like hydrogen and oxygen in water.","3a5fb3a40b7a16f3"],
     ["How many oxygen atoms are in one molecule of carbon dioxide?","2",["1","3","4"],"The subscript 2 in CO₂ means there are two oxygen atoms.","b7ecfbf321c03d18"],
     ["How many hydrogen atoms are in one molecule of water (H₂O)?","2",["1","3","0"],"The subscript 2 after H in H₂O means there are two hydrogen atoms.","cf602fb5a63eaf43"],
