@@ -33,7 +33,7 @@
     ["What is the pattern of 'He gave me a present.'?","SVOO",["SVO","SVC","SVOC"],"Gave has two objects, me (to whom) and a present (what), so the pattern is SVOO.","d5ccae1d92b6fb6b"],
     ["What is the pattern of 'We call him Ken.'?","SVOC",["SVOO","SVO","SVC"],"Ken renames the object him, so it is a complement and the pattern is SVOC.","68c34f52f997602c"],
     ["Which sentence with made puts the adjective right after the object?","The movie made us happy.",["The movie made happy us.","The movie made us happily.","The movie made to us happy."],"In SVOC, the complement comes right after the object and is an adjective, not an adverb.","0ee6c09a13ebe02d"],
-    ["Which sentence with kept places the complement correctly?","They kept the room warm.",["They kept warm the room.","They kept the room warmly.","They kept to the room warm."],"The complement warm must come right after the object the room.","5b481088dd82389c"],
+    ["Which sentence with kept places the complement correctly?","They kept the room warm.",["They kept warm the room now.","They kept the room warmly.","They kept to the room warm."],"The complement warm must come right after the object the room.","5b481088dd82389c"],
     ["In \"I found the test easy,\" what is \"easy\"?","The complement.",["The object.","The subject.","The verb."],"Easy describes the object the test, so it is the complement in an SVOC sentence.","f7f7a4dfd26509cb"],
     ["The teacher made the class ___.","quiet",["quietly","quietness","quieting"],"After made the class, we need an adjective to describe the class, so quiet is correct.","e386f99e5c961c24"],
     ["The news made everyone ___.","sad",["sadly","sadness","sadden"],"Sad is an adjective describing everyone, so it is the complement.","bf640b99dcd07d27"],

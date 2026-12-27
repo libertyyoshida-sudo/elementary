@@ -39,7 +39,7 @@
     ["What number comes right after twelve?","thirteen",["twelve","eleven","twenty-three"],"Right after twelve comes thirteen.","94c64dfe89fc640e"],
     ["Which shape has five points?","star",["heart","circle","square"],"A star has five points.","2a3e4e1879a35ecb"],
     ["Which shape is a heart (ハート)?","heart",["triangle","circle","square"],"A heart has two curves on top and one point at the bottom.","9360566abcd645c5"],
-    ["Which sentence is a good answer to \"What color is it?\"","It's red.",["Red is two.","It's two.","I'm red."],"Answer with It's and a color.","f9254f6c5d12adb5"],
+    ["Which sentence is a good answer to \"What color is it?\"","It's a red one.",["Red is two.","It's two.","I'm red."],"Answer with It's and a color.","f9254f6c5d12adb5"],
     ["How many fingers are on one hand?","five",["ten","four","six"],"One hand has five fingers.","c7a899f56f0bf3ca"]
   ]
 }

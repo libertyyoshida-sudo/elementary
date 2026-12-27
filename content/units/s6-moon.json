@@ -29,7 +29,7 @@
     ["The moon rises in the…","east",["west","north","south"],"The moon rises in the east and sets in the west.","f16f63bf2732a6b9"],
     ["The moon sets in the…","west",["east","north","it never sets"],"Like the sun, the moon sets in the west.","972239b379a2a189"],
     ["Why does the moon seem to move from east to west across the sky?","because the Earth turns from west to east",["because the moon flies from west to east","because the sun pushes the moon","because the moon moves faster than the stars"],"The Earth's turning makes the moon, the sun and the stars all seem to move the same way.","04d8383273d82b12"],
-    ["Which side of the moon is always lit by sunlight?","the side facing the sun",["the side facing the Earth","the side facing north","the side facing the stars"],"Half of the moon is always lit by the sun; we see different amounts of that half.","f3ab2481d107b74c"],
+    ["Which side of the moon is always lit by sunlight?","the side facing the sun",["the side facing the Earth","the side facing away from the sun","the side facing the stars"],"Half of the moon is always lit by the sun; we see different amounts of that half.","f3ab2481d107b74c"],
     ["After a full moon, what happens to the lit part we see?","it gets smaller",["it gets bigger","it stays the same forever","it turns into a star"],"The phases repeat, so the lit part shrinks back toward a new moon.","9601b063dd77f926"],
     ["What does the moon go around?","the Earth",["the sun","Mars","the stars"],"The moon orbits the Earth about once a month.","12f7de620def35af"],
     ["What kind of object is the moon for the Earth?","a satellite (衛星)",["a star","a comet","the sun"],"A satellite goes around a planet; the moon goes around the Earth.","a2367ad2c1f86391"],
@@ -37,7 +37,7 @@
     ["Why can we sometimes see the moon in the daytime?","because it reflects sunlight even when the sun is up",["because it makes its own light in the day","because it moves into the Earth's shadow","because the sun is hidden behind it"],"The moon is still lit by the sun during the day, so it can be seen in the sky.","9763874869551221"],
     ["When the moon is about half lit, we call it a…","half moon",["full moon","new moon","eclipse"],"A half moon shows about half of its sunlit side to the Earth.","802cbc7e8496b56c"],
     ["How should you observe the moon's shape to compare it over several days?","look at it at the same time of day and draw its shape",["look at it at a different time each day","draw it only on cloudy days","look at the sun at noon instead"],"Observing at the same time each day keeps the comparison fair.","23853530aea5d7e8"],
-    ["What causes the sun to seem to move from east to west during the day?","the Earth turns from west to east",["the sun travels around the Earth once a day","the moon pushes the sun","clouds move the sun across the sky"],"The Earth spins, so the sun seems to move across the sky.","aef89c27831ab717"],
+    ["What causes the sun to seem to move from east to west during the day?","the Earth turns west to east",["the moon pushes the sun across the sky","the sun travels around the Earth once a day","clouds move the sun across the sky"],"The Earth spins, so the sun seems to move across the sky.","aef89c27831ab717"],
     ["Which one looks brighter in the sky, the sun or the moon?","the sun",["the moon","they look equally bright","the moon, because it is closer"],"The sun makes its own light, so it looks much brighter than the moon.","af2c3da5b2051ea4"]
   ]
 }

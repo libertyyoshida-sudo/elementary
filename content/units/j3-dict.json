@@ -39,6 +39,6 @@
     ["How do you find a word that begins with 「さ」 in a 国語辞典?","Look in the さ行 section.",["Look in the や行 section.","Look at the last page only.","Look in the ら行 section."],"Words are grouped by row, so a word that starts with さ is in the さ行 section.","0cfa6e4ac4a9878f"],
     ["What is the 見出し語 (headword) in a dictionary entry?","The word printed at the start of the entry, which you look up.",["The example sentence.","The picture beside the word.","The number of strokes."],"The 見出し語 is the word that starts each entry and is the one you look up.","ad6fda07a4ad1e5a"],
     ["What is a 濁点 (゛)?","Two small marks that change か to が.",["A small circle that changes は to ぱ.","A small つ that makes a pause.","A long line that makes a vowel longer."],"A 濁点 changes the sound of a kana, for example か to が.","f720f2a3fe587fa7"],
-    ["What is a 半濁点 (゜)?","A small circle that changes は to ぱ.",["Two small marks that change か to が.","A small つ that makes a pause.","A long line that makes a vowel longer."],"A 半濁点 is the small circle, and it changes は to ぱ.","a08237bcc3183c30"]
+    ["What is a 半濁点 (゜)?","A small circle that changes は to ぱ.",["Two small marks that change か into が.","A small つ that makes a short pause in speech.","A long line that makes a vowel longer."],"A 半濁点 is the small circle, and it changes は to ぱ.","a08237bcc3183c30"]
   ]
 }

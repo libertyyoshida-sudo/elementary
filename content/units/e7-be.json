@@ -52,6 +52,6 @@
     ["Which word points to one thing far away from you?","that",["this","these","those"],"That points to one thing that is not near you.","1b0eeac1f6042117"],
     ["Which word do you use for two pens next to you?","these",["this","that","those"],"These points to more than one thing that is near you.","89fb93016ed64c6d"],
     ["Why do we say \"It is sunny today\" and not \"It sunny today\"?","Because the sentence needs the be verb is.",["Because sunny is a verb all by itself.","Because it is always used in a question.","Because it is a plural word here."],"A be verb is needed to connect the subject it with the description sunny.","62902cb78cc75d9e"],
-    ["\"Are they from Canada?\" What kind of answer does this need?","Yes or No, using are or aren't.",["A place name only, like Canada.","A number only, like three or four.","A time only, like today or now."],"A be-verb question is answered with Yes or No and the same be verb.","d1cfb1fb031913e8"]
+    ["\"Are they from Canada?\" What kind of answer does this need?","Yes or No, using are/aren't.",["A place name only, like Canada.","A number only, like three or four.","A time only, like today or now."],"A be-verb question is answered with Yes or No and the same be verb.","d1cfb1fb031913e8"]
   ]
 }

@@ -19,7 +19,7 @@
     ["march (kōshinkyoku)","行進曲"]
   ],
   "qs": [
-    ["What does the top number 3 in 3/4 time show?","there are three beats in each measure",["there are three notes in the whole song","the song has three verses","the song is played three times"],"The top number in a time signature tells how many beats are in each measure.","c08986cfc2fc0db6"],
+    ["What does the top number 3 in 3/4 time show?","three beats per measure",["three notes in the whole song","three verses in the whole song","the whole song is played three times"],"The top number in a time signature tells how many beats are in each measure.","c08986cfc2fc0db6"],
     ["In 4/4 time, which note gets one beat?","a quarter note (shibun onpu, 四分音符)",["a half note (nibun onpu, 二分音符)","a whole note (zenon onpu, 全音符)","an eighth note (hachibun onpu, 八分音符)"],"The bottom number 4 means a quarter note gets one beat in 4/4 time.","520cc4d7033b1fc9"],
     ["How can you find the strong beat (kyouhaku, 強拍) in 2/4 time?","it is always the first beat of the measure",["it is always the second beat of the measure","both beats are equally strong","it is always the last beat of the measure"],"In 2/4 time, the first beat of each measure is strong and the second beat is weak.","e6d6c8c0137cbd3b"],
     ["Which time signature is often used for a waltz (warutsu, ワルツ)?","3/4",["2/4","4/4","5/4"],"A waltz (ワルツ) is a dance in 3/4 time, with three beats in each measure.","308d6c98f3facaf2"],

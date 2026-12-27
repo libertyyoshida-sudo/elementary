@@ -24,7 +24,7 @@
     ["Which word begins with the letter b?","bird",["cat","egg","sun"],"bird starts with the letter b.","24aeb33268e8f76b"],
     ["Which word begins with the letter m?","milk",["bread","egg","juice"],"milk starts with the letter m.","6c6de34411f08644"],
     ["Which word begins with the letter s?","star",["tree","moon","cake"],"star starts with the letter s.","1f4ad943d372c8d8"],
-    ["Which word begins with the letter c?","cup",["dog","fish","pen"],"cup starts with the letter c.","bf294e76a3ad3feb"],
+    ["Which word begins with the letter c?","cup",["bread","banana","pencil"],"cup starts with the letter c.","bf294e76a3ad3feb"],
     ["How do you spell \"cat\"?","c-a-t",["k-a-t","c-t-a","c-a-y"],"cat is spelled c, a, t.","ca21ddf40563b25d"],
     ["How do you spell \"dog\"?","d-o-g",["d-o-b","g-o-d","d-g-o"],"dog is spelled d, o, g.","a40eea06fbfde637"],
     ["Which is the correct spelling of \"sun\"?","s-u-n",["s-o-n","z-u-n","s-u-m"],"sun is spelled s, u, n; son is a different word.","3e7a46039f14ad77"],
